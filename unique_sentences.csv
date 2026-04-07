@@ -1,0 +1,528 @@
+id,sentence
+1,She left the book on the table after she finished it.
+2,The photographer watched the kids play while she packed her equipment.
+3,The manager noted the delay to the client who sounded frustrated.
+4,The assistant on the call said the package was ready to pick up yesterday.
+5,The chef prepared the dish for the guest who had a special request.
+6,The neighbor mentioned seeing your dog near the fence again.
+7,The teacher marked the paper before the student handed it in.
+8,The reporter noted the change after speaking with the engineer on the bridge.
+9,The coach discussed the schedule with the player before they left.
+10,The artist painted the model who posed gracefully in the studio.
+11,The witness saw the suspect leaving the scene with the stolen item.
+12,The consultant reviewed the proposal with the team before they finalized it.
+13,The driver told the passenger he would call once they reached the station.
+14,The neighbor said they’d check the noise after talking to the couple next door.
+15,The doctor said the test results surprised her before meeting the patient.
+16,The writer thanked the editor for her insightful comments on the draft.
+17,The lawyer advised her client to avoid the witness who could identify him.
+18,The customer returned the dress because it didn’t fit her expectations.
+19,The intern emailed the supervisor about the report before they wrapped up for the day.
+20,The critic praised the actor's performance after she read the script.
+21,The assistant mentioned the update to the manager while they reviewed the file.
+22,The painter showed the portrait to the woman who looked surprised.
+23,The mechanic fixed the car for the client who seemed unhappy.
+24,The barista told the customer she’d remake the drink after checking the order.
+25,The assistant heard the director approved the changes before they announced it.
+26,The assistant mentioned the schedule to the coordinator after they confirmed the change.
+27,The supervisor overheard the analyst discuss the figures with the client in the hallway.
+28,The artist drew the critic who admired her work.
+29,The assistant noticed the message on the desk after they called her.
+30,The lawyer told the client he had reviewed the case before meeting him.
+31,The assistant described the issue to the technician after they reviewed the logs.
+32,The assistant watched the neighbor move the box by the door.
+33,The photographer captured the couple who smiled awkwardly at the wedding.
+34,The manager said the intern would review the notes after the meeting ended.
+35,The lawyer advised the client to avoid the witness who could identify him.
+36,The assistant noted the change after speaking with the manager in the lobby.
+37,The manager discussed the project with the consultant after reviewing the notes in the office.
+38,The chef prepared the dish for the guest who seemed unimpressed.
+39,The teacher reminded the student to submit the assignment before she left.
+40,The chef recommended the dish to the critic who tasted it reluctantly.
+41,The coach told the player he’d review the footage after the practice ended.
+42,The reporter interviewed the musician near the studio where she said the noise started.
+43,The assistant told the visitor she’d call the office after reviewing the note.
+44,The assistant told the neighbor she saw the dog with the broken gate.
+45,The chef cooked the meal for the critic who tasted it reluctantly.
+46,The neighbor told the gardener she’d trim the hedge after checking the gate.
+47,The teacher helped the student with the problem after she reviewed the notes.
+48,The neighbor said the dog chased the boy with the flashlight.
+49,The neighbor told the driver she saw the package on the porch.
+50,The writer thanked the editor for her feedback after she revised the manuscript.
+51,The director spoke to the actor about the script after she finished reading it.
+52,The neighbor said the cat watched the child with the torn backpack.
+53,The traveler saw the guide with the map near the old station.
+54,The painter showed the critic the portrait she had been working on.
+55,The neighbor told the reporter she spotted the man with the broken lantern.
+56,The assistant heard the neighbor mention the package while she stood by the gate.
+57,The neighbor mentioned seeing the driver park the car with the cracked mirror.
+58,The neighbor overheard the couple discussing the trip while she watered the plants.
+59,The visitor watched the guard point out the statue with the cracked pedestal.
+60,The visitor noticed the child drawing by the window with the broken chair.
+61,The visitor saw the assistant place the folder on the table by the window.
+62,The passenger noticed the driver adjust the mirror with the child in the backseat.
+63,The artist painted the scene with the model who posed reluctantly.
+64,The neighbor watched the worker move the ladder by the window with the loose frame.
+65,The neighbor watched the mechanic inspect the car with the flickering light.
+66,The visitor watched the clerk place the envelope on the counter with the cracked glass.
+67,The neighbor watched the volunteer carry the box with the missing label.
+68,The artist drew the model who posed awkwardly.
+69,"The hiker followed the trail that led to the cliff, which was steep."
+70,The lawyer advised the client to sign the document after she reviewed the terms.
+71,The neighbor heard the musician play the song with the cracked violin.
+72,The manager saw the intern photograph the client with the damaged badge.
+73,The coach thanked the player for the pass after he reviewed the replay.
+74,The artist painted the landscape with the river that flowed silently.
+75,The witness saw the suspect with the knife near the victim's house.
+76,The chef prepared the dish with the spice she found in the old jar.
+77,The chef cooked the meal for the guest who had a special request.
+78,The teacher watched the student sketch the bridge near the classroom window.
+79,The neighbor watched the gardener trim the hedge by the house with the broken gate.
+80,The tenant watched the contractor lift the beam near the wall with the loose panel.
+81,The chef prepared the dish with the knife she found in the drawer.
+82,The chef prepared the dish with the sauce she had left on the stove.
+83,The journalist watched the assistant place the camera on the table with the shaking hands.
+84,The traveler watched the guide lift the bag near the cliff with the trembling hands.
+85,The tenant noticed the neighbor place the toolbox on the porch with the loose railing.
+86,The chef prepared the dish with the recipe she found in the old book.
+87,The reporter saw the assistant lift the case near the door with the broken lock.
+88,The assistant watched the neighbor lift the crate near the shed with the loose handle.
+89,The assistant watched the neighbor set the mug on the table with the chipped edge.
+90,The assistant watched the neighbor lift the painting near the hallway with the crooked frame.
+91,The professor discussed the paper with the student in the library.
+92,The assistant saw the neighbor place the jacket on the chair with the torn lining.
+93,The manager noticed the assistant place the folder on the desk with the shaking hands.
+94,The chef sliced the cake with the dull knife.
+95,The assistant watched the driver load the suitcase near the car with the dented door.
+96,The mechanic fixed the car with the broken light.
+97,The parent saw the child draw the map on the bench by the station.
+98,The assistant watched the courier place the package on the porch with the shaking hands.
+99,The artist painted the portrait with the brush she had borrowed.
+100,The detective questioned the witness about the suspect's alibi after he checked the records.
+101,The editor reviewed the draft with the author on the balcony overlooking the street.
+102,The director met the actor on the set with the unexpected delay.
+103,The writer signed the contract with the pen she had lost.
+104,The coach watched the player lift the trophy by the bench with the cracked base.
+105,The assistant noticed the intern place the lamp on the shelf with the missing tag.
+106,The artist painted the mural on the wall near the park with the faded sign.
+107,The artist painted the model with the brush she had just cleaned.
+108,The painter admired the canvas with the vibrant colors she had mixed.
+109,The visitor saw the librarian place the book on the shelf with the faded label.
+110,The hiker followed the trail with the broken sign to the hidden waterfall.
+111,The painter admired the portrait with the cracked frame she had restored.
+112,The neighbor spotted the gardener trimming the hedge by the gate with the rusty latch.
+113,The musician recorded the melody on the balcony with the drifting lights.
+114,The chef prepared the sauce with the whisk she had forgotten.
+115,The mechanic tightened the bolt near the engine with the stripped thread.
+116,The painter admired the mural with the faded colors she had refreshed.
+117,The assistant heard the neighbor discuss the plan by the fence with the loose boards.
+118,The chef prepared the dish with the knife she had sharpened.
+119,The chef prepared the salad with the dressing she had spilled.
+120,The reporter spotted the tourist photographing the statue by the river with the cracked lens.
+121,The traveler spotted the guide marking the trail near the cabin with the fading roof.
+122,The chef tossed the salad with the dressing she had prepared.
+123,The neighbor heard the tenant move the chair by the window with the rattling frame.
+124,The neighbor watched the painter cover the window from the ladder with the loose rung.
+125,The student read the article about the professor in the library with the dim lights.
+126,The manager observed the technician adjust the monitor in the office with the flickering lights.
+127,The teacher marked the paper with the pen she had found.
+128,The neighbor watched the child carry the box to the porch with the broken handle.
+129,The neighbor spotted the courier leaving the package on the porch with the loose step.
+130,The chef sliced the cake with the knife she had borrowed.
+131,The neighbor watched the carpenter set the beam by the shed with the uneven roof.
+132,The chef prepared the dish with the spice she had ground.
+133,The chef seasoned the dish with the salt she had spilled.
+134,The writer edited the manuscript on the desk with the broken lamp.
+135,The chef prepared the soup with the broth she had simmered.
+136,The driver noticed the woman near the bus stop with the torn map.
+137,The coach watched the player lift the trophy by the bench with the torn banner.
+138,The assistant noticed the intern review the report on the table with the missing page.
+139,The assistant watched the driver load the crate onto the truck with the dented panel.
+140,The artist painted the mural on the wall with the peeling paint.
+141,The visitor noticed the assistant arrange the flowers on the table with the cracked vase.
+142,The visitor watched the librarian place the box on the shelf with the loose bracket.
+143,The hiker followed the trail with the broken sign to the summit.
+144,The gardener trimmed the hedge by the gate with the rusty shears.
+145,The visitor noticed the gardener place the lantern near the path with the cracked glass.
+146,The visitor watched the musician tune the guitar on the balcony with the drifting smoke.
+147,The neighbor saw the jogger tie the dog near the house with the sagging porch.
+148,The neighbor saw the mechanic lift the tire near the garage with the sagging roof.
+149,The neighbor saw the woman set the lantern by the fence with the loose post.
+150,The visitor saw the assistant lift the suitcase near the door with the squeaking hinge.
+151,The artist painted the portrait of the woman with the broken frame.
+152,The painter admired the view from the balcony with the cracked railing.
+153,The chef prepared the salad with the dressing she had mixed.
+154,The reporter spotted the tourist photographing the statue by the river with the fog.
+155,The chef prepared the dish with the sauce she had burned.
+156,The officer noticed the cyclist near the bridge with the missing railing.
+157,The traveler spotted the guide near the cabin with the fading trail map.
+158,The teacher watched the student place the sketch on the table with the smudged charcoal.
+159,The manager overheard the assistant schedule the meeting in the room with the flickering light.
+160,The painter admired the view from the hill with the leaning tree.
+161,The artist painted the model with the brush she had cleaned.
+162,The neighbor heard the child describe the painting in the room with the dim light.
+163,The neighbor watched the teenager place the camera on the porch with the shaking railing.
+164,The neighbor heard the carpenter place the toolbox by the shed with the loose latch.
+165,The tenant left the note on the counter by the window with the broken latch.
+166,The tenant watched the neighbor stack the boxes by the door with the cracked frame.
+167,The chef prepared the cake with the frosting she had saved.
+168,The coach saw the player set the bag near the bench with the torn strap.
+169,The neighbor watched the courier place the package by the gate with the barking dog.
+170,The neighbor spotted the driver loading the crates beside the van with the dented door.
+171,The chef prepared the soup with the broth he had simmered.
+172,The assistant placed the folder on the desk near the office with the flickering sign.
+173,The tenant watched the neighbor move the ladder behind the shed with the peeling paint.
+174,The librarian placed the notebook on the shelf near the window with the rattling pane.
+175,The tenant heard the neighbor place the radio on the porch with the fading signal.
+176,The passenger noticed the driver near the station with the cracked schedule.
+177,The visitor watched the gardener place the lantern by the path with the fading glow.
+178,The hiker followed the trail with the map she had torn.
+179,The chef sliced the cake with the knife she had sharpened.
+180,The hiker noticed the trail with the sign she had missed.
+181,The hiker spotted the bear near the campsite with the torn tent.
+182,The visitor watched the musician tune the guitar on the balcony with the fading echo.
+183,The neighbor saw the woman set the lamp by the chair with the wobbling leg.
+184,The gardener trimmed the hedge by the window with the cracked glass.
+185,The mechanic fixed the car with the tool he had borrowed.
+186,The reporter saw the neighbor bring the dog to the yard with the broken gate.
+187,The visitor noticed the clerk place the suitcase by the elevator with the fading label.
+188,The photographer captured the model with the lens he had polished.
+189,The traveler spotted the guide near the cabin with the missing map.
+190,The assistant saw the intern place the clipboard by the cart with the missing wheel.
+191,The chef tossed the salad with the dressing he had mixed.
+192,The teacher saw the student place the jacket on the chair with the torn sleeve.
+193,The artist painted the portrait with the brush she had lost.
+194,The manager watched the assistant place the jacket on the rack with the missing tag.
+195,The assistant watched the clerk place the umbrella on the counter with the dripping handle.
+196,The artist painted the mural on the wall with the fading graffiti.
+197,The parent watched the child draw the house on the hill with the broken fence.
+198,The painter admired the canvas with the brush she had dropped.
+199,The coach watched the player lift the bag by the bench with the torn strap.
+200,The tourist saw the vendor set the basket by the stall with the cracked sign.
+201,The painter admired the mural on the wall with the cracked surface.
+202,The assistant watched the runner tie the shoe by the track with the loose board.
+203,The assistant saw the neighbor lift the crate by the porch with the loose board.
+204,The assistant watched the courier set the parcel by the door with the missing note.
+205,The librarian noticed the book on the shelf with the torn page.
+206,The tenant spotted the landlord by the mailbox with the overdue notice.
+207,The driver spotted the cyclist by the bridge with the flashing light.
+208,The witness described the man by the bank with the missing watch.
+209,The painter admired the portrait with the frame she had broken.
+210,The assistant watched the technician move the monitor by the desk with the flickering light.
+211,The chef sliced the cake with the knife he had sharpened.
+212,The chef prepared the dish with the spice he had ground.
+213,The assistant watched the driver load the cooler by the van with the loose handle.
+214,The hiker followed the trail with the fallen tree.
+215,The neighbor mentioned the musician by the garage with the cracked speaker.
+216,The neighbor heard the gardener trim the hedge by the house with the noisy clippers.
+217,The reporter saw the neighbor carry the ladder by the shed with the broken lock.
+218,The hiker spotted the trail with the broken sign near the creek.
+219,The neighbor watched the courier set the toolbox by the gate with the bent hinge.
+220,The assistant overheard the neighbor discuss the package on the porch with the broken seal.
+221,The mechanic fixed the car with the broken tool he had found.
+222,The visitor noticed the guide near the exhibit with the cracked display.
+223,The teacher discussed the report with the student in the room with the broken lamp.
+224,The intern noticed the photographer near the studio with the cracked lens.
+225,The assistant noticed the guest set the suitcase near the room with the flickering lamp.
+226,The manager discussed the schedule with the assistant in the office with the broken clock.
+227,The officer noticed the driver near the car with the missing tag.
+228,The visitor watched the child draw the map on the table with the faded marker.
+229,The manager spotted the intern near the printer with the jammed tray.
+230,The coach watched the player lift the bag near the bench with the torn strap.
+231,The visitor noticed the guard near the gallery with the missing badge.
+232,The visitor watched the assistant place the folder near the counter with the missing label.
+233,The artist painted the mural by the wall with the faded graffiti.
+234,The visitor spotted the assistant near the hallway with the rattling cart.
+235,The assistant watched the neighbor lift the crate by the fence with the loose latch.
+236,The chef prepared the salad with the dressing she had whisked.
+237,The gardener trimmed the hedge by the shed with the rusty shears.
+238,The traveler noted the guide near the cabin with the unfamiliar map.
+239,The visitor saw the actor meet the producer by the studio with the contract.
+240,The assistant watched the tenant place the lamp near the window with the cracked frame.
+241,The visitor watched the painter frame the portrait near the window with the dim light.
+242,The parent watched the teenager move the box near the door with the cracked frame.
+243,The chef sliced the cake with the dull knife he had sharpened.
+244,The assistant watched the visitor place the jacket on the chair with the torn lining.
+245,The visitor saw the assistant adjust the sign near the booth with the loose bracket.
+246,The assistant watched the neighbor set the radio on the shelf with the loose wire.
+247,The assistant heard the neighbor mention the dog by the yard with the loose gate.
+248,The reporter saw the editor review the article on the laptop with the missing key.
+249,The neighbor saw the tenant carry the ladder by the shed with the loose panel.
+250,The assistant watched the neighbor place the toolbox by the porch with the loose board.
+251,The neighbor heard the musician tune the guitar on the porch with the loose string.
+252,The assistant watched the courier place the envelope by the desk with the bent leg.
+253,The neighbor watched the courier slide the package under the gate with the loose hinge.
+254,The teacher watched the student sketch the diagram on the board with the shaky lines.
+255,The assistant watched the neighbor place the lantern by the path with the fading glow.
+256,The neighbor watched the jogger tie the dog’s leash by the post with the loose ring.
+257,The assistant watched the neighbor lift the crate by the porch with the broken handle.
+258,The chef tossed the salad with the dressing he had prepared.
+259,The chef seasoned the dish with the spice she had ground.
+260,The manager watched the intern set the camera on the table with the shaky stand.
+261,The coach discussed the player’s performance after the match with the disappointed parent.
+262,The assistant noticed the neighbor fold the blanket on the chair with the frayed edge.
+263,The neighbor watched the driver load the suitcase by the car with the broken lock.
+264,The artist painted the mural on the wall with the faded graffiti.
+265,The hiker spotted the trail marker near the cliff with the faded paint.
+266,The writer read the letter from the editor with the critical remarks.
+267,The neighbor spotted the mechanic near the garage with the rattling hose.
+268,The chef prepared the dish with the knife he had just sharpened.
+269,The chef served the pie on the plate with the chipped edge.
+270,The gardener trimmed the hedge by the fence with the rusty shears.
+271,The hiker followed the trail to the peak with the stunning view.
+272,The traveler watched the guide mark the map by the cabin with the fading roof.
+273,The librarian watched the patron place the notebook on the table with the cracked cover.
+274,The neighbor watched the painter set the bucket by the window with the cracked frame.
+275,The mechanic fixed the bike near the garage with the broken window.
+276,The visitor watched the gardener move the pot near the tree with the crooked trunk.
+277,The artist painted the portrait of the woman with the tilted hat.
+278,The chef sliced the cake with the dull knife on the wobbly table.
+279,The chef prepared the sauce with the whisk he had just found.
+280,The reporter saw the tourist photograph the statue by the river with the cracked lens.
+281,The visitor noticed the child lift the box near the shelf with the missing label.
+282,The chef seasoned the steak with the herb from the garden with the overgrown weeds.
+283,The chef mixed the batter with the whisk she had just borrowed.
+284,The artist painted the model's portrait with the brush she had just cleaned.
+285,The chef sliced the bread with the knife he had just sharpened.
+286,The teacher marked the student's paper with the red pen she had borrowed.
+287,The photographer captured the model's smile with the camera she had just adjusted.
+288,The neighbor heard the musician tune the guitar in the room with the cracked door.
+289,The student reviewed the article about the professor with the controversial theory.
+290,The lawyer discussed the case with the client in the office with the broken clock.
+291,The detective questioned the witness at the station with the flickering light.
+292,The assistant watched the runner place the medal on the stand with the bent plaque.
+293,The coach watched the player lift the trophy on the field with the torn banner.
+294,The assistant placed the folder on the desk by the door with the broken latch.
+295,The artist painted the mural on the wall with the peeling plaster.
+296,The assistant placed the jacket on the chair by the door with the torn lining.
+297,The assistant watched the driver load the suitcase into the car with the loose handle.
+298,The writer read the letter from the editor with the critical feedback.
+299,The painter admired the canvas with the vivid colors in the studio with the leaky roof.
+300,The assistant watched the cyclist balance the box on the rack with the loose strap.
+301,The chef prepared the dish with the spice from the jar with the faded label.
+302,The passenger noticed the driver park the car near the house with the broken gate.
+303,The hiker followed the trail with the steep incline and the broken sign.
+304,The assistant watched the intern place the lamp on the table with the crooked leg.
+305,The writer edited the manuscript with the red pen on the desk with the coffee stain.
+306,The mechanic fixed the car's engine with the tool he had just dropped.
+307,The manager watched the technician adjust the monitor on the stand with the loose bracket.
+308,The neighbor watched the gardener move the pot beside the window with the cracked frame.
+309,The traveler described the painting of the woman with the mysterious smile.
+310,The assistant watched the actor place the prop on the stage with the uneven floor.
+311,The reporter watched the assistant place the microphone on the stand with the loose hinge.
+312,The writer read the letter with the surprising news in the café with the noisy crowd.
+313,The painter admired the portrait of the woman with the captivating gaze.
+314,The coach overheard the player discuss the injury with the doctor in the hallway.
+315,The manager watched the assistant move the box near the door with the missing tag.
+316,The manager noticed the assistant place the envelope on the counter with the smudged note.
+317,The chef prepared the dish with the knife she had just sharpened.
+318,The chef sliced the cake with the dull knife on the plate with the chipped edge.
+319,The musician watched the child lift the case near the piano with the cracked lid.
+320,The chef prepared the salad with the dressing from the bottle with the cracked label.
+321,The chef seasoned the dish with the salt from the shaker with the cracked lid.
+322,The visitor mentioned the photo of the child on the bench with the torn map.
+323,The chef tossed the salad with the dressing in the bowl with the cracked rim.
+324,The neighbor spotted the teenager carrying the box from the porch with the flickering light.
+325,The chef prepared the soup with the broth from the pot with the dented lid.
+326,The visitor noticed the guide place the lantern near the path with the fading light.
+327,The teacher discussed the project with the student in the room with the broken fan.
+328,The visitor watched the neighbor lift the ladder by the shed with the peeling paint.
+329,The visitor watched the musician set the case on the bench with the worn cushion.
+330,The assistant heard the neighbor mention the cat on the balcony with the missing bowl.
+331,The visitor watched the artist frame the sketch beside the window with the drifting curtain.
+332,The visitor watched the librarian place the book on the shelf with the faded label.
+333,The parent watched the child draw the house near the tree with the broken branch.
+334,The officer saw the tourist photograph the statue near the bridge with the broken rail.
+335,The chef sliced the bread with the knife on the board with the warped edge.
+336,The assistant watched the neighbor lift the chair by the table with the wobbling leg.
+337,The artist painted the mural of the dancer with the flowing scarf.
+338,The visitor heard the coach mention the player near the locker with the broken latch.
+339,The chef seasoned the steak with the spice from the jar with the faded label.
+340,The hiker spotted the trail with the fallen tree across the stream with the rushing water.
+341,The neighbor watched the gardener trim the hedge by the gate with the broken latch.
+342,The artist painted the scene with the old barn in the field with the grazing cows.
+343,The reporter described the witness near the car with the shattered mirror.
+344,The neighbor heard the tenant describe the dog by the fence with the loose board.
+345,The painter admired the portrait of the woman with the faded scarf.
+346,The assistant watched the driver load the bag into the car with the cracked handle.
+347,The traveler described the painting of the woman near the gallery with the cracked frame.
+348,The assistant watched the traveler set the lantern by the cabin with the drifting smoke.
+349,The artist painted the vase with the cracked surface on the table with the faded cloth.
+350,The traveler described the painting near the doorway with the fading light.
+351,The writer signed the contract with the pen on the desk with the scratched surface.
+352,The assistant watched the runner tie the shoe by the track with the loose marker.
+353,The assistant noticed the mechanic move the toolbox under the car with the loose panel.
+354,The resident noticed the worker adjust the sign near the shop with the leaning awning.
+355,The assistant watched the tenant fold the blanket by the chair with the torn seam.
+356,The chef tossed the salad with the dressing in the bowl with the chipped rim.
+357,The manager observed the intern review the report beside the desk with the flickering lamp.
+358,The teacher saw the student sketch the bridge near the park with the leaning post.
+359,The chef prepared the dish with the burnt crust on the plate with the chipped edge.
+360,The chef sliced the cake with the knife on the plate with the cracked edge.
+361,The chef seasoned the dish with the spice from the jar with the cracked lid.
+362,The chef mixed the batter with the whisk in the bowl with the dented rim.
+363,The photographer captured the model wearing the hat with the tilted brim.
+364,The student discussed the project with the professor in the office with the open window.
+365,The painter admired the portrait of the woman with the tilted hat.
+366,The chef sliced the bread with the knife on the board with the warped surface.
+367,The parent watched the child draw the house near the tree with the crooked branch.
+368,The assistant watched the musician place the case beside the bench with the worn cushion.
+369,The visitor mentioned the photo of the couple by the bridge with the missing rail.
+370,The visitor noticed the guide point to the statue near the fountain with the cracked base.
+371,The visitor watched the clerk place the envelope on the counter with the smudged label.
+372,The hiker spotted the trail with the fallen tree blocking the path with the overgrown weeds.
+373,The hiker followed the trail with the broken sign pointing to the hidden waterfall.
+374,The reporter saw the tourist photograph the tower near the river with the broken railing.
+375,The neighbor spotted the gardener trimming the hedge by the gate with the loose latch.
+376,The assistant heard the neighbor mention the dog by the fence with the broken latch.
+377,The witness recalled the driver near the station with the broken signal.
+378,The assistant overheard the traveler place the map by the cabin with the fading marker.
+379,The neighbor heard the tenant place the ladder by the shed with the loose hinge.
+380,The visitor watched the painter set the canvas beside the easel with the uneven leg.
+381,The artist painted the mural on the wall with the cracked surface.
+382,The chef seasoned the steak with the herb from the garden with the wilted leaves.
+383,The gardener trimmed the bush near the bench with the broken slat.
+384,The coach watched the player lift the bag near the bench with the loose strap.
+385,The assistant noticed the courier place the package under the shelf with the loose panel.
+386,The assistant watched the technician adjust the monitor near the cart with the loose wheel.
+387,The assistant watched the librarian place the book on the table with the torn cover.
+388,The manager watched the intern place the folder on the desk with the missing drawer.
+389,The assistant watched the barista set the cup on the counter with the shaky hand.
+390,The manager watched the assistant move the box near the door with the broken handle.
+391,The writer signed the contract on the desk with the scratched surface.
+392,The coach watched the runner tie the band near the post with the frayed edge.
+393,The customer returned the dress with the missing button to the store with the broken window.
+394,The officer watched the cyclist stop by the van with the flashing light.
+395,The student spotted the professor near the lab with the flickering light.
+396,The assistant watched the vendor place the crate by the stall with the faded sign.
+397,The tenant saw the neighbor place the chair by the porch with the peeling paint.
+398,The assistant spotted the shopper place the jar on the shelf with the loose tag.
+399,The tenant watched the contractor leave the toolbox by the stairwell with the loose railing.
+400,The witness saw the assistant lift the case by the doorway with the cracked frame.
+401,The chef sliced the cake on the plate with the chipped edge.
+402,The visitor noticed the musician place the case by the stage with the cracked light.
+403,The painter admired the portrait on the easel with the crooked leg.
+404,The visitor noticed the chef set the bowl by the stove with the cracked handle.
+405,The reporter saw the editor review the draft on the tablet with the cracked screen.
+406,The hiker found the trail with the fallen tree blocking the path with the muddy shoes.
+407,The tourist spotted the guide near the bridge with the missing railing.
+408,The hiker saw the ranger mark the trail with the broken sign near the creek.
+409,The hiker noticed the map on the table with the coffee stain.
+410,The neighbor saw the teenager carry the ladder behind the shed with the dented roof.
+411,The teacher marked the paper with the red pen near the student with the broken pencil.
+412,The visitor saw the painter set the lamp by the canvas with the tilted frame.
+413,The artist painted the wall near the window with the cracked pane.
+414,The chef seasoned the dish with the burnt crust near the oven with the broken timer.
+415,The traveler spotted the porter set the suitcase by the gate with the cracked number.
+416,The lawyer discussed the case with the client in the office with the broken lock.
+417,The chef sliced the bread with the dull knife on the board with the warped surface.
+418,The chef tossed the salad with the wilted leaves in the bowl with the cracked rim.
+419,The neighbor heard the gardener trim the hedge by the fence with the loose post.
+420,The neighbor watched the courier place the package by the gate with the bent latch.
+421,The manager discussed the proposal with the team in the office with the glass door.
+422,The manager overheard the intern mention the report by the printer with the jammed tray.
+423,The writer edited the manuscript on the desk with the scratched surface.
+424,The coach noticed the player near the bench with the torn strap.
+425,The driver noticed the cyclist by the van with the flashing signal.
+426,The assistant noticed the librarian place the folder on the cart with the missing label.
+427,The gardener trimmed the hedge near the fence with the rusty shears.
+428,The parent watched the child draw the house on the hill with the broken pencil.
+429,The assistant watched the technician adjust the monitor on the desk with the loose bracket.
+430,The student read the article about the professor in the library with the broken lamp.
+431,The neighbor spotted the mechanic near the car by the garage with the loose hinge.
+432,The chef prepared the dish with the burnt edges on the plate with the chipped rim.
+433,The assistant watched the barista place the cup on the counter with the shaky hand.
+434,The mechanic fixed the car with the broken mirror near the garage with the flickering light.
+435,The painter admired the portrait in the gallery with the crooked frame.
+436,The reporter mentioned the witness near the doorway with the fading light.
+437,The chef sliced the cake with the dull knife on the plate with the cracked edge.
+438,The assistant watched the paramedic lift the bag by the ambulance with the fading logo.
+439,The assistant watched the mover set the box by the door with the loose handle.
+440,The assistant watched the conductor adjust the microphone by the stage with the loose cable.
+441,The assistant noticed the musician place the case by the chair with the loose strap.
+442,The assistant watched the vendor stack the crates by the stall with the torn awning.
+443,The visitor noticed the guard place the lantern by the arch with the fading inscription.
+444,The tourist photographed the guide near the bridge with the cracked railing.
+445,The teacher noticed the student near the window with the cracked frame.
+446,The assistant noticed the photographer set the tripod near the path with the uneven stones.
+447,The visitor watched the curator move the sculpture near the pedestal with the uneven base.
+448,The assistant saw the volunteer place the lantern near the path with the fading glow.
+449,The visitor noticed the painter set the brush near the easel with the loose clamp.
+450,The assistant saw the hiker set the lantern near the ridge with the shifting shadows.
+451,The lawyer reviewed the contract with the client in the office with the locked drawer.
+452,The neighbor heard the teenager play the song in the room with the cracked speaker.
+453,The chef prepared the meal in the pan with the burnt handle.
+454,The manager discussed the project with the designer in the office with the glass walls.
+455,The visitor watched the researcher label the sample near the cabinet with the loose latch.
+456,The coach saw the player lift the bag by the bench with the torn strap.
+457,The driver spotted the cyclist near the alley with the flashing light.
+458,The traveler spotted the porter carrying the suitcase near the platform with the rattling sign.
+459,The manager overheard the intern describe the schedule in the hallway with the missing sign.
+460,The artist painted the mural on the wall near the café with the faded sign.
+461,The hiker found the trail with the steep incline near the lodge with the creaking door.
+462,The librarian returned the book to the shelf with the broken spine.
+463,The chef seasoned the dish with the burnt crust in the oven with the broken timer.
+464,The traveler noticed the child near the fountain with the cracked statue.
+465,The visitor watched the gardener trim the hedge by the gate with the broken latch.
+466,The neighbor watched the child draw the figure on the board with the broken chalk.
+467,The journalist interviewed the mayor near the library with the disputed records.
+468,The chef sliced the cake with the dull knife by the window.
+469,The chef prepared the dish with the burnt sauce in the pan with the loose handle.
+470,The chef tossed the salad with the wilted leaves in the bowl with the cracked edge.
+471,The reporter spotted the technician adjusting the monitor near the booth with the flickering display.
+472,The clerk spotted the courier by the doorway with the missing tag.
+473,The witness saw the neighbor lift the box by the shed with the loose panel.
+474,The shopper spotted the clerk holding the package near the counter with the torn label.
+475,The inspector watched the vendor stack the crates by the stall with the missing tarp.
+476,The teacher watched the student sketch the diagram on the tablet with the cracked screen.
+477,The parent watched the coach place the whistle on the bench with the fading number.
+478,The assistant noticed the musician set the recorder on the table with the humming fan.
+479,The guard watched the worker place the toolbox by the door with the loose hinge.
+480,The assistant watched the runner place the bottle on the track near the leaning post.
+481,The assistant watched the mechanic set the wrench on the cart with the bent wheel.
+482,The assistant saw the tenant place the lamp by the window with the crooked frame.
+483,The painter admired the portrait near the window with the cracked frame.
+484,The assistant noticed the researcher place the sensor by the console with the blinking indicator.
+485,The assistant noticed the archivist place the folder on the desk with the torn map.
+486,The assistant watched the volunteer place the lantern by the path with the fading marker.
+487,The hiker spotted the trail with the fallen tree near the bridge with the missing rail.
+488,The assistant watched the driver load the crate onto the truck with the dented ramp.
+489,The assistant noticed the cyclist place the jacket on the rack with the loose strap.
+490,The student read the article on the tablet with the cracked cover.
+491,The assistant noticed the intern place the clipboard on the chair with the torn cushion.
+492,The assistant spotted the technician place the sensor near the panel with the loose wiring.
+493,The manager observed the assistant place the schedule on the counter with the missing note.
+494,The assistant noticed the librarian move the box beside the shelf with the missing label.
+495,The manager discussed the proposal with the analyst in the office with the broken lock.
+496,The artist painted the mural on the wall near the cafe with the faded sign.
+497,The neighbor mentioned the dog by the fence with the broken latch.
+498,The manager overheard the assistant discuss the shipment in the hallway with the broken light.
+499,The manager noticed the consultant review the contract beside the folder with the missing page.
+500,The hiker followed the trail with the steep incline near the creek with the fallen branch.
+501,The traveler described the cabin near the lake with the strange echo.
+502,The chef sliced the cake near the window with the chipped glass.
+503,The chef prepared the dish with the burnt edge on the plate with the chipped rim.
+504,The chef placed the knife on the board with the warped surface.
+505,The chef seasoned the dish with the burnt crust on the stove with the flickering flame.
+506,The reporter described the witness near the doorway with the shifting shadows.
+507,The chef tasted the soup with the missing spoon near the stove with the flickering light.
+508,The chef placed the tray on the counter with the cracked tile.
+509,The chef sliced the bread on the board with the dull knife.
+510,The visitor mentioned the sculpture by the garden with the leaning arch.
+511,The chef placed the pie on the shelf with the missing label.
+512,The visitor described the cottage by the hill with the unusual light.
+513,The visitor spotted the musician near the stage with the drifting spotlight.
+514,The visitor recalled the painting near the doorway with the shifting frame.
+515,The chef placed the dish on the table with the wobbly leg.
+516,The coach watched the player set the bag near the bench with the crooked leg.
+517,The visitor noticed the guide place the lantern near the path with the drifting fog.
+518,The assistant heard the neighbor describe the cat by the porch with the loose board.
+519,The chef placed the bowl on the shelf above the oven with the broken timer.
+520,The chef sliced the meat on the board with the sharp edge.
+521,The director mentioned the actor near the trailer with the rattling vent.
+522,The gardener trimmed the hedge near the gate with the rusty hinge.
+523,The assistant watched the driver load the crate onto the truck with the loose strap.
+524,The witness saw the suspect near the car with the broken window.
+525,The librarian found the book on the shelf with the torn page.
+526,The writer read the letter in the attic with the creaking floor.
+527,The assistant watched the technician adjust the monitor beside the cart with the loose wheel.

@@ -1,0 +1,4291 @@
+{
+    "i": [
+        {
+            "type": "pronoun",
+            "category": "personal",
+            "features": {
+                "person": "first",
+                "number": "singular",
+                "case": "subjective"
+            },
+            "synonyms": [
+                "me",
+                "myself",
+                "mine"
+            ],
+            "common_contexts": [
+                "self-reference",
+                "personal narratives",
+                "direct speech"
+            ]
+        },
+        {
+            "type": "symbol",
+            "category": "mathematical",
+            "features": {
+                "representation": "imaginary unit",
+                "value": "sqrt(-1)"
+            },
+            "synonyms": [
+                "imaginary number",
+                "sqrt(-1)"
+            ],
+            "common_contexts": [
+                "complex numbers",
+                "mathematical equations",
+                "engineering"
+            ]
+        },
+        {
+            "type": "abbreviation",
+            "category": "informal",
+            "features": {
+                "stands_for": "I am",
+                "usage": "texting"
+            },
+            "synonyms": [
+                "am",
+                "r"
+            ],
+            "common_contexts": [
+                "text messages",
+                "online chats",
+                "social media"
+            ]
+        }
+    ],
+    "me": {
+        "personal_pronoun": {
+            "type": "abstract",
+            "category": "pronoun",
+            "features": {
+                "reference": "self",
+                "person": "first-person",
+                "case": "objective"
+            },
+            "synonyms": [
+                "myself",
+                "the speaker",
+                "the narrator"
+            ],
+            "common_contexts": [
+                "conversation",
+                "writing",
+                "self-reference",
+                "dialogue",
+                "introspection"
+            ]
+        },
+        "emphatic_expression": {
+            "type": "abstract",
+            "category": "intensifier",
+            "features": {
+                "tone": "emphatic",
+                "usage": "contrast",
+                "focus": "self"
+            },
+            "synonyms": [
+                "me personally",
+                "me specifically"
+            ],
+            "common_contexts": [
+                "arguments",
+                "clarification",
+                "emotional emphasis"
+            ]
+        },
+        "slang_identity_marker": {
+            "type": "abstract",
+            "category": "slang",
+            "features": {
+                "tone": "casual",
+                "usage": "self-label",
+                "context": "informal"
+            },
+            "synonyms": [
+                "ya boy",
+                "this guy",
+                "yours truly"
+            ],
+            "common_contexts": [
+                "social media",
+                "texting",
+                "jokes",
+                "self-deprecating humor"
+            ]
+        },
+        "metaphorical_symbol": {
+            "type": "abstract",
+            "category": "symbolic",
+            "features": {
+                "meaning": "selfhood",
+                "scope": "identity",
+                "tone": "philosophical"
+            },
+            "synonyms": [
+                "the self",
+                "the ego",
+                "the subject"
+            ],
+            "common_contexts": [
+                "philosophy",
+                "poetry",
+                "introspection"
+            ]
+        },
+        "objectified_reference": {
+            "type": "abstract",
+            "category": "objectified-self",
+            "features": {
+                "usage": "third-person self",
+                "tone": "humorous",
+                "context": "playful"
+            },
+            "synonyms": [
+                "me as an object",
+                "this version of me"
+            ],
+            "common_contexts": [
+                "jokes",
+                "self-commentary",
+                "casual speech"
+            ]
+        }
+    },
+    "you": {
+        "direct_address": {
+            "type": "pronoun",
+            "category": "second-person",
+            "features": {
+                "number": "singular/plural",
+                "person": "second",
+                "formality": "neutral"
+            },
+            "synonyms": [
+                "thou",
+                "ye",
+                "you all",
+                "y'all",
+                "you guys"
+            ],
+            "common_contexts": [
+                "conversation",
+                "instructions",
+                "questions",
+                "commands",
+                "informal speech"
+            ]
+        },
+        "general_audience": {
+            "type": "pronoun",
+            "category": "impersonal",
+            "features": {
+                "scope": "broad",
+                "tone": "general",
+                "usage": "non-specific"
+            },
+            "synonyms": [
+                "one",
+                "people",
+                "anyone",
+                "everyone"
+            ],
+            "common_contexts": [
+                "advice",
+                "universal statements",
+                "moral lessons",
+                "general rules"
+            ]
+        },
+        "emphatic_usage": {
+            "type": "pronoun",
+            "category": "emphasis",
+            "features": {
+                "tone": "strong",
+                "focus": "contrast",
+                "intent": "highlight"
+            },
+            "synonyms": [
+                "you specifically",
+                "you yourself"
+            ],
+            "common_contexts": [
+                "arguments",
+                "clarification",
+                "contrastive statements",
+                "emotional emphasis"
+            ]
+        },
+        "slang_collective": {
+            "type": "pronoun",
+            "category": "informal group reference",
+            "features": {
+                "tone": "casual",
+                "number": "plural",
+                "region": "dialectal"
+            },
+            "synonyms": [
+                "y'all",
+                "you guys",
+                "you lot",
+                "you all"
+            ],
+            "common_contexts": [
+                "casual speech",
+                "regional dialects",
+                "group addressing",
+                "informal instructions"
+            ]
+        },
+        "rhetorical_usage": {
+            "type": "pronoun",
+            "category": "rhetorical device",
+            "features": {
+                "intent": "engagement",
+                "tone": "persuasive",
+                "audience": "broad"
+            },
+            "synonyms": [
+                "you (rhetorical)",
+                "one",
+                "anyone"
+            ],
+            "common_contexts": [
+                "public speaking",
+                "advertising",
+                "motivational speech",
+                "storytelling"
+            ]
+        },
+        "metaphorical_usage": {
+            "type": "abstract",
+            "category": "identity reference",
+            "features": {
+                "meaning": "self-image",
+                "tone": "reflective",
+                "usage": "symbolic"
+            },
+            "synonyms": [
+                "your true self",
+                "inner you"
+            ],
+            "common_contexts": [
+                "self-help",
+                "philosophy",
+                "introspection",
+                "identity discussions"
+            ]
+        }
+    },
+    "he": {
+        "type": "pronoun",
+        "category": "personal",
+        "features": {
+            "gender": "male",
+            "person": "third",
+            "number": "singular"
+        },
+        "synonyms": [
+            "him",
+            "his",
+            "himself"
+        ],
+        "common_contexts": [
+            "referring to a male individual",
+            "narrative storytelling",
+            "everyday conversation"
+        ]
+    },
+    "him": {
+        "pronoun_core": {
+            "type": "pronoun",
+            "category": "third-person masculine object form",
+            "features": {
+                "person": "third",
+                "gender": "masculine",
+                "case": "objective"
+            },
+            "synonyms": [
+                "that man",
+                "that guy",
+                "the male person"
+            ],
+            "common_contexts": [
+                "referring to a male",
+                "storytelling",
+                "dialogue",
+                "instructions",
+                "descriptions"
+            ]
+        },
+        "emphatic_usage": {
+            "type": "emphasis",
+            "category": "intensifier",
+            "features": {
+                "tone": "strong",
+                "usage": "highlighting",
+                "register": "informal"
+            },
+            "synonyms": [
+                "him specifically",
+                "him in particular"
+            ],
+            "common_contexts": [
+                "clarifying responsibility",
+                "correcting someone",
+                "emotional emphasis"
+            ]
+        },
+        "slang_status": {
+            "type": "slang",
+            "category": "status/admiration",
+            "features": {
+                "tone": "praise",
+                "register": "informal",
+                "connotation": "positive"
+            },
+            "synonyms": [
+                "the man",
+                "top guy",
+                "alpha",
+                "icon"
+            ],
+            "common_contexts": [
+                "sports commentary",
+                "online culture",
+                "compliments",
+                "achievement recognition"
+            ]
+        },
+        "slang_attraction": {
+            "type": "slang",
+            "category": "attraction",
+            "features": {
+                "tone": "admiring",
+                "register": "informal",
+                "connotation": "romantic"
+            },
+            "synonyms": [
+                "crush",
+                "love interest",
+                "dream guy"
+            ],
+            "common_contexts": [
+                "dating talk",
+                "friend conversations",
+                "social media posts"
+            ]
+        },
+        "religious_reference": {
+            "type": "abstract",
+            "category": "deity reference",
+            "features": {
+                "tone": "reverent",
+                "register": "religious",
+                "context": "spiritual"
+            },
+            "synonyms": [
+                "God",
+                "the Lord",
+                "the divine"
+            ],
+            "common_contexts": [
+                "prayer",
+                "religious discussion",
+                "scripture commentary"
+            ]
+        },
+        "metaphorical_force": {
+            "type": "metaphorical",
+            "category": "personification",
+            "features": {
+                "tone": "figurative",
+                "usage": "symbolic",
+                "context": "creative"
+            },
+            "synonyms": [
+                "the force",
+                "the presence",
+                "the influence"
+            ],
+            "common_contexts": [
+                "poetry",
+                "creative writing",
+                "symbolic descriptions"
+            ]
+        }
+    },
+    "she": [
+        {
+            "type": "pronoun",
+            "category": "personal",
+            "features": {
+                "gender": "female",
+                "person": "third",
+                "number": "singular"
+            },
+            "synonyms": [
+                "her",
+                "hers"
+            ],
+            "common_contexts": [
+                "referring to a female individual",
+                "identifying a woman",
+                "describing a girl's actions"
+            ]
+        },
+        {
+            "type": "metaphor",
+            "category": "abstract",
+            "features": {
+                "representation": "feminine",
+                "symbolism": "strength"
+            },
+            "synonyms": [
+                "motherland",
+                "nature",
+                "divine feminine"
+            ],
+            "common_contexts": [
+                "poetic expressions",
+                "national personification",
+                "spiritual discussions"
+            ]
+        },
+        {
+            "type": "slang",
+            "category": "informal",
+            "features": {
+                "usage": "colloquial",
+                "reference": "female"
+            },
+            "synonyms": [
+                "girl",
+                "lady",
+                "chick"
+            ],
+            "common_contexts": [
+                "casual conversations",
+                "youth slang",
+                "urban settings"
+            ]
+        }
+    ],
+    "her": {
+        "pronoun_object": {
+            "type": "pronoun",
+            "category": "objective-case",
+            "features": {
+                "person": "third",
+                "gender": "feminine",
+                "number": "singular"
+            },
+            "synonyms": [
+                "to her",
+                "for her",
+                "that woman",
+                "that girl"
+            ],
+            "common_contexts": [
+                "conversation",
+                "storytelling",
+                "instructions",
+                "descriptions",
+                "dialogue"
+            ]
+        },
+        "pronoun_possessive_determiner": {
+            "type": "pronoun",
+            "category": "possessive-determiner",
+            "features": {
+                "function": "ownership",
+                "gender": "feminine",
+                "number": "singular"
+            },
+            "synonyms": [
+                "her own",
+                "belonging to her"
+            ],
+            "common_contexts": [
+                "describing ownership",
+                "introducing nouns",
+                "narration",
+                "everyday speech"
+            ]
+        },
+        "personification_reference": {
+            "type": "abstract",
+            "category": "personification",
+            "features": {
+                "tone": "poetic",
+                "usage": "figurative"
+            },
+            "synonyms": [
+                "she",
+                "the entity",
+                "the figure"
+            ],
+            "common_contexts": [
+                "poetry",
+                "mythology",
+                "symbolism",
+                "literary metaphor"
+            ]
+        },
+        "slang_affectionate_reference": {
+            "type": "slang",
+            "category": "affectionate-term",
+            "features": {
+                "tone": "casual",
+                "connotation": "positive"
+            },
+            "synonyms": [
+                "my girl",
+                "my lady",
+                "bae"
+            ],
+            "common_contexts": [
+                "informal speech",
+                "social media",
+                "texting",
+                "friend groups"
+            ]
+        },
+        "slang_emphatic_reference": {
+            "type": "slang",
+            "category": "emphasis",
+            "features": {
+                "tone": "playful",
+                "usage": "exaggerated"
+            },
+            "synonyms": [
+                "that one",
+                "the moment",
+                "queen"
+            ],
+            "common_contexts": [
+                "praise",
+                "jokes",
+                "internet memes",
+                "commentary"
+            ]
+        },
+        "idiomatic_reference_entity": {
+            "type": "idiom",
+            "category": "metaphorical-entity",
+            "features": {
+                "tone": "figurative",
+                "context": "variable"
+            },
+            "synonyms": [
+                "the situation",
+                "the issue"
+            ],
+            "common_contexts": [
+                "storytelling",
+                "sarcasm",
+                "narrative emphasis"
+            ]
+        }
+    },
+    "it": {
+        "type": "pronoun",
+        "category": "personal",
+        "features": {
+            "gender": "neutral",
+            "person": "third",
+            "number": "singular"
+        },
+        "synonyms": [
+            "that",
+            "the aforementioned"
+        ],
+        "common_contexts": [
+            "referring to inanimate objects",
+            "referring to abstract concepts",
+            "avoiding repetition",
+            "clarifying previous mentions",
+            "general placeholder"
+        ]
+    },
+    "we": {
+        "collective_pronoun": {
+            "type": "abstract",
+            "category": "pronoun",
+            "features": {
+                "number": "plural",
+                "person": "first",
+                "reference": "group"
+            },
+            "synonyms": [
+                "us",
+                "our group",
+                "the two of us",
+                "the team",
+                "collective"
+            ],
+            "common_contexts": [
+                "group statements",
+                "shared actions",
+                "collaboration",
+                "collective identity",
+                "inclusive speech"
+            ]
+        },
+        "inclusive_we": {
+            "type": "abstract",
+            "category": "linguistic_usage",
+            "features": {
+                "scope": "speaker+listener",
+                "tone": "collaborative",
+                "intent": "inclusive"
+            },
+            "synonyms": [
+                "all of us",
+                "together",
+                "everyone here"
+            ],
+            "common_contexts": [
+                "teamwork",
+                "community messaging",
+                "shared responsibility",
+                "motivational speech",
+                "group planning"
+            ]
+        },
+        "exclusive_we": {
+            "type": "abstract",
+            "category": "linguistic_usage",
+            "features": {
+                "scope": "speaker+group",
+                "tone": "separating",
+                "intent": "exclusive"
+            },
+            "synonyms": [
+                "our side",
+                "our group",
+                "not you",
+                "the insiders"
+            ],
+            "common_contexts": [
+                "organizational decisions",
+                "internal discussions",
+                "group boundaries",
+                "strategic planning",
+                "private matters"
+            ]
+        },
+        "editorial_we": {
+            "type": "abstract",
+            "category": "rhetorical_device",
+            "features": {
+                "tone": "formal",
+                "usage": "authorial",
+                "effect": "authority"
+            },
+            "synonyms": [
+                "the author",
+                "the writer",
+                "the editorial voice"
+            ],
+            "common_contexts": [
+                "academic writing",
+                "journalism",
+                "formal essays",
+                "scientific papers",
+                "editorials"
+            ]
+        },
+        "royal_we": {
+            "type": "abstract",
+            "category": "formal_title_usage",
+            "features": {
+                "tone": "regal",
+                "usage": "monarchic",
+                "effect": "authority"
+            },
+            "synonyms": [
+                "the crown",
+                "the sovereign",
+                "the monarchy"
+            ],
+            "common_contexts": [
+                "royal decrees",
+                "formal proclamations",
+                "historical texts",
+                "ceremonial speech",
+                "official statements"
+            ]
+        },
+        "corporate_we": {
+            "type": "abstract",
+            "category": "organizational_voice",
+            "features": {
+                "tone": "professional",
+                "usage": "representational",
+                "scope": "company"
+            },
+            "synonyms": [
+                "the company",
+                "the organization",
+                "the leadership",
+                "the brand"
+            ],
+            "common_contexts": [
+                "press releases",
+                "customer communication",
+                "policy statements",
+                "marketing",
+                "public relations"
+            ]
+        },
+        "slang_we": {
+            "type": "abstract",
+            "category": "informal_expression",
+            "features": {
+                "tone": "casual",
+                "usage": "group_identity",
+                "effect": "solidarity"
+            },
+            "synonyms": [
+                "the crew",
+                "the squad",
+                "the gang",
+                "our people"
+            ],
+            "common_contexts": [
+                "friend groups",
+                "social media",
+                "youth culture",
+                "informal speech",
+                "community bonding"
+            ]
+        }
+    },
+    "us": {
+        "pronoun_collective": {
+            "type": "abstract",
+            "category": "personal_pronoun",
+            "features": {
+                "number": "plural",
+                "person": "first",
+                "role": "object"
+            },
+            "synonyms": [
+                "we (object form)",
+                "the two of us",
+                "our group"
+            ],
+            "common_contexts": [
+                "group identity",
+                "shared experience",
+                "collaborative actions"
+            ]
+        },
+        "emphatic_inclusive": {
+            "type": "abstract",
+            "category": "emphasis",
+            "features": {
+                "tone": "inclusive",
+                "usage": "colloquial",
+                "focus": "group_involvement"
+            },
+            "synonyms": [
+                "all of us",
+                "us all",
+                "everyone here"
+            ],
+            "common_contexts": [
+                "motivational speech",
+                "team settings",
+                "community discussions"
+            ]
+        },
+        "idiomatic_us_vs_them": {
+            "type": "abstract",
+            "category": "social_division",
+            "features": {
+                "tone": "contrastive",
+                "usage": "figurative",
+                "context": "group_boundary"
+            },
+            "synonyms": [
+                "our side",
+                "our group",
+                "the in‑group"
+            ],
+            "common_contexts": [
+                "conflict framing",
+                "political rhetoric",
+                "sports rivalry"
+            ]
+        },
+        "slang_self_reference": {
+            "type": "abstract",
+            "category": "slang",
+            "features": {
+                "tone": "casual",
+                "usage": "self_referential",
+                "context": "informal"
+            },
+            "synonyms": [
+                "me",
+                "myself",
+                "your boy/girl (contextual)"
+            ],
+            "common_contexts": [
+                "casual speech",
+                "jokes",
+                "internet slang"
+            ]
+        },
+        "poetic_collective_identity": {
+            "type": "abstract",
+            "category": "literary_device",
+            "features": {
+                "tone": "symbolic",
+                "usage": "metaphorical",
+                "context": "collective_voice"
+            },
+            "synonyms": [
+                "the people",
+                "the collective",
+                "our kind"
+            ],
+            "common_contexts": [
+                "poetry",
+                "narration",
+                "philosophical writing"
+            ]
+        }
+    },
+    "they": {
+        "personal_pronoun_plural_people": {
+            "type": "pronoun",
+            "category": "plural_people",
+            "features": {
+                "number": "plural",
+                "reference": "people",
+                "usage": "subject"
+            },
+            "synonyms": [
+                "those people",
+                "them (object form)",
+                "the group"
+            ],
+            "common_contexts": [
+                "group actions",
+                "describing others",
+                "storytelling",
+                "reports",
+                "conversation"
+            ]
+        },
+        "personal_pronoun_singular_neutral": {
+            "type": "pronoun",
+            "category": "gender_neutral_singular",
+            "features": {
+                "number": "singular",
+                "gender": "neutral",
+                "usage": "subject"
+            },
+            "synonyms": [
+                "that person",
+                "them (object form)",
+                "the individual"
+            ],
+            "common_contexts": [
+                "gender-neutral reference",
+                "unknown gender",
+                "nonbinary identity",
+                "formal writing",
+                "casual speech"
+            ]
+        },
+        "impersonal_pronoun": {
+            "type": "pronoun",
+            "category": "impersonal_reference",
+            "features": {
+                "reference": "unspecified",
+                "scope": "general",
+                "tone": "informal"
+            },
+            "synonyms": [
+                "people in general",
+                "others",
+                "folks"
+            ],
+            "common_contexts": [
+                "general statements",
+                "cultural commentary",
+                "social norms",
+                "informal speech",
+                "opinions"
+            ]
+        },
+        "metonymic_group_reference": {
+            "type": "abstract",
+            "category": "institution_or_group",
+            "features": {
+                "reference": "organization",
+                "tone": "informal",
+                "scope": "collective"
+            },
+            "synonyms": [
+                "the authorities",
+                "the company",
+                "the organization",
+                "the officials"
+            ],
+            "common_contexts": [
+                "discussing institutions",
+                "politics",
+                "corporations",
+                "bureaucracy",
+                "decision-making"
+            ]
+        },
+        "slang_collective_identity": {
+            "type": "slang",
+            "category": "group_identity",
+            "features": {
+                "tone": "casual",
+                "reference": "in-group",
+                "emotion": "supportive"
+            },
+            "synonyms": [
+                "the squad",
+                "the crew",
+                "the community"
+            ],
+            "common_contexts": [
+                "internet culture",
+                "social media",
+                "community bonding",
+                "fandoms",
+                "casual conversation"
+            ]
+        },
+        "ambiguous_reference_placeholder": {
+            "type": "abstract",
+            "category": "uncertain_reference",
+            "features": {
+                "meaning": "context-dependent",
+                "clarity": "variable",
+                "usage": "placeholder"
+            },
+            "synonyms": [
+                "those ones",
+                "whoever they are"
+            ],
+            "common_contexts": [
+                "mystery",
+                "unclear subjects",
+                "narration",
+                "speculation",
+                "indirect reference"
+            ]
+        }
+    },
+    "them": {
+        "pronoun_reference": {
+            "type": "abstract",
+            "category": "pronoun",
+            "features": {
+                "number": "plural",
+                "person": "third",
+                "gender": "neutral"
+            },
+            "synonyms": [
+                "those people",
+                "those ones",
+                "they",
+                "that group"
+            ],
+            "common_contexts": [
+                "referring to multiple people",
+                "gender‑neutral reference",
+                "unknown individuals",
+                "groups in conversation",
+                "formal or informal speech"
+            ]
+        },
+        "singular_gender_neutral": {
+            "type": "abstract",
+            "category": "pronoun",
+            "features": {
+                "number": "singular",
+                "gender": "neutral",
+                "inclusive": "yes"
+            },
+            "synonyms": [
+                "that person",
+                "they",
+                "themself",
+                "someone"
+            ],
+            "common_contexts": [
+                "referring to a person of unknown gender",
+                "inclusive language",
+                "nonbinary identity",
+                "formal writing",
+                "casual conversation"
+            ]
+        },
+        "object_reference": {
+            "type": "object",
+            "category": "collective_items",
+            "features": {
+                "count": "multiple",
+                "tangible": "varies",
+                "generic": "yes"
+            },
+            "synonyms": [
+                "those items",
+                "those things",
+                "that set",
+                "those objects"
+            ],
+            "common_contexts": [
+                "pointing to multiple objects",
+                "inventory discussion",
+                "instructions",
+                "describing groups of items",
+                "everyday speech"
+            ]
+        },
+        "slang_emphasis": {
+            "type": "abstract",
+            "category": "slang",
+            "features": {
+                "tone": "emphatic",
+                "usage": "informal",
+                "emotion": "strong"
+            },
+            "synonyms": [
+                "those people!",
+                "them folks!",
+                "them!",
+                "those ones!"
+            ],
+            "common_contexts": [
+                "expressing admiration",
+                "expressing frustration",
+                "internet slang",
+                "casual storytelling",
+                "emotional emphasis"
+            ]
+        },
+        "antagonistic_or_othering": {
+            "type": "abstract",
+            "category": "social_grouping",
+            "features": {
+                "tone": "negative",
+                "distance": "social",
+                "grouping": "outsiders"
+            },
+            "synonyms": [
+                "the others",
+                "those people",
+                "outsiders",
+                "that group"
+            ],
+            "common_contexts": [
+                "conflict situations",
+                "us‑vs‑them framing",
+                "debates",
+                "group identity discussions",
+                "narratives about opposition"
+            ]
+        },
+        "idiomatic_expression": {
+            "type": "abstract",
+            "category": "idiom",
+            "features": {
+                "meaning": "varies",
+                "contextual": "yes",
+                "figurative": "yes"
+            },
+            "synonyms": [
+                "those ones",
+                "that group",
+                "they"
+            ],
+            "common_contexts": [
+                "storytelling",
+                "sarcasm",
+                "humor",
+                "figurative speech",
+                "cultural expressions"
+            ]
+        }
+    },
+    "my": {
+        "possessive_determiner": {
+            "type": "pronoun",
+            "category": "possessive determiner",
+            "features": {
+                "function": "shows ownership",
+                "person": "first-person",
+                "number": "singular"
+            },
+            "synonyms": [
+                "mine",
+                "belonging to me"
+            ],
+            "common_contexts": [
+                "introducing owned items",
+                "describing relationships",
+                "identifying personal belongings"
+            ]
+        },
+        "emphatic_expression": {
+            "type": "abstract",
+            "category": "intensifier",
+            "features": {
+                "tone": "emotional",
+                "usage": "exclamatory",
+                "register": "informal"
+            },
+            "synonyms": [
+                "oh my",
+                "my goodness",
+                "my word"
+            ],
+            "common_contexts": [
+                "surprise",
+                "shock",
+                "excitement",
+                "concern"
+            ]
+        },
+        "idiomatic_marker": {
+            "type": "abstract",
+            "category": "idiom component",
+            "features": {
+                "role": "fixed phrase",
+                "meaning": "context-dependent"
+            },
+            "synonyms": [
+                "(varies by idiom)"
+            ],
+            "common_contexts": [
+                "expressions like 'my bad'",
+                "phrases like 'my pleasure'",
+                "colloquial speech"
+            ]
+        },
+        "affectionate_reference": {
+            "type": "abstract",
+            "category": "relational modifier",
+            "features": {
+                "tone": "warm",
+                "usage": "personal",
+                "context": "relationships"
+            },
+            "synonyms": [
+                "my dear",
+                "my love"
+            ],
+            "common_contexts": [
+                "romantic speech",
+                "family interactions",
+                "close friendships"
+            ]
+        }
+    },
+    "mine": {
+        "pronoun_possessive": {
+            "type": "abstract",
+            "category": "possessive_pronoun",
+            "features": {
+                "function": "ownership",
+                "form": "independent",
+                "person": "first"
+            },
+            "synonyms": [
+                "my own",
+                "belonging to me"
+            ],
+            "common_contexts": [
+                "ownership statements",
+                "contrasts with others",
+                "informal speech",
+                "clarifying possession"
+            ]
+        },
+        "noun_resource_extraction": {
+            "type": "object",
+            "category": "industrial_site",
+            "features": {
+                "purpose": "resource extraction",
+                "environment": "underground",
+                "materials": "minerals"
+            },
+            "synonyms": [
+                "pit",
+                "shaft",
+                "quarry"
+            ],
+            "common_contexts": [
+                "geology",
+                "industry",
+                "labor",
+                "natural resources"
+            ]
+        },
+        "verb_extraction": {
+            "type": "action",
+            "category": "resource_extraction",
+            "features": {
+                "action": "excavate",
+                "goal": "obtain minerals",
+                "method": "digging"
+            },
+            "synonyms": [
+                "excavate",
+                "dig",
+                "extract"
+            ],
+            "common_contexts": [
+                "mining operations",
+                "geology",
+                "industry"
+            ]
+        },
+        "noun_explosive_device": {
+            "type": "object",
+            "category": "weapon",
+            "features": {
+                "trigger": "pressure",
+                "purpose": "detonation",
+                "form": "buried"
+            },
+            "synonyms": [
+                "landmine",
+                "explosive",
+                "IED"
+            ],
+            "common_contexts": [
+                "military zones",
+                "conflict areas",
+                "safety warnings"
+            ]
+        },
+        "verb_place_explosive": {
+            "type": "action",
+            "category": "weapon_deployment",
+            "features": {
+                "action": "plant explosive",
+                "method": "concealed",
+                "purpose": "detonation"
+            },
+            "synonyms": [
+                "plant",
+                "deploy",
+                "bury"
+            ],
+            "common_contexts": [
+                "military operations",
+                "strategy discussions"
+            ]
+        },
+        "idiom_claim": {
+            "type": "abstract",
+            "category": "expression",
+            "features": {
+                "meaning": "claim ownership",
+                "tone": "assertive",
+                "usage": "informal"
+            },
+            "synonyms": [
+                "dibs",
+                "called it",
+                "reserved"
+            ],
+            "common_contexts": [
+                "games",
+                "casual conversation",
+                "competition for items"
+            ]
+        }
+    },
+    "your": {
+        "type": "pronoun",
+        "category": "possessive",
+        "features": {
+            "second_person": "yes",
+            "plural": "yes",
+            "singular": "yes"
+        },
+        "synonyms": [
+            "yours",
+            "thy",
+            "thine"
+        ],
+        "common_contexts": [
+            "ownership",
+            "relationship",
+            "familiarity"
+        ]
+    },
+    "yours": {
+        "possessive_pronoun": {
+            "type": "abstract",
+            "category": "grammar",
+            "features": {
+                "function": "ownership",
+                "form": "pronoun",
+                "person": "second"
+            },
+            "synonyms": [
+                "your one",
+                "belonging to you"
+            ],
+            "common_contexts": [
+                "identifying ownership",
+                "contrasting possessions",
+                "formal writing",
+                "informal speech"
+            ]
+        },
+        "emphatic_expression": {
+            "type": "abstract",
+            "category": "emphasis",
+            "features": {
+                "tone": "assertive",
+                "usage": "contrast",
+                "register": "informal"
+            },
+            "synonyms": [
+                "your responsibility",
+                "your issue",
+                "your problem"
+            ],
+            "common_contexts": [
+                "arguments",
+                "clarifying responsibility",
+                "emotional conversations",
+                "conflict situations"
+            ]
+        },
+        "closing_salutation": {
+            "type": "abstract",
+            "category": "communication",
+            "features": {
+                "tone": "formal",
+                "placement": "signature",
+                "function": "sign-off"
+            },
+            "synonyms": [
+                "yours truly",
+                "yours sincerely"
+            ],
+            "common_contexts": [
+                "letters",
+                "emails",
+                "formal correspondence",
+                "professional communication"
+            ]
+        },
+        "idiomatic_usage": {
+            "type": "abstract",
+            "category": "idiom",
+            "features": {
+                "meaning": "belonging",
+                "tone": "colloquial",
+                "flexibility": "context-dependent"
+            },
+            "synonyms": [
+                "your stuff",
+                "your things"
+            ],
+            "common_contexts": [
+                "casual speech",
+                "sharing items",
+                "discussing property",
+                "everyday conversation"
+            ]
+        }
+    },
+    "his": {
+        "possessive_determiner": {
+            "type": "pronoun",
+            "category": "possessive determiner",
+            "features": {
+                "function": "shows ownership",
+                "person": "third male",
+                "usage": "before noun"
+            },
+            "synonyms": [
+                "belonging to him",
+                "of him"
+            ],
+            "common_contexts": [
+                "describing ownership",
+                "identifying relationships",
+                "referring to male subject",
+                "narrative descriptions"
+            ]
+        },
+        "possessive_pronoun": {
+            "type": "pronoun",
+            "category": "possessive pronoun",
+            "features": {
+                "function": "replaces noun",
+                "person": "third male",
+                "usage": "stands alone"
+            },
+            "synonyms": [
+                "his own",
+                "that of him"
+            ],
+            "common_contexts": [
+                "ownership emphasis",
+                "avoiding repetition",
+                "comparisons",
+                "dialogue"
+            ]
+        },
+        "archaic_genitive": {
+            "type": "linguistic form",
+            "category": "archaic genitive",
+            "features": {
+                "style": "old-fashioned",
+                "usage": "poetic",
+                "register": "formal"
+            },
+            "synonyms": [
+                "’s",
+                "of him"
+            ],
+            "common_contexts": [
+                "historical texts",
+                "poetry",
+                "religious writing"
+            ]
+        },
+        "slang_emphasis": {
+            "type": "slang",
+            "category": "emphatic descriptor",
+            "features": {
+                "tone": "casual",
+                "usage": "praise",
+                "context": "informal"
+            },
+            "synonyms": [
+                "his vibe",
+                "his style"
+            ],
+            "common_contexts": [
+                "compliments",
+                "social media",
+                "casual conversation"
+            ]
+        }
+    },
+    "hers": {
+        "type": "pronoun",
+        "category": "possessive",
+        "features": {
+            "gender": "feminine",
+            "number": "singular",
+            "person": "third"
+        },
+        "synonyms": [
+            "belonging to her",
+            "of her",
+            "herselves (plural)"
+        ],
+        "common_contexts": [
+            "ownership",
+            "attribution",
+            "identification"
+        ]
+    },
+    "its": {
+        "type": "pronoun",
+        "category": "possessive",
+        "features": {
+            "function": "indicates possession",
+            "gender": "neutral",
+            "number": "singular/plural"
+        },
+        "synonyms": [
+            "belonging to it"
+        ],
+        "common_contexts": [
+            "describing ownership",
+            "referring to non-human entities",
+            "formal writing",
+            "everyday conversation",
+            "legal documents"
+        ]
+    },
+    "our": {
+        "possessive_pronoun_collective": {
+            "type": "abstract",
+            "category": "pronoun",
+            "features": {
+                "ownership": "shared",
+                "number": "plural",
+                "person": "first"
+            },
+            "synonyms": [
+                "belonging-to-us",
+                "shared-by-us",
+                "ours"
+            ],
+            "common_contexts": [
+                "group identity",
+                "shared responsibility",
+                "collective ownership",
+                "team settings",
+                "family contexts"
+            ]
+        },
+        "inclusive_group_reference": {
+            "type": "abstract",
+            "category": "collective_identity",
+            "features": {
+                "scope": "broad",
+                "tone": "inclusive",
+                "usage": "contextual"
+            },
+            "synonyms": [
+                "our people",
+                "our community",
+                "our side"
+            ],
+            "common_contexts": [
+                "cultural identity",
+                "national identity",
+                "organizational belonging",
+                "sports fandom",
+                "political groups"
+            ]
+        },
+        "rhetorical_or_emphatic_use": {
+            "type": "abstract",
+            "category": "rhetorical_device",
+            "features": {
+                "tone": "persuasive",
+                "effect": "unity",
+                "register": "formal"
+            },
+            "synonyms": [
+                "collectively",
+                "together",
+                "as one"
+            ],
+            "common_contexts": [
+                "speeches",
+                "motivational statements",
+                "public addresses",
+                "campaign messaging",
+                "mission statements"
+            ]
+        },
+        "idiomatic_or_poetic_use": {
+            "type": "abstract",
+            "category": "figurative_language",
+            "features": {
+                "tone": "expressive",
+                "meaning": "symbolic",
+                "usage": "creative"
+            },
+            "synonyms": [
+                "shared essence",
+                "our spirit",
+                "our story"
+            ],
+            "common_contexts": [
+                "poetry",
+                "songwriting",
+                "literary narration",
+                "metaphorical descriptions",
+                "creative writing"
+            ]
+        }
+    },
+    "ours": {
+        "possessive_pronoun": {
+            "type": "abstract",
+            "category": "pronoun",
+            "features": {
+                "function": "shows possession",
+                "form": "plural",
+                "reference": "first-person"
+            },
+            "synonyms": [
+                "belonging to us",
+                "our own"
+            ],
+            "common_contexts": [
+                "ownership statements",
+                "group identity",
+                "contrasting possessions"
+            ]
+        },
+        "collective_identity_marker": {
+            "type": "abstract",
+            "category": "social_reference",
+            "features": {
+                "tone": "inclusive",
+                "scope": "group",
+                "usage": "emphatic"
+            },
+            "synonyms": [
+                "our group",
+                "our side"
+            ],
+            "common_contexts": [
+                "team settings",
+                "community discussions",
+                "political rhetoric",
+                "shared responsibility"
+            ]
+        },
+        "idiomatic_emphasis": {
+            "type": "abstract",
+            "category": "idiom",
+            "features": {
+                "meaning": "shared ownership",
+                "tone": "emotional",
+                "usage": "figurative"
+            },
+            "synonyms": [
+                "our thing",
+                "our domain"
+            ],
+            "common_contexts": [
+                "family expressions",
+                "cultural pride",
+                "territorial claims"
+            ]
+        }
+    },
+    "their": {
+        "possessive_pronoun": {
+            "type": "abstract",
+            "category": "grammar",
+            "features": {
+                "function": "shows possession",
+                "number": "plural-or-singular",
+                "person": "third"
+            },
+            "synonyms": [
+                "belonging to them",
+                "of them"
+            ],
+            "common_contexts": [
+                "writing",
+                "speech",
+                "formal text",
+                "casual conversation"
+            ]
+        },
+        "singular_gender_neutral": {
+            "type": "abstract",
+            "category": "inclusive_language",
+            "features": {
+                "gender": "neutral",
+                "reference": "unknown-person",
+                "usage": "common"
+            },
+            "synonyms": [
+                "his or her",
+                "one's"
+            ],
+            "common_contexts": [
+                "gender-neutral writing",
+                "policies",
+                "instructions",
+                "modern speech"
+            ]
+        },
+        "collective_group_reference": {
+            "type": "abstract",
+            "category": "group_identity",
+            "features": {
+                "scope": "group",
+                "ownership": "shared",
+                "tone": "neutral"
+            },
+            "synonyms": [
+                "the group's",
+                "belonging to them"
+            ],
+            "common_contexts": [
+                "team settings",
+                "family references",
+                "organizational contexts"
+            ]
+        },
+        "idiomatic_emphasis": {
+            "type": "abstract",
+            "category": "idiom",
+            "features": {
+                "tone": "emphatic",
+                "usage": "informal",
+                "meaning": "strong-ownership"
+            },
+            "synonyms": [
+                "their own",
+                "truly theirs"
+            ],
+            "common_contexts": [
+                "storytelling",
+                "emotional emphasis",
+                "expressive speech"
+            ]
+        }
+    },
+    "theirs": [
+        {
+            "type": "possessive pronoun",
+            "category": "grammar",
+            "features": {
+                "function": "third-person plural",
+                "ownership": "indicates possession"
+            },
+            "synonyms": [
+                "belonging to them"
+            ],
+            "common_contexts": [
+                "discussing group ownership",
+                "referring to multiple people's items",
+                "legal documents"
+            ]
+        }
+    ],
+    "myself": [
+        {
+            "type": "pronoun",
+            "category": "reflexive",
+            "features": {
+                "person": "first",
+                "number": "singular"
+            },
+            "synonyms": [
+                "me",
+                "myself",
+                "mine"
+            ],
+            "common_contexts": [
+                "self-reference",
+                "emphasis",
+                "direct object"
+            ]
+        },
+        {
+            "type": "abstract",
+            "category": "identity",
+            "features": {
+                "self-awareness": "personal",
+                "individuality": "unique"
+            },
+            "synonyms": [
+                "self",
+                "identity",
+                "being"
+            ],
+            "common_contexts": [
+                "introspection",
+                "self-improvement",
+                "philosophy"
+            ]
+        },
+        {
+            "type": "action",
+            "category": "self-care",
+            "features": {
+                "activity": "personal",
+                "intention": "well-being"
+            },
+            "synonyms": [
+                "self-care",
+                "self-love",
+                "self-preservation"
+            ],
+            "common_contexts": [
+                "health",
+                "mental well-being",
+                "personal development"
+            ]
+        }
+    ],
+    "yourself": [
+        {
+            "type": "pronoun",
+            "category": "reflexive",
+            "features": {
+                "person": "second",
+                "number": "singular"
+            },
+            "synonyms": [
+                "yourselves",
+                "thyself"
+            ],
+            "common_contexts": [
+                "self-reflection",
+                "personal responsibility",
+                "direct address"
+            ]
+        },
+        {
+            "type": "abstract",
+            "category": "identity",
+            "features": {
+                "self-reference": "singular",
+                "emphasis": "personal"
+            },
+            "synonyms": [
+                "oneself",
+                "your own self"
+            ],
+            "common_contexts": [
+                "self-improvement",
+                "personal growth",
+                "introspection"
+            ]
+        }
+    ],
+    "herself": {
+        "reflexive_pronoun": {
+            "type": "pronoun",
+            "category": "reflexive",
+            "features": {
+                "person": "third",
+                "gender": "female",
+                "usage": "self-reference"
+            },
+            "synonyms": [
+                "her own person",
+                "she herself"
+            ],
+            "common_contexts": [
+                "emphasis in statements",
+                "referring back to subject",
+                "formal writing",
+                "narration",
+                "dialogue"
+            ]
+        },
+        "emphatic_usage": {
+            "type": "abstract",
+            "category": "emphasis",
+            "features": {
+                "tone": "assertive",
+                "focus": "subject",
+                "function": "intensifier"
+            },
+            "synonyms": [
+                "personally",
+                "in person",
+                "on her own"
+            ],
+            "common_contexts": [
+                "clarifying responsibility",
+                "highlighting independence",
+                "contrasting with others",
+                "formal speech",
+                "storytelling"
+            ]
+        },
+        "identity_or_selfhood": {
+            "type": "abstract",
+            "category": "self-concept",
+            "features": {
+                "meaning": "inner self",
+                "context": "philosophical",
+                "tone": "reflective"
+            },
+            "synonyms": [
+                "her identity",
+                "her being",
+                "her nature"
+            ],
+            "common_contexts": [
+                "introspection",
+                "psychology",
+                "philosophy",
+                "character development",
+                "personal growth"
+            ]
+        },
+        "colloquial_or_stylistic": {
+            "type": "expression",
+            "category": "informal emphasis",
+            "features": {
+                "tone": "casual",
+                "function": "highlight",
+                "style": "spoken"
+            },
+            "synonyms": [
+                "the lady herself",
+                "the woman herself"
+            ],
+            "common_contexts": [
+                "introductions",
+                "humorous tone",
+                "light commentary",
+                "storytelling",
+                "casual conversation"
+            ]
+        }
+    },
+    "itself": {
+        "reflexive_pronoun_core": {
+            "type": "pronoun",
+            "category": "reflexive",
+            "features": {
+                "function": "self-reference",
+                "number": "singular",
+                "gender": "neutral"
+            },
+            "synonyms": [
+                "the thing itself",
+                "it alone"
+            ],
+            "common_contexts": [
+                "grammar",
+                "formal writing",
+                "emphasis",
+                "clarification"
+            ]
+        },
+        "emphatic_usage": {
+            "type": "abstract",
+            "category": "emphasis",
+            "features": {
+                "tone": "intensifying",
+                "focus": "specificity",
+                "usage": "highlighting"
+            },
+            "synonyms": [
+                "indeed",
+                "in fact",
+                "it alone"
+            ],
+            "common_contexts": [
+                "formal speech",
+                "rhetoric",
+                "contrast",
+                "precision"
+            ]
+        },
+        "philosophical_concept": {
+            "type": "abstract",
+            "category": "metaphysical_term",
+            "features": {
+                "meaning": "essence",
+                "scope": "conceptual",
+                "tone": "analytical"
+            },
+            "synonyms": [
+                "essence",
+                "intrinsic nature",
+                "the thing-in-itself"
+            ],
+            "common_contexts": [
+                "philosophy",
+                "theory",
+                "ontology",
+                "metaphysics"
+            ]
+        },
+        "idiomatic_usage": {
+            "type": "abstract",
+            "category": "idiom",
+            "features": {
+                "meaning": "self-contained",
+                "tone": "figurative",
+                "usage": "expression"
+            },
+            "synonyms": [
+                "on its own",
+                "by itself",
+                "alone"
+            ],
+            "common_contexts": [
+                "conversation",
+                "storytelling",
+                "descriptions",
+                "explanations"
+            ]
+        },
+        "self-operating_reference": {
+            "type": "abstract",
+            "category": "autonomy_reference",
+            "features": {
+                "meaning": "self-functioning",
+                "context": "independent",
+                "tone": "neutral"
+            },
+            "synonyms": [
+                "automatically",
+                "independently",
+                "self-sufficiently"
+            ],
+            "common_contexts": [
+                "technology",
+                "mechanics",
+                "systems",
+                "automation"
+            ]
+        }
+    },
+    "ourselves": {
+        "interpretation_1": {
+            "type": "pronoun",
+            "category": "reflexive",
+            "features": {
+                "person": "first-person plural",
+                "function": "self-reference",
+                "usage": "reflexive"
+            },
+            "synonyms": [
+                "us",
+                "we ourselves",
+                "our own group"
+            ],
+            "common_contexts": [
+                "group actions",
+                "self-reflection",
+                "instructions",
+                "collective responsibility",
+                "emphasis in speech"
+            ]
+        },
+        "interpretation_2": {
+            "type": "abstract",
+            "category": "identity",
+            "features": {
+                "meaning": "selfhood",
+                "scope": "collective",
+                "tone": "philosophical"
+            },
+            "synonyms": [
+                "our identity",
+                "our being",
+                "our nature"
+            ],
+            "common_contexts": [
+                "philosophy",
+                "self-discovery",
+                "group introspection",
+                "motivational speech",
+                "ethical discussions"
+            ]
+        },
+        "interpretation_3": {
+            "type": "abstract",
+            "category": "responsibility",
+            "features": {
+                "focus": "accountability",
+                "tone": "collective",
+                "implication": "ownership"
+            },
+            "synonyms": [
+                "our duty",
+                "our role",
+                "our accountability"
+            ],
+            "common_contexts": [
+                "teamwork",
+                "organizational culture",
+                "leadership messaging",
+                "problem-solving",
+                "goal-setting"
+            ]
+        },
+        "interpretation_4": {
+            "type": "idiomatic",
+            "category": "emphasis",
+            "features": {
+                "purpose": "intensifier",
+                "tone": "emphatic",
+                "usage": "colloquial"
+            },
+            "synonyms": [
+                "we personally",
+                "we alone",
+                "we specifically"
+            ],
+            "common_contexts": [
+                "storytelling",
+                "clarification",
+                "contrast",
+                "emotional emphasis",
+                "informal speech"
+            ]
+        }
+    },
+    "yourselves": {
+        "interpretation_1": {
+            "type": "pronoun",
+            "category": "reflexive",
+            "features": {
+                "number": "plural",
+                "person": "second",
+                "function": "self-reference"
+            },
+            "synonyms": [
+                "you all",
+                "you yourselves",
+                "you folks",
+                "you lot",
+                "you people"
+            ],
+            "common_contexts": [
+                "instructions",
+                "warnings",
+                "group emphasis",
+                "collective responsibility",
+                "formal speech"
+            ]
+        },
+        "interpretation_2": {
+            "type": "abstract",
+            "category": "identity",
+            "features": {
+                "meaning": "selfhood",
+                "scope": "collective",
+                "tone": "introspective"
+            },
+            "synonyms": [
+                "your own identities",
+                "your beings",
+                "your nature",
+                "your essence"
+            ],
+            "common_contexts": [
+                "philosophical discussion",
+                "self-reflection",
+                "motivational speech",
+                "group identity",
+                "ethical guidance"
+            ]
+        },
+        "interpretation_3": {
+            "type": "idiomatic",
+            "category": "emphasis",
+            "features": {
+                "usage": "intensifier",
+                "tone": "assertive",
+                "focus": "group agency"
+            },
+            "synonyms": [
+                "you alone",
+                "you independently",
+                "you personally"
+            ],
+            "common_contexts": [
+                "encouragement",
+                "asserting responsibility",
+                "highlighting autonomy",
+                "motivational contexts"
+            ]
+        },
+        "interpretation_4": {
+            "type": "figurative",
+            "category": "collective persona",
+            "features": {
+                "meaning": "group character",
+                "tone": "descriptive",
+                "context": "metaphorical"
+            },
+            "synonyms": [
+                "your collective selves",
+                "your shared identity",
+                "your group persona"
+            ],
+            "common_contexts": [
+                "team-building",
+                "cultural commentary",
+                "group dynamics",
+                "narrative description"
+            ]
+        }
+    },
+    "themselves": [
+        {
+            "type": "pronoun",
+            "category": "reflexive",
+            "features": {
+                "person": "third",
+                "number": "plural",
+                "case": "objective"
+            },
+            "synonyms": [
+                "themself",
+                "theirselves"
+            ],
+            "common_contexts": [
+                "self-reference",
+                "emphasis",
+                "clarity in group actions"
+            ]
+        }
+    ],
+    "who": {
+        "type": "pronoun",
+        "category": "interrogative/relative",
+        "features": {
+            "usage": "question/relation",
+            "reference": "person",
+            "function": "subject/object"
+        },
+        "synonyms": [
+            "whom",
+            "whose",
+            "which person"
+        ],
+        "common_contexts": [
+            "questions",
+            "relative clauses",
+            "formal writing",
+            "informal speech",
+            "identification"
+        ]
+    },
+    "whom": {
+        "interpretation_1": {
+            "type": "pronoun",
+            "category": "objective-case",
+            "features": {
+                "function": "object-pronoun",
+                "formality": "formal",
+                "role": "receiver"
+            },
+            "synonyms": [
+                "who (object)",
+                "the person whom",
+                "the one whom"
+            ],
+            "common_contexts": [
+                "formal writing",
+                "academic texts",
+                "legal language",
+                "polite inquiries",
+                "relative clauses"
+            ]
+        },
+        "interpretation_2": {
+            "type": "abstract",
+            "category": "identity-reference",
+            "features": {
+                "meaning": "unknown-person",
+                "tone": "rhetorical",
+                "usage": "philosophical"
+            },
+            "synonyms": [
+                "which person",
+                "what individual"
+            ],
+            "common_contexts": [
+                "rhetorical questions",
+                "philosophical discussion",
+                "poetic language"
+            ]
+        },
+        "interpretation_3": {
+            "type": "slang",
+            "category": "playful-speech",
+            "features": {
+                "tone": "humorous",
+                "usage": "mock-formal",
+                "context": "casual"
+            },
+            "synonyms": [
+                "who",
+                "who dat",
+                "which one"
+            ],
+            "common_contexts": [
+                "jokes",
+                "internet memes",
+                "sarcastic replies",
+                "playful banter"
+            ]
+        },
+        "interpretation_4": {
+            "type": "metaphorical",
+            "category": "personification",
+            "features": {
+                "meaning": "unknown-agent",
+                "tone": "dramatic",
+                "usage": "narrative"
+            },
+            "synonyms": [
+                "the culprit",
+                "the responsible one"
+            ],
+            "common_contexts": [
+                "storytelling",
+                "mystery narration",
+                "dramatic emphasis"
+            ]
+        }
+    },
+    "whose": {
+        "possessive_pronoun": {
+            "type": "pronoun",
+            "category": "possessive",
+            "features": {
+                "function": "ownership",
+                "form": "interrogative",
+                "relation": "possession"
+            },
+            "synonyms": [
+                "of whom",
+                "belonging to whom"
+            ],
+            "common_contexts": [
+                "questions",
+                "formal writing",
+                "identifying ownership"
+            ]
+        },
+        "relative_pronoun": {
+            "type": "pronoun",
+            "category": "relative",
+            "features": {
+                "function": "linking",
+                "relation": "possession",
+                "usage": "clause connector"
+            },
+            "synonyms": [
+                "of which",
+                "belonging to which"
+            ],
+            "common_contexts": [
+                "descriptive clauses",
+                "formal writing",
+                "object descriptions"
+            ]
+        },
+        "abstract_possession": {
+            "type": "abstract",
+            "category": "attribution",
+            "features": {
+                "function": "association",
+                "scope": "non-physical",
+                "usage": "conceptual link"
+            },
+            "synonyms": [
+                "associated with",
+                "attributed to"
+            ],
+            "common_contexts": [
+                "ideas",
+                "responsibility",
+                "influence"
+            ]
+        },
+        "idiomatic_emphasis": {
+            "type": "expression",
+            "category": "idiomatic",
+            "features": {
+                "tone": "emphatic",
+                "usage": "rhetorical",
+                "focus": "ownership"
+            },
+            "synonyms": [
+                "who owns",
+                "who is responsible"
+            ],
+            "common_contexts": [
+                "debate",
+                "critique",
+                "rhetorical questions"
+            ]
+        }
+    },
+    "which": {
+        "type": "pronoun",
+        "category": "interrogative/relative",
+        "features": {
+            "usage": "question/clause",
+            "function": "identify/specify"
+        },
+        "synonyms": [
+            "what",
+            "that"
+        ],
+        "common_contexts": [
+            "questions",
+            "relative clauses",
+            "clarification",
+            "choices",
+            "comparisons"
+        ]
+    },
+    "that": {
+        "demonstrative_pronoun": {
+            "type": "reference",
+            "category": "pronoun",
+            "features": {
+                "distance": "far",
+                "function": "identifying",
+                "form": "neutral"
+            },
+            "synonyms": [
+                "the one",
+                "that one",
+                "it",
+                "that thing"
+            ],
+            "common_contexts": [
+                "pointing at objects",
+                "contrasting items",
+                "clarifying reference",
+                "storytelling",
+                "instructions"
+            ]
+        },
+        "relative_pronoun": {
+            "type": "connector",
+            "category": "grammar",
+            "features": {
+                "role": "clause-linking",
+                "usage": "defining",
+                "form": "neutral"
+            },
+            "synonyms": [
+                "which",
+                "who",
+                "that which"
+            ],
+            "common_contexts": [
+                "defining clauses",
+                "describing nouns",
+                "formal writing",
+                "everyday speech",
+                "explanations"
+            ]
+        },
+        "intensifier": {
+            "type": "emphasis",
+            "category": "modifier",
+            "features": {
+                "tone": "strong",
+                "usage": "emphatic",
+                "register": "informal"
+            },
+            "synonyms": [
+                "so",
+                "very",
+                "really"
+            ],
+            "common_contexts": [
+                "expressing surprise",
+                "emotional emphasis",
+                "informal speech",
+                "exaggeration",
+                "storytelling"
+            ]
+        },
+        "discourse_marker": {
+            "type": "connector",
+            "category": "speech_flow",
+            "features": {
+                "function": "topic-shift",
+                "tone": "neutral",
+                "usage": "conversational"
+            },
+            "synonyms": [
+                "well",
+                "so",
+                "then"
+            ],
+            "common_contexts": [
+                "starting explanations",
+                "transitioning topics",
+                "responding to statements",
+                "casual dialogue",
+                "narration"
+            ]
+        },
+        "idiomatic_reference": {
+            "type": "abstract",
+            "category": "idiom",
+            "features": {
+                "meaning": "situation",
+                "tone": "contextual",
+                "usage": "figurative"
+            },
+            "synonyms": [
+                "that situation",
+                "that issue",
+                "that problem"
+            ],
+            "common_contexts": [
+                "discussing events",
+                "referring to shared knowledge",
+                "hinting at sensitive topics",
+                "metaphorical speech",
+                "indirect references"
+            ]
+        }
+    },
+    "what": {
+        "type": "pronoun",
+        "category": "interrogative",
+        "features": {
+            "usage": "question word",
+            "function": "identifies noun"
+        },
+        "synonyms": [
+            "which",
+            "who",
+            "that"
+        ],
+        "common_contexts": [
+            "questions",
+            "indirect queries",
+            "relative clauses"
+        ]
+    },
+    "whatever": {
+        "interpretation_1": {
+            "type": "pronoun",
+            "category": "indefinite reference",
+            "features": {
+                "meaning": "anything",
+                "tone": "neutral",
+                "flexibility": "broad"
+            },
+            "synonyms": [
+                "anything",
+                "no matter what",
+                "whichever",
+                "anything at all"
+            ],
+            "common_contexts": [
+                "general statements",
+                "uncertain choices",
+                "open-ended conditions",
+                "broad permissions",
+                "casual conversation"
+            ]
+        },
+        "interpretation_2": {
+            "type": "expression",
+            "category": "dismissive slang",
+            "features": {
+                "tone": "dismissive",
+                "attitude": "indifferent",
+                "register": "informal"
+            },
+            "synonyms": [
+                "fine",
+                "whatever you say",
+                "sure",
+                "okay then"
+            ],
+            "common_contexts": [
+                "arguments",
+                "teen slang",
+                "sarcasm",
+                "conflict avoidance",
+                "casual disagreement"
+            ]
+        },
+        "interpretation_3": {
+            "type": "expression",
+            "category": "indifference",
+            "features": {
+                "tone": "neutral",
+                "attitude": "unconcerned",
+                "usage": "broad"
+            },
+            "synonyms": [
+                "either way",
+                "doesn't matter",
+                "anything works",
+                "no preference"
+            ],
+            "common_contexts": [
+                "decision-making",
+                "low-stakes choices",
+                "casual planning",
+                "flexible preferences",
+                "informal conversation"
+            ]
+        },
+        "interpretation_4": {
+            "type": "idiom",
+            "category": "open-ended allowance",
+            "features": {
+                "meaning": "any option",
+                "tone": "permissive",
+                "scope": "wide"
+            },
+            "synonyms": [
+                "anything goes",
+                "whatever works",
+                "choose freely"
+            ],
+            "common_contexts": [
+                "instructions",
+                "creative tasks",
+                "problem-solving",
+                "open rules",
+                "flexible guidelines"
+            ]
+        },
+        "interpretation_5": {
+            "type": "adjective",
+            "category": "unspecified descriptor",
+            "features": {
+                "meaning": "any kind",
+                "precision": "low",
+                "tone": "neutral"
+            },
+            "synonyms": [
+                "any",
+                "random",
+                "unspecified"
+            ],
+            "common_contexts": [
+                "describing objects",
+                "uncertain categories",
+                "broad classification",
+                "informal speech",
+                "general descriptions"
+            ]
+        }
+    },
+    "whichever": {
+        "interpretation_1": {
+            "type": "pronoun",
+            "category": "indefinite selector",
+            "features": {
+                "reference": "non-specific",
+                "choice": "open-ended",
+                "flexibility": "context-dependent"
+            },
+            "synonyms": [
+                "any one",
+                "no matter which",
+                "whatever one",
+                "either",
+                "any"
+            ],
+            "common_contexts": [
+                "instructions",
+                "options",
+                "uncertain choice",
+                "open selection",
+                "conditional statements"
+            ]
+        },
+        "interpretation_2": {
+            "type": "abstract",
+            "category": "decision-making",
+            "features": {
+                "ambiguity": "intentional",
+                "freedom": "unrestricted",
+                "scope": "broad"
+            },
+            "synonyms": [
+                "any option",
+                "free choice",
+                "open pick"
+            ],
+            "common_contexts": [
+                "delegating decisions",
+                "expressing indifference",
+                "flexible planning"
+            ]
+        },
+        "interpretation_3": {
+            "type": "idiomatic",
+            "category": "casual expression",
+            "features": {
+                "tone": "informal",
+                "attitude": "indifferent",
+                "usage": "dismissive"
+            },
+            "synonyms": [
+                "whatever",
+                "anything",
+                "doesn't matter"
+            ],
+            "common_contexts": [
+                "casual speech",
+                "shrugging off choices",
+                "downplaying importance"
+            ]
+        }
+    },
+    "whoever": {
+        "type": "pronoun",
+        "category": "relative pronoun",
+        "features": {
+            "usage": "indefinite",
+            "reference": "person",
+            "function": "subject/object"
+        },
+        "synonyms": [
+            "whomever",
+            "anyone",
+            "who",
+            "anybody"
+        ],
+        "common_contexts": [
+            "questions",
+            "conditional clauses",
+            "subordinate clauses"
+        ]
+    },
+    "each": {
+        "type": "pronoun",
+        "category": "distributive",
+        "features": {
+            "usage": "singular",
+            "reference": "individual items",
+            "function": "emphasis"
+        },
+        "synonyms": [
+            "every",
+            "all",
+            "any"
+        ],
+        "common_contexts": [
+            "lists",
+            "instructions",
+            "comparisons"
+        ]
+    },
+    "either": {
+        "interpretations": {
+            "distributive_pronoun": {
+                "type": "abstract",
+                "category": "pronoun",
+                "features": {
+                    "quantity": "one-of-two",
+                    "reference": "paired-items",
+                    "choice": "exclusive"
+                },
+                "synonyms": [
+                    "one",
+                    "any one",
+                    "each (of two)",
+                    "one or the other"
+                ],
+                "common_contexts": [
+                    "choices",
+                    "comparisons",
+                    "paired options",
+                    "instructions",
+                    "conditional statements"
+                ]
+            },
+            "conjunction_either_or": {
+                "type": "abstract",
+                "category": "logical-connector",
+                "features": {
+                    "structure": "paired",
+                    "meaning": "alternative",
+                    "function": "link-options"
+                },
+                "synonyms": [
+                    "or",
+                    "alternatively",
+                    "one-of-two",
+                    "optionally"
+                ],
+                "common_contexts": [
+                    "decision-making",
+                    "logic statements",
+                    "instructions",
+                    "negotiations",
+                    "planning"
+                ]
+            },
+            "adverb_emphasis": {
+                "type": "abstract",
+                "category": "intensifier",
+                "features": {
+                    "tone": "emphatic",
+                    "placement": "sentence-end",
+                    "meaning": "also/not"
+                },
+                "synonyms": [
+                    "also",
+                    "too",
+                    "likewise"
+                ],
+                "common_contexts": [
+                    "informal speech",
+                    "agreement",
+                    "negation",
+                    "casual conversation"
+                ]
+            },
+            "idiomatic_either_way": {
+                "type": "abstract",
+                "category": "idiom",
+                "features": {
+                    "meaning": "regardless",
+                    "tone": "neutral",
+                    "flexibility": "contextual"
+                },
+                "synonyms": [
+                    "regardless",
+                    "anyway",
+                    "in any case"
+                ],
+                "common_contexts": [
+                    "decision outcomes",
+                    "uncertainty",
+                    "casual speech",
+                    "problem-solving"
+                ]
+            }
+        }
+    },
+    "neither": {
+        "interpretations": {
+            "correlative_conjunction": {
+                "type": "abstract",
+                "category": "grammar",
+                "features": {
+                    "function": "negation pairing",
+                    "form": "linking word",
+                    "usage": "formal/informal"
+                },
+                "synonyms": [
+                    "not either",
+                    "nor",
+                    "not one",
+                    "no one"
+                ],
+                "common_contexts": [
+                    "paired with 'nor'",
+                    "choices exclusion",
+                    "formal writing",
+                    "logic statements",
+                    "everyday speech"
+                ]
+            },
+            "pronoun_negative_choice": {
+                "type": "abstract",
+                "category": "pronoun",
+                "features": {
+                    "reference": "two items",
+                    "meaning": "none",
+                    "tone": "neutral"
+                },
+                "synonyms": [
+                    "none",
+                    "not one",
+                    "not either"
+                ],
+                "common_contexts": [
+                    "answering questions",
+                    "clarifying options",
+                    "expressing rejection",
+                    "survey responses"
+                ]
+            },
+            "determiner_negative": {
+                "type": "abstract",
+                "category": "determiner",
+                "features": {
+                    "scope": "two items",
+                    "meaning": "zero quantity",
+                    "placement": "before noun"
+                },
+                "synonyms": [
+                    "no",
+                    "not any",
+                    "zero"
+                ],
+                "common_contexts": [
+                    "describing absence",
+                    "contrasting two items",
+                    "formal writing"
+                ]
+            },
+            "adverb_negative": {
+                "type": "abstract",
+                "category": "adverb",
+                "features": {
+                    "function": "negation",
+                    "tone": "emphatic",
+                    "usage": "paired"
+                },
+                "synonyms": [
+                    "not either",
+                    "in no case"
+                ],
+                "common_contexts": [
+                    "emphatic denial",
+                    "paired with 'nor'",
+                    "formal tone"
+                ]
+            },
+            "idiomatic_emphasis": {
+                "type": "abstract",
+                "category": "idiom",
+                "features": {
+                    "tone": "emphatic",
+                    "meaning": "reject both",
+                    "register": "informal"
+                },
+                "synonyms": [
+                    "no way",
+                    "not at all",
+                    "none of them"
+                ],
+                "common_contexts": [
+                    "strong refusal",
+                    "expressing frustration",
+                    "rejecting options",
+                    "casual speech"
+                ]
+            }
+        }
+    },
+    "someone": {
+        "literal_pronoun": {
+            "type": "abstract",
+            "category": "indefinite_pronoun",
+            "features": {
+                "reference": "unspecified_person",
+                "number": "singular",
+                "animacy": "human"
+            },
+            "synonyms": [
+                "somebody",
+                "a_person",
+                "one",
+                "anyone",
+                "some_individual"
+            ],
+            "common_contexts": [
+                "general_statements",
+                "unknown_identity",
+                "hypothetical_scenarios",
+                "instructions",
+                "anecdotes"
+            ]
+        },
+        "anonymous_person": {
+            "type": "abstract",
+            "category": "identity_unknown",
+            "features": {
+                "identity": "hidden",
+                "role": "unspecified",
+                "presence": "implied"
+            },
+            "synonyms": [
+                "stranger",
+                "unknown_person",
+                "unidentified_individual"
+            ],
+            "common_contexts": [
+                "mystery_situations",
+                "security_reports",
+                "witness_accounts",
+                "rumors"
+            ]
+        },
+        "metaphorical_role": {
+            "type": "abstract",
+            "category": "symbolic_person",
+            "features": {
+                "representation": "generic_human",
+                "usage": "universal",
+                "scope": "broad"
+            },
+            "synonyms": [
+                "everyman",
+                "generic_person",
+                "symbolic_individual"
+            ],
+            "common_contexts": [
+                "philosophical_discussions",
+                "moral_examples",
+                "social_commentary"
+            ]
+        },
+        "slang_or_casual": {
+            "type": "abstract",
+            "category": "informal_reference",
+            "features": {
+                "tone": "casual",
+                "intent": "non_specific",
+                "register": "informal"
+            },
+            "synonyms": [
+                "some_guy",
+                "some_girl",
+                "some_person"
+            ],
+            "common_contexts": [
+                "storytelling",
+                "casual_conversation",
+                "jokes",
+                "light_anecdotes"
+            ]
+        },
+        "implied_actor": {
+            "type": "abstract",
+            "category": "unspecified_agent",
+            "features": {
+                "agency": "implied",
+                "action": "unspecified",
+                "responsibility": "unknown"
+            },
+            "synonyms": [
+                "somebody_responsible",
+                "unknown_agent"
+            ],
+            "common_contexts": [
+                "problem_descriptions",
+                "task_assignment",
+                "accountability_discussions"
+            ]
+        }
+    },
+    "somebody": [
+        {
+            "type": "pronoun",
+            "category": "personal",
+            "features": {
+                "usage": "singular",
+                "specificity": "unspecified person",
+                "formality": "informal"
+            },
+            "synonyms": [
+                "someone",
+                "anybody",
+                "a person"
+            ],
+            "common_contexts": [
+                "casual conversation",
+                "general reference",
+                "anonymity"
+            ]
+        },
+        {
+            "type": "abstract",
+            "category": "importance",
+            "features": {
+                "meaning": "important person",
+                "connotation": "respect",
+                "usage": "figurative"
+            },
+            "synonyms": [
+                "VIP",
+                "notable",
+                "eminent"
+            ],
+            "common_contexts": [
+                "social status",
+                "achievement",
+                "recognition"
+            ]
+        },
+        {
+            "type": "slang",
+            "category": "familiarity",
+            "features": {
+                "meaning": "acquaintance",
+                "tone": "colloquial",
+                "usage": "informal"
+            },
+            "synonyms": [
+                "fella",
+                "dude",
+                "guy"
+            ],
+            "common_contexts": [
+                "friendly conversation",
+                "casual settings",
+                "peer groups"
+            ]
+        }
+    ],
+    "anyone": {
+        "general_reference": {
+            "type": "abstract",
+            "category": "indefinite_pronoun",
+            "features": {
+                "scope": "non_specific",
+                "number": "singular_or_plural",
+                "person": "unknown"
+            },
+            "synonyms": [
+                "anybody",
+                "whoever",
+                "someone",
+                "people",
+                "any_person"
+            ],
+            "common_contexts": [
+                "questions",
+                "general_statements",
+                "rules",
+                "permissions",
+                "uncertainty"
+            ]
+        },
+        "hypothetical_person": {
+            "type": "abstract",
+            "category": "hypothetical_individual",
+            "features": {
+                "identity": "undefined",
+                "role": "context_based",
+                "existence": "possible"
+            },
+            "synonyms": [
+                "some_person",
+                "any_individual",
+                "a_person",
+                "whoever"
+            ],
+            "common_contexts": [
+                "examples",
+                "warnings",
+                "instructions",
+                "moral_statements"
+            ]
+        },
+        "collective_reference": {
+            "type": "abstract",
+            "category": "group_generalization",
+            "features": {
+                "group_size": "open_ended",
+                "membership": "unspecified",
+                "scope": "broad"
+            },
+            "synonyms": [
+                "people_in_general",
+                "any_group_member",
+                "everyone_in_range"
+            ],
+            "common_contexts": [
+                "policies",
+                "public_announcements",
+                "broad_claims"
+            ]
+        },
+        "informal_emphasis": {
+            "type": "abstract",
+            "category": "colloquial_expression",
+            "features": {
+                "tone": "casual",
+                "emphasis": "broad_scope",
+                "intent": "generalization"
+            },
+            "synonyms": [
+                "anybody_at_all",
+                "whoever",
+                "someone"
+            ],
+            "common_contexts": [
+                "complaints",
+                "rhetorical_questions",
+                "casual_speech"
+            ]
+        },
+        "metaphorical_use": {
+            "type": "abstract",
+            "category": "figurative_reference",
+            "features": {
+                "meaning": "symbolic",
+                "identity": "representative",
+                "scope": "universal"
+            },
+            "synonyms": [
+                "every_soul",
+                "any_human",
+                "the_public"
+            ],
+            "common_contexts": [
+                "philosophical_statements",
+                "moral_discussions",
+                "literary_usage"
+            ]
+        }
+    },
+    "anybody": {
+        "general_pronoun": {
+            "type": "abstract",
+            "category": "indefinite_pronoun",
+            "features": {
+                "reference": "non-specific person",
+                "number": "singular",
+                "formality": "neutral"
+            },
+            "synonyms": [
+                "anyone",
+                "whoever",
+                "somebody",
+                "a person"
+            ],
+            "common_contexts": [
+                "general statements",
+                "questions",
+                "rules",
+                "uncertainty",
+                "open invitations"
+            ]
+        },
+        "emphatic_expression": {
+            "type": "abstract",
+            "category": "intensifier",
+            "features": {
+                "tone": "emphatic",
+                "usage": "informal",
+                "scope": "broad"
+            },
+            "synonyms": [
+                "absolutely anyone",
+                "literally anyone",
+                "whoever at all"
+            ],
+            "common_contexts": [
+                "emotional emphasis",
+                "complaints",
+                "exaggeration",
+                "frustration",
+                "hyperbole"
+            ]
+        },
+        "colloquial_identity_reference": {
+            "type": "abstract",
+            "category": "self-worth_expression",
+            "features": {
+                "tone": "informal",
+                "meaning": "self-evaluation",
+                "emotion": "variable"
+            },
+            "synonyms": [
+                "somebody",
+                "a person of value",
+                "someone important"
+            ],
+            "common_contexts": [
+                "self-reflection",
+                "motivational speech",
+                "casual conversation",
+                "identity discussions"
+            ]
+        },
+        "idiomatic_negative": {
+            "type": "abstract",
+            "category": "idiom",
+            "features": {
+                "tone": "informal",
+                "meaning": "nobody",
+                "usage": "hyperbolic"
+            },
+            "synonyms": [
+                "nobody",
+                "no one",
+                "not a soul"
+            ],
+            "common_contexts": [
+                "complaints",
+                "loneliness statements",
+                "lack of attention",
+                "social commentary"
+            ]
+        }
+    },
+    "everyone": [
+        {
+            "type": "pronoun",
+            "category": "indefinite",
+            "features": {
+                "scope": "universal",
+                "reference": "all people"
+            },
+            "synonyms": [
+                "everybody",
+                "all",
+                "each person"
+            ],
+            "common_contexts": [
+                "general statements",
+                "inclusive language",
+                "universal claims"
+            ]
+        }
+    ],
+    "no one": {
+        "literal_pronoun": {
+            "type": "abstract",
+            "category": "indefinite_pronoun",
+            "features": {
+                "quantity": "zero_people",
+                "reference": "human",
+                "countability": "uncountable"
+            },
+            "synonyms": [
+                "nobody",
+                "not a soul",
+                "no person",
+                "none"
+            ],
+            "common_contexts": [
+                "general statements",
+                "rules",
+                "warnings",
+                "emphasis",
+                "negation"
+            ]
+        },
+        "emphatic_expression": {
+            "type": "abstract",
+            "category": "intensifier",
+            "features": {
+                "tone": "dramatic",
+                "usage": "hyperbolic",
+                "emotion": "strong"
+            },
+            "synonyms": [
+                "absolutely nobody",
+                "not anyone",
+                "no single person"
+            ],
+            "common_contexts": [
+                "storytelling",
+                "complaints",
+                "exaggeration",
+                "humor"
+            ]
+        },
+        "social_commentary": {
+            "type": "abstract",
+            "category": "collective_reference",
+            "features": {
+                "scope": "societal",
+                "implication": "lack_of_action",
+                "tone": "critical"
+            },
+            "synonyms": [
+                "no group",
+                "no community",
+                "no authority"
+            ],
+            "common_contexts": [
+                "discussions of responsibility",
+                "civic issues",
+                "group behavior",
+                "public debates"
+            ]
+        },
+        "idiomatic_or_poetic": {
+            "type": "abstract",
+            "category": "figurative_language",
+            "features": {
+                "tone": "evocative",
+                "meaning": "absence",
+                "style": "literary"
+            },
+            "synonyms": [
+                "emptiness",
+                "silence",
+                "void"
+            ],
+            "common_contexts": [
+                "poetry",
+                "song lyrics",
+                "dramatic narration",
+                "metaphorical writing"
+            ]
+        }
+    },
+    "nobody": {
+        "literal_absence": {
+            "type": "abstract",
+            "category": "quantifier",
+            "features": {
+                "quantity": "zero people",
+                "reference": "human absence",
+                "scope": "general"
+            },
+            "synonyms": [
+                "no one",
+                "not a soul",
+                "none",
+                "zero people"
+            ],
+            "common_contexts": [
+                "statements of absence",
+                "rules",
+                "warnings",
+                "general descriptions",
+                "observations"
+            ]
+        },
+        "indefinite_pronoun": {
+            "type": "abstract",
+            "category": "pronoun",
+            "features": {
+                "person": "unspecified",
+                "count": "singular",
+                "meaning": "no person"
+            },
+            "synonyms": [
+                "no one",
+                "none",
+                "not anybody"
+            ],
+            "common_contexts": [
+                "grammar",
+                "formal writing",
+                "speech",
+                "instructions",
+                "general statements"
+            ]
+        },
+        "self_deprecating_label": {
+            "type": "abstract",
+            "category": "identity_expression",
+            "features": {
+                "tone": "negative",
+                "usage": "self-reference",
+                "connotation": "insignificance"
+            },
+            "synonyms": [
+                "nonentity",
+                "unknown",
+                "insignificant person"
+            ],
+            "common_contexts": [
+                "self-criticism",
+                "humility",
+                "emotional expression",
+                "informal speech"
+            ]
+        },
+        "dismissive_label": {
+            "type": "abstract",
+            "category": "social_judgment",
+            "features": {
+                "tone": "derogatory",
+                "target": "other person",
+                "connotation": "irrelevance"
+            },
+            "synonyms": [
+                "nonentity",
+                "irrelevant person",
+                "unimportant person"
+            ],
+            "common_contexts": [
+                "arguments",
+                "insults",
+                "social commentary",
+                "sarcasm"
+            ]
+        },
+        "mysterious_identity": {
+            "type": "abstract",
+            "category": "narrative_device",
+            "features": {
+                "role": "unknown figure",
+                "tone": "enigmatic",
+                "usage": "storytelling"
+            },
+            "synonyms": [
+                "unknown figure",
+                "unidentified person"
+            ],
+            "common_contexts": [
+                "mystery stories",
+                "riddles",
+                "folklore",
+                "dramatic narration"
+            ]
+        },
+        "idiomatic_expression": {
+            "type": "abstract",
+            "category": "idiom",
+            "features": {
+                "meaning": "no people present",
+                "tone": "informal",
+                "usage": "hyperbole"
+            },
+            "synonyms": [
+                "not a soul",
+                "no one around"
+            ],
+            "common_contexts": [
+                "casual speech",
+                "storytelling",
+                "complaints",
+                "observations"
+            ]
+        }
+    },
+    "one": [
+        {
+            "type": "pronoun",
+            "category": "indefinite",
+            "features": {
+                "usage": "singular",
+                "reference": "unspecified person or thing"
+            },
+            "synonyms": [
+                "a",
+                "an",
+                "someone",
+                "something"
+            ],
+            "common_contexts": [
+                "general reference",
+                "unspecified subject",
+                "generic example"
+            ]
+        },
+        {
+            "type": "noun",
+            "category": "quantity",
+            "features": {
+                "value": "1",
+                "representation": "numerical"
+            },
+            "synonyms": [
+                "single",
+                "unit",
+                "lone"
+            ],
+            "common_contexts": [
+                "counting",
+                "ranking",
+                "identification"
+            ]
+        },
+        {
+            "type": "adjective",
+            "category": "quantity",
+            "features": {
+                "amount": "single",
+                "comparison": "none"
+            },
+            "synonyms": [
+                "sole",
+                "only",
+                "unique"
+            ],
+            "common_contexts": [
+                "describing quantity",
+                "emphasizing singularity",
+                "excluding others"
+            ]
+        }
+    ],
+    "ones": {
+        "interpretation_1": {
+            "type": "pronoun",
+            "category": "substitute_noun",
+            "features": {
+                "number": "plural",
+                "reference": "unspecified",
+                "formality": "neutral"
+            },
+            "synonyms": [
+                "those",
+                "these",
+                "the ones",
+                "them",
+                "some"
+            ],
+            "common_contexts": [
+                "comparisons",
+                "choices",
+                "substitution",
+                "shopping",
+                "general reference"
+            ]
+        },
+        "interpretation_2": {
+            "type": "noun",
+            "category": "people_group",
+            "features": {
+                "meaning": "individuals",
+                "count": "plural",
+                "abstraction": "general"
+            },
+            "synonyms": [
+                "individuals",
+                "people",
+                "folks",
+                "persons",
+                "group"
+            ],
+            "common_contexts": [
+                "sociology",
+                "general speech",
+                "philosophy",
+                "identity discussions",
+                "collective reference"
+            ]
+        },
+        "interpretation_3": {
+            "type": "noun",
+            "category": "numerical_value",
+            "features": {
+                "value": "1s",
+                "count": "plural",
+                "context": "math"
+            },
+            "synonyms": [
+                "ones digits",
+                "units",
+                "single units"
+            ],
+            "common_contexts": [
+                "math problems",
+                "place value",
+                "counting",
+                "education",
+                "statistics"
+            ]
+        },
+        "interpretation_4": {
+            "type": "noun",
+            "category": "slang",
+            "features": {
+                "meaning": "exclusive group",
+                "tone": "informal",
+                "usage": "rare"
+            },
+            "synonyms": [
+                "the chosen",
+                "the elite",
+                "the select few"
+            ],
+            "common_contexts": [
+                "informal speech",
+                "internet slang",
+                "group identity"
+            ]
+        },
+        "interpretation_5": {
+            "type": "noun",
+            "category": "objects",
+            "features": {
+                "reference": "multiple items",
+                "specificity": "unspecified",
+                "count": "plural"
+            },
+            "synonyms": [
+                "items",
+                "objects",
+                "things",
+                "pieces"
+            ],
+            "common_contexts": [
+                "shopping",
+                "inventory",
+                "instructions",
+                "everyday conversation",
+                "categorization"
+            ]
+        }
+    },
+    "someone else": {
+        "interpretation_1": {
+            "type": "abstract",
+            "category": "other person",
+            "features": {
+                "reference": "non‑specific",
+                "identity": "unknown",
+                "relation": "external"
+            },
+            "synonyms": [
+                "another person",
+                "somebody else",
+                "others",
+                "a different person",
+                "someone different"
+            ],
+            "common_contexts": [
+                "conversation",
+                "instructions",
+                "comparisons",
+                "delegation",
+                "social situations"
+            ]
+        },
+        "interpretation_2": {
+            "type": "abstract",
+            "category": "replacement",
+            "features": {
+                "role": "substitute",
+                "focus": "alternative",
+                "contrast": "not original"
+            },
+            "synonyms": [
+                "a substitute",
+                "a stand‑in",
+                "an alternative",
+                "a replacement",
+                "another option"
+            ],
+            "common_contexts": [
+                "task delegation",
+                "problem solving",
+                "decision making",
+                "service interactions",
+                "responsibility shifting"
+            ]
+        },
+        "interpretation_3": {
+            "type": "abstract",
+            "category": "social comparison",
+            "features": {
+                "contrast": "comparison",
+                "perspective": "external",
+                "relation": "non‑self"
+            },
+            "synonyms": [
+                "other people",
+                "others",
+                "someone different",
+                "another individual"
+            ],
+            "common_contexts": [
+                "self‑reflection",
+                "motivation",
+                "social pressure",
+                "behavior comparison",
+                "expectation setting"
+            ]
+        },
+        "interpretation_4": {
+            "type": "idiom",
+            "category": "emotional distance",
+            "features": {
+                "tone": "detached",
+                "focus": "avoidance",
+                "implication": "not my problem"
+            },
+            "synonyms": [
+                "not me",
+                "someone else’s problem",
+                "let others handle it"
+            ],
+            "common_contexts": [
+                "stress avoidance",
+                "workload shifting",
+                "conflict avoidance",
+                "casual speech",
+                "humor"
+            ]
+        }
+    },
+    "anyone else": {
+        "pronoun_reference": {
+            "type": "abstract",
+            "category": "indefinite_pronoun",
+            "features": {
+                "scope": "non_specific",
+                "number": "singular_or_plural",
+                "exclusion": "not_the_primary_subject"
+            },
+            "synonyms": [
+                "any other person",
+                "somebody else",
+                "any other one"
+            ],
+            "common_contexts": [
+                "comparisons",
+                "questions",
+                "group settings",
+                "social interactions"
+            ]
+        },
+        "comparison_emphasis": {
+            "type": "abstract",
+            "category": "contrast_expression",
+            "features": {
+                "focus": "difference",
+                "tone": "emphatic",
+                "usage": "informal"
+            },
+            "synonyms": [
+                "nobody else",
+                "no one else",
+                "any other person"
+            ],
+            "common_contexts": [
+                "self‑comparison",
+                "highlighting uniqueness",
+                "expressing distinction"
+            ]
+        },
+        "social_exclusion_implied": {
+            "type": "abstract",
+            "category": "social_reference",
+            "features": {
+                "implication": "others_not_included",
+                "tone": "context_dependent",
+                "scope": "group_dynamic"
+            },
+            "synonyms": [
+                "others",
+                "the rest",
+                "other people"
+            ],
+            "common_contexts": [
+                "group decisions",
+                "social boundaries",
+                "collective actions"
+            ]
+        },
+        "colloquial_expression": {
+            "type": "abstract",
+            "category": "informal_phrase",
+            "features": {
+                "tone": "casual",
+                "usage": "spoken",
+                "flexibility": "broad_context"
+            },
+            "synonyms": [
+                "anybody else",
+                "any other person"
+            ],
+            "common_contexts": [
+                "casual conversation",
+                "online discussions",
+                "everyday speech"
+            ]
+        }
+    },
+    "everyone else": [
+        {
+            "type": "pronoun",
+            "category": "inclusive",
+            "features": {
+                "scope": "all remaining people",
+                "exclusivity": "excluding the speaker and potentially the listener"
+            },
+            "synonyms": [
+                "all others",
+                "the rest",
+                "everybody else",
+                "the remaining people"
+            ],
+            "common_contexts": [
+                "group discussions",
+                "decision-making",
+                "social gatherings",
+                "instructions",
+                "narratives"
+            ]
+        }
+    ],
+    "himself": {
+        "reflexive_pronoun": {
+            "type": "pronoun",
+            "category": "reflexive",
+            "features": {
+                "person": "third",
+                "gender": "male",
+                "function": "self-reference"
+            },
+            "synonyms": [
+                "him",
+                "the man himself",
+                "personally",
+                "self"
+            ],
+            "common_contexts": [
+                "self-directed actions",
+                "emphasis",
+                "clarifying subject",
+                "formal writing",
+                "spoken emphasis"
+            ]
+        },
+        "emphatic_usage": {
+            "type": "abstract",
+            "category": "emphasis",
+            "features": {
+                "tone": "intensifying",
+                "focus": "subject",
+                "usage": "highlight"
+            },
+            "synonyms": [
+                "personally",
+                "indeed",
+                "in person"
+            ],
+            "common_contexts": [
+                "introductions",
+                "assertions",
+                "corrections",
+                "formal emphasis"
+            ]
+        },
+        "idiomatic_role": {
+            "type": "abstract",
+            "category": "idiom",
+            "features": {
+                "meaning": "self-reliant",
+                "tone": "informal",
+                "usage": "figurative"
+            },
+            "synonyms": [
+                "on his own",
+                "independently",
+                "solo"
+            ],
+            "common_contexts": [
+                "achievement",
+                "self-made descriptions",
+                "narratives",
+                "biographies"
+            ]
+        },
+        "slang_or_humorous": {
+            "type": "abstract",
+            "category": "slang",
+            "features": {
+                "tone": "playful",
+                "usage": "nickname",
+                "context": "casual"
+            },
+            "synonyms": [
+                "the man",
+                "big guy",
+                "the dude"
+            ],
+            "common_contexts": [
+                "jokes",
+                "banter",
+                "light teasing",
+                "casual conversation"
+            ]
+        },
+        "philosophical_self": {
+            "type": "abstract",
+            "category": "identity",
+            "features": {
+                "concept": "selfhood",
+                "scope": "introspective",
+                "tone": "analytical"
+            },
+            "synonyms": [
+                "the self",
+                "one’s identity",
+                "inner self"
+            ],
+            "common_contexts": [
+                "philosophy",
+                "psychology",
+                "introspection",
+                "identity discussions"
+            ]
+        }
+    },
+    "whomever": {
+        "interpretation_1": {
+            "type": "pronoun",
+            "category": "object of verb/preposition",
+            "features": {
+                "formality": "formal",
+                "case": "objective",
+                "reference": "indefinite person"
+            },
+            "synonyms": [
+                "anyone",
+                "whoever",
+                "any person",
+                "whosoever"
+            ],
+            "common_contexts": [
+                "formal writing",
+                "legal language",
+                "instructions",
+                "rules",
+                "academic text"
+            ]
+        },
+        "interpretation_2": {
+            "type": "abstract",
+            "category": "indefinite reference",
+            "features": {
+                "scope": "broad",
+                "identity": "unknown",
+                "flexibility": "context-dependent"
+            },
+            "synonyms": [
+                "any individual",
+                "no specific person",
+                "who it may be"
+            ],
+            "common_contexts": [
+                "general statements",
+                "hypothetical scenarios",
+                "open conditions"
+            ]
+        },
+        "interpretation_3": {
+            "type": "slang",
+            "category": "dismissive expression",
+            "features": {
+                "tone": "casual",
+                "attitude": "indifferent",
+                "usage": "informal"
+            },
+            "synonyms": [
+                "who cares",
+                "whatever",
+                "anyone, doesn't matter"
+            ],
+            "common_contexts": [
+                "casual speech",
+                "sarcasm",
+                "dismissive replies"
+            ]
+        }
+    },
+    "everybody": [
+        {
+            "type": "pronoun",
+            "category": "indefinite",
+            "features": {
+                "scope": "all people",
+                "exclusivity": "inclusive",
+                "specificity": "general"
+            },
+            "synonyms": [
+                "everyone",
+                "all",
+                "each person"
+            ],
+            "common_contexts": [
+                "group discussions",
+                "general statements",
+                "inclusive invitations"
+            ]
+        },
+        {
+            "type": "abstract",
+            "category": "concept",
+            "features": {
+                "representation": "collective humanity",
+                "abstraction": "high",
+                "specificity": "low"
+            },
+            "synonyms": [
+                "mankind",
+                "humanity",
+                "the masses"
+            ],
+            "common_contexts": [
+                "philosophical discussions",
+                "social commentary",
+                "global appeals"
+            ]
+        },
+        {
+            "type": "slang",
+            "category": "informal",
+            "features": {
+                "usage": "casual",
+                "tone": "friendly",
+                "specificity": "low"
+            },
+            "synonyms": [
+                "everybody else",
+                "all y'all",
+                "the whole crew"
+            ],
+            "common_contexts": [
+                "casual conversations",
+                "social gatherings",
+                "informal announcements"
+            ]
+        }
+    ],
+    "everything": {
+        "type": "abstract",
+        "category": "totality",
+        "features": {
+            "comprehensive": "includes all elements or aspects",
+            "universal": "applies to all cases or instances",
+            "indeterminate": "lacks specific definition or boundaries"
+        },
+        "synonyms": [
+            "all",
+            "totality",
+            "wholeness",
+            "entirety",
+            "universality"
+        ],
+        "common_contexts": [
+            "philosophical discussions",
+            "existential questions",
+            "comprehensive planning",
+            "universal statements",
+            "all-encompassing descriptions"
+        ]
+    },
+    "anything": {
+        "type": "abstract",
+        "category": "indefinite",
+        "features": {
+            "indeterminate": true,
+            "non-specific": true,
+            "singular_or_plural": true
+        },
+        "synonyms": [
+            "something",
+            "everything",
+            "nothing",
+            "whatever",
+            "all"
+        ],
+        "common_contexts": [
+            "casual conversations",
+            "hypothetical scenarios",
+            "broad generalizations",
+            "requests or offers",
+            "expressions of indifference"
+        ]
+    },
+    "il": {
+        "interpretations": [
+            {
+                "type": "pronoun",
+                "category": "subject pronoun (French)",
+                "features": {
+                    "person": "third person",
+                    "number": "singular",
+                    "gender": "masculine"
+                },
+                "synonyms": [
+                    "he",
+                    "it"
+                ],
+                "common_contexts": [
+                    "French sentences",
+                    "referring to a male person",
+                    "referring to a masculine noun"
+                ]
+            },
+            {
+                "type": "article",
+                "category": "definite article (Italian)",
+                "features": {
+                    "gender": "masculine",
+                    "number": "singular",
+                    "usage": "before words starting with z, s+consonant, gn, ps"
+                },
+                "synonyms": [
+                    "the"
+                ],
+                "common_contexts": [
+                    "Italian grammar",
+                    "introducing masculine nouns",
+                    "formal writing"
+                ]
+            },
+            {
+                "type": "abbreviation",
+                "category": "geographical abbreviation",
+                "features": {
+                    "meaning": "Illinois (U.S. state)",
+                    "usage": "postal or informal abbreviation"
+                },
+                "synonyms": [
+                    "IL",
+                    "Ill."
+                ],
+                "common_contexts": [
+                    "addresses",
+                    "maps",
+                    "state references"
+                ]
+            },
+            {
+                "type": "abbreviation",
+                "category": "technical/measurement",
+                "features": {
+                    "meaning": "inch-pound (unit system)",
+                    "domain": "engineering"
+                },
+                "synonyms": [
+                    "inch-pound system"
+                ],
+                "common_contexts": [
+                    "engineering specs",
+                    "mechanical design",
+                    "technical documents"
+                ]
+            },
+            {
+                "type": "abbreviation",
+                "category": "computing",
+                "features": {
+                    "meaning": "intermediate language",
+                    "domain": "software development"
+                },
+                "synonyms": [
+                    "MSIL",
+                    "CIL"
+                ],
+                "common_contexts": [
+                    ".NET development",
+                    "compiler output",
+                    "runtime execution"
+                ]
+            }
+        ]
+    },
+    "eu": {
+        "type": "personal pronoun",
+        "category": "first-person singular",
+        "features": {
+            "person": "first",
+            "number": "singular",
+            "case": "subjective"
+        },
+        "synonyms": [
+            "I",
+            "me",
+            "myself"
+        ],
+        "common_contexts": [
+            "self-reference",
+            "personal statements",
+            "autobiographical writing"
+        ]
+    },
+    "ce": {
+        "type": "object, action, abstract",
+        "category": "language, measurement, education",
+        "features": {
+            "pronoun": "demonstrative",
+            "conjunction": "subordinating",
+            "abbreviation": "chemical element (Cerium)"
+        },
+        "synonyms": [
+            "this",
+            "that",
+            "in order that",
+            "so that",
+            "Ce (element symbol)"
+        ],
+        "common_contexts": [
+            "pointing to an object",
+            "introducing a subordinate clause",
+            "chemical discussions",
+            "academic writing",
+            "scientific notation"
+        ]
+    }
+}
