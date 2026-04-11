@@ -2,21 +2,23 @@ import json
 import os
 
 
+
+find = os.path.dirname(__file__)
+
 FILES = {
-    "phrases": "JSON/phrases.json",
-    "adjectives": "JSON/adjectives.json",
-    "connectives": "JSON/connectives.json",
-    "interjections": "JSON/interjections.json",
-    "modals_aux": "JSON/modals_aux.json",
-    "nouns": "JSON/nouns.json",
-    "prepositions": "JSON/prepositions.json",
-    "pronouns": "JSON/pronouns.json",
-    "quantifier": "JSON/quantifier.json",
-    "verbs": "JSON/verbs.json",
-    # "multiple": "JSON/multiple.json",
-    # "all": "JSON/all.json",
-    # "all2": "JSON/all2.json"
-}
+    
+        "phrases": os.path.join(find, "..", "JSON", "phrases.json"),
+        "adjectives": os.path.join(find, "..", "JSON", "adjectives.json"),
+        "connectives": os.path.join(find, "..", "JSON", "connectives.json"),
+        "interjections": os.path.join(find, "..", "JSON", "interjections.json"),
+        "modals_aux": os.path.join(find, "..", "JSON", "modals_aux.json"),
+        "nouns": os.path.join(find, "..", "JSON", "nouns.json"),
+        "prepositions": os.path.join(find, "..", "JSON", "prepositions.json"),
+        "pronouns": os.path.join(find, "..", "JSON", "pronouns.json"),
+        "quantifier": os.path.join(find, "..", "JSON", "quantifier.json"),
+        "verbs": os.path.join(find, "..", "JSON", "verbs.json")
+
+    }
 
 
 def load_jsons():

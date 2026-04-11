@@ -28,21 +28,23 @@ USE_TENSE = True
 
 # load expansions from json files, 
 def load_expansions():
+    find = os.path.dirname(__file__)
     files = {
-        "phrases": "JSON/phrases.json",
-        "adjectives": "JSON/adjectives.json",
-        "connectives": "JSON/connectives.json",
-        "interjections": "JSON/interjections.json",
-        "modals_aux": "JSON/modals_aux.json",
-        "nouns": "JSON/nouns.json",
-        "prepositions": "JSON/prepositions.json",
-        "pronouns": "JSON/pronouns.json",
-        "quantifier": "JSON/quantifier.json",
-        "verbs": "JSON/verbs.json",
-        "multiple": "JSON/multiple.json",
-        # "all": "JSON/all.json",
-        # "all2": "JSON/all2.json"
+        "phrases": os.path.join(find, "..", "JSON", "phrases.json"),
+        "adjectives": os.path.join(find, "..", "JSON", "adjectives.json"),
+        "connectives": os.path.join(find, "..", "JSON", "connectives.json"),
+        "interjections": os.path.join(find, "..", "JSON", "interjections.json"),
+        "modals_aux": os.path.join(find, "..", "JSON", "modals_aux.json"),
+        "nouns": os.path.join(find, "..", "JSON", "nouns.json"),
+        "prepositions": os.path.join(find, "..", "JSON", "prepositions.json"),
+        "pronouns": os.path.join(find, "..", "JSON", "pronouns.json"),
+        "quantifier": os.path.join(find, "..", "JSON", "quantifier.json"),
+        "verbs": os.path.join(find, "..", "JSON", "verbs.json"),
+        "multiple": os.path.join(find, "..", "JSON", "multiple.json")
+        #"all": os.path.join(find, "..", "JSON", "all.json"),
+        #"all2": os.path.join(find, "..", "JSON", "all2.json")
     }
+
 
 
 # load expansions from json files, normalize data to ensure consistent structure, and return as dict of dicts keyed by word with interpretations
