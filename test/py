@@ -1,0 +1,81 @@
+import json
+import os
+
+
+FILES = {
+    "phrases": "JSON/phrases.json",
+    "adjectives": "JSON/adjectives.json",
+    "connectives": "JSON/connectives.json",
+    "interjections": "JSON/interjections.json",
+    "modals_aux": "JSON/modals_aux.json",
+    "nouns": "JSON/nouns.json",
+    "prepositions": "JSON/prepositions.json",
+    "pronouns": "JSON/pronouns.json",
+    "quantifier": "JSON/quantifier.json",
+    "verbs": "JSON/verbs.json",
+    "multiple": "JSON/multiple.json",
+}
+
+
+def load_all_json():
+    data = {}
+
+    for category, path in FILES.items():
+        if not os.path.exists(path):
+            continue
+
+        with open(path, "r", encoding="utf-8") as f:
+            try:
+                
+                data[category] = json.load(f)
+            except json.JSONDecodeError:
+                print(f"[WARN] Failed to load {path}")
+
+    return data
+
+
+def search_word(word, data):
+    word = word.lower().strip()
+    results = []
+
+    for category, json_data in data.items():
+        if not isinstance(json_data, dict):
+            continue
+
+        for key, value in json_data.items():
+            if key.lower() == word:
+                results.append((category, key, value))
+
+    return results
+
+
+def main():
+    print("\nTEST\n")
+
+    data = load_all_json()
+
+    while True:
+        word = input("Enter WORD ").strip()
+
+        if word.lower() in {"quit", "exit"}:
+            break
+
+        results = search_word(word, data)
+
+        if not results:
+            print("\nNo matches found.\n")
+            continue
+
+        print(f"\nFound {len(results)} match(es):\n")
+
+        for category, key, value in results:
+            print("=" * 60)
+            print(f"Category: {category}")
+            print(f"Word: {key}")
+            print("Raw JSON:")
+            print(json.dumps(value, indent=2, ensure_ascii=False))
+            print("=" * 60)
+
+
+if __name__ == "__main__":
+    main()

@@ -5,7 +5,7 @@ import os
 
 
 
-
+# key to be used in the format_expansion function to determine which fields to include in the output
 
 # USE_INTERPRETATION = True
 # USE_SYNONYMS = False
@@ -26,41 +26,49 @@ USE_ASPECT = True
 USE_TENSE = True
 
 
-
+# load expansions from json files, 
 def load_expansions():
     files = {
-        "phrases": "phrases.json",
-        "adjectives": "adjectives.json",
-        "connectives": "connectives.json",
-        "interjections": "interjections.json",
-        "modals_aux": "modals_aux.json",
-        "nouns": "nouns.json",
-        "prepositions": "prepositions.json",
-        "pronouns": "pronouns.json",
-        "quantifier": "quantifier.json",
-        "verbs": "verbs.json",
-        "multiple": "multiple.json",
-        "all": "all.json",
-        "all2": "all2.json"
+        "phrases": "JSON/phrases.json",
+        "adjectives": "JSON/adjectives.json",
+        "connectives": "JSON/connectives.json",
+        "interjections": "JSON/interjections.json",
+        "modals_aux": "JSON/modals_aux.json",
+        "nouns": "JSON/nouns.json",
+        "prepositions": "JSON/prepositions.json",
+        "pronouns": "JSON/pronouns.json",
+        "quantifier": "JSON/quantifier.json",
+        "verbs": "JSON/verbs.json",
+        "multiple": "JSON/multiple.json",
+        # "all": "JSON/all.json",
+        # "all2": "JSON/all2.json"
     }
 
+
+# load expansions from json files, normalize data to ensure consistent structure, and return as dict of dicts keyed by word with interpretations
+
     expansions = {}
-
-
+    # set category as per file instance, and file as json content
     for category, file in files.items():
+        # populate with empty dict if file doesn't exist, otherwise load json data
         if not os.path.exists(file):
             expansions[category] = {}
             continue
-
+        # open and load json data
         with open(file, "r", encoding="utf-8") as f:
             raw_data = json.load(f)
 
+
+
+
         normalized_data = {}
 
+        # set word as key and value as data from json word. 
         for word, value in raw_data.items():
+            # normalize to ensure all entries have "interpretations" as a list of dicts, even if original data is a single dict or list
             if isinstance(value, list):
                 normalized_data[word] = {"interpretations": value}
-
+            # if it's a dict, check if it already has "interpretations" key, if not wrap it in a list under "interpretations"
             elif isinstance(value, dict):
                 if "interpretations" in value:
                     normalized_data[word] = value
@@ -68,7 +76,7 @@ def load_expansions():
                     normalized_data[word] = {"interpretations": [value]}
             else:
                 continue
-
+    
         expansions[category] = normalized_data
 
     return expansions
@@ -76,22 +84,24 @@ def load_expansions():
 
 
 
+# load expansions once 
+
 EXPANSIONS = load_expansions()
 
+# function to selectively format the expansion data given the initial key from the start
+
 def format_expansion(word, data):
-    """
-    Accepts a dict with an 'interpretations' key (list of dicts)
-    and formats all expansions into a single string.
-    """
+
     interpretations = data.get("interpretations", [])
     fields_list = []
 
+    
     for interp in interpretations:
         fields = []
 
-
         selected_keys = []
 
+        # if key shows true append the selected key
         if USE_INTERPRETATION:
             selected_keys.append("interpretation")
 
@@ -113,7 +123,7 @@ def format_expansion(word, data):
         if USE_OBJECTS:
             selected_keys.append("objects")
 
-
+        # iterate through the selected keys and extract their values if they exist in the interpretation, handling different data types appropriately
         for key in selected_keys:
 
             if key in interp:
@@ -146,7 +156,16 @@ def format_expansion(word, data):
 
     return "; ".join(fields_list) if fields_list else ""
 
-def enrich_text_flat(user_input: str) -> str:
+
+
+
+
+
+
+
+
+
+def enrich_text(user_input: str) -> str:
     text = user_input.lower()
     words = text.split()
 
