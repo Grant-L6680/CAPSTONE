@@ -1,0 +1,4858 @@
+{
+    "above": [
+        {
+            "vertical_position": "higher",
+            "relative_location": "over"
+        }
+    ],
+    "across": [
+        {
+            "type": "relation",
+            "category": "spatial",
+            "features": {
+                "orientation": "side-to-side",
+                "movement": "crossing",
+                "position": "transverse"
+            },
+            "synonyms": [
+                "over",
+                "through",
+                "beyond",
+                "past"
+            ],
+            "common_contexts": [
+                "roads",
+                "bridges",
+                "fields",
+                "rivers",
+                "rooms"
+            ]
+        },
+        {
+            "type": "relation",
+            "category": "spatial_extent",
+            "features": {
+                "coverage": "spread",
+                "range": "wide",
+                "pattern": "scattered"
+            },
+            "synonyms": [
+                "throughout",
+                "all over",
+                "across the board"
+            ],
+            "common_contexts": [
+                "regions",
+                "countries",
+                "surfaces",
+                "maps",
+                "territories"
+            ]
+        },
+        {
+            "type": "relation",
+            "category": "position",
+            "features": {
+                "placement": "other side",
+                "reference": "fixed point",
+                "orientation": "facing"
+            },
+            "synonyms": [
+                "opposite",
+                "beyond",
+                "over there"
+            ],
+            "common_contexts": [
+                "streets",
+                "tables",
+                "rooms",
+                "rivers",
+                "corridors"
+            ]
+        },
+        {
+            "type": "abstract",
+            "category": "measurement_range",
+            "features": {
+                "scope": "varied",
+                "span": "broad",
+                "relation": "comparative"
+            },
+            "synonyms": [
+                "throughout",
+                "among",
+                "between"
+            ],
+            "common_contexts": [
+                "data sets",
+                "studies",
+                "surveys",
+                "performance metrics",
+                "demographics"
+            ]
+        },
+        {
+            "type": "abstract",
+            "category": "metaphorical_extent",
+            "features": {
+                "meaning": "widespread",
+                "tone": "figurative",
+                "usage": "broad"
+            },
+            "synonyms": [
+                "pervasive",
+                "widespread",
+                "throughout"
+            ],
+            "common_contexts": [
+                "trends",
+                "ideas",
+                "influence",
+                "impact",
+                "awareness"
+            ]
+        },
+        {
+            "type": "abstract",
+            "category": "agreement",
+            "features": {
+                "relation": "shared view",
+                "tone": "informal",
+                "usage": "idiomatic"
+            },
+            "synonyms": [
+                "in agreement",
+                "aligned",
+                "on the same page"
+            ],
+            "common_contexts": [
+                "discussions",
+                "negotiations",
+                "teamwork",
+                "planning",
+                "collaboration"
+            ]
+        }
+    ],
+    "after": [
+        {
+            "indicates_sequence": "following in time",
+            "relative_position": "later than"
+        }
+    ],
+    "against": [
+        {
+            "type": "spatial_relation",
+            "category": "position",
+            "features": {
+                "orientation": "touching",
+                "relation": "opposing",
+                "direction": "toward"
+            },
+            "synonyms": [
+                "next to",
+                "upon",
+                "toward",
+                "beside"
+            ],
+            "common_contexts": [
+                "leaning on a wall",
+                "pressing against a surface",
+                "resting against furniture"
+            ]
+        },
+        {
+            "type": "abstract_relation",
+            "category": "disagreement",
+            "features": {
+                "stance": "opposing",
+                "tone": "adversarial",
+                "relation": "counter"
+            },
+            "synonyms": [
+                "opposed to",
+                "contrary to",
+                "versus",
+                "anti"
+            ],
+            "common_contexts": [
+                "debates",
+                "political positions",
+                "ethical objections",
+                "legal disputes"
+            ]
+        },
+        {
+            "type": "abstract_relation",
+            "category": "evaluation",
+            "features": {
+                "basis": "reference",
+                "relation": "contrast",
+                "function": "measure"
+            },
+            "synonyms": [
+                "compared to",
+                "relative to",
+                "in contrast to"
+            ],
+            "common_contexts": [
+                "performance metrics",
+                "benchmarks",
+                "testing results"
+            ]
+        },
+        {
+            "type": "abstract_relation",
+            "category": "defense",
+            "features": {
+                "function": "shielding",
+                "relation": "preventive",
+                "tone": "protective"
+            },
+            "synonyms": [
+                "resistant to",
+                "protective against",
+                "guarding from"
+            ],
+            "common_contexts": [
+                "vaccines",
+                "weatherproofing",
+                "insurance coverage"
+            ]
+        },
+        {
+            "type": "abstract_relation",
+            "category": "probability",
+            "features": {
+                "context": "gambling",
+                "relation": "ratio",
+                "tone": "predictive"
+            },
+            "synonyms": [
+                "odds versus",
+                "probability against"
+            ],
+            "common_contexts": [
+                "sports betting",
+                "risk assessment",
+                "forecasting"
+            ]
+        },
+        {
+            "type": "action",
+            "category": "law",
+            "features": {
+                "relation": "accusation",
+                "tone": "formal",
+                "context": "judicial"
+            },
+            "synonyms": [
+                "charged with",
+                "accused of"
+            ],
+            "common_contexts": [
+                "court cases",
+                "criminal charges",
+                "legal filings"
+            ]
+        },
+        {
+            "type": "idiom",
+            "category": "metaphorical_force",
+            "features": {
+                "tone": "stressful",
+                "relation": "constraint",
+                "context": "urgency"
+            },
+            "synonyms": [
+                "under pressure from",
+                "up against"
+            ],
+            "common_contexts": [
+                "deadlines",
+                "competition",
+                "resource limits"
+            ]
+        }
+    ],
+    "along": [
+        {
+            "type": "spatial relation",
+            "category": "movement/direction",
+            "features": {
+                "orientation": "linear",
+                "relation": "parallel",
+                "motion": "continuous"
+            },
+            "synonyms": [
+                "beside",
+                "by",
+                "past",
+                "over",
+                "through"
+            ],
+            "common_contexts": [
+                "walking along a road",
+                "moving along a river",
+                "traveling along a path",
+                "objects placed along a line",
+                "cars driving along a highway"
+            ]
+        },
+        {
+            "type": "abstract relation",
+            "category": "process/state",
+            "features": {
+                "sense": "ongoing",
+                "direction": "forward",
+                "tempo": "steady"
+            },
+            "synonyms": [
+                "forward",
+                "onward",
+                "continuing",
+                "progressing"
+            ],
+            "common_contexts": [
+                "moving along with a plan",
+                "story moving along",
+                "project coming along",
+                "conversation moving along"
+            ]
+        },
+        {
+            "type": "social relation",
+            "category": "companionship",
+            "features": {
+                "association": "together",
+                "presence": "shared",
+                "motion": "joint"
+            },
+            "synonyms": [
+                "with",
+                "together with",
+                "beside"
+            ],
+            "common_contexts": [
+                "bringing someone along",
+                "coming along with friends",
+                "taking a child along"
+            ]
+        },
+        {
+            "type": "abstract relation",
+            "category": "consensus",
+            "features": {
+                "stance": "aligned",
+                "support": "shared",
+                "cooperation": "implicit"
+            },
+            "synonyms": [
+                "agree",
+                "support",
+                "go with"
+            ],
+            "common_contexts": [
+                "going along with an idea",
+                "agreeing along with a group",
+                "following along with instructions"
+            ]
+        },
+        {
+            "type": "abstract relation",
+            "category": "time/order",
+            "features": {
+                "sequence": "linear",
+                "flow": "continuous",
+                "direction": "forward"
+            },
+            "synonyms": [
+                "as time passes",
+                "throughout",
+                "during"
+            ],
+            "common_contexts": [
+                "events unfolding along the year",
+                "changes occurring along the timeline"
+            ]
+        },
+        {
+            "type": "expression",
+            "category": "motivation",
+            "features": {
+                "tone": "encouraging",
+                "intent": "prompt action",
+                "usage": "informal"
+            },
+            "synonyms": [
+                "come on",
+                "let's go",
+                "hurry up"
+            ],
+            "common_contexts": [
+                "'Come along!' as encouragement",
+                "urging someone to join",
+                "motivating movement or action"
+            ]
+        }
+    ],
+    "among": [
+        {
+            "indicates_presence": "within a group",
+            "implies_distribution": "evenly spread",
+            "relational_context": "more than two entities"
+        }
+    ],
+    "around": [
+        {
+            "direction": "circular",
+            "orientation": "surrounding"
+        }
+    ],
+    "as": [
+        {
+            "function": "equating",
+            "usage": "linking"
+        }
+    ],
+    "at": [
+        {
+            "indicates_position": "specific point",
+            "temporal_use": "specific time",
+            "abstract_use": "state or condition"
+        }
+    ],
+    "before": [
+        {
+            "indicates_time": "earlier",
+            "sequence": "preceding",
+            "comparison": "prior_to"
+        }
+    ],
+    "behind": [
+        {
+            "type": "spatial_relation",
+            "category": "location",
+            "features": {
+                "orientation": "rear",
+                "relation": "fixed",
+                "visibility": "obscured"
+            },
+            "synonyms": [
+                "at the back of",
+                "in the rear of",
+                "beyond",
+                "past"
+            ],
+            "common_contexts": [
+                "objects in space",
+                "directions",
+                "navigation",
+                "describing placement",
+                "movement paths"
+            ]
+        },
+        {
+            "type": "abstract_relation",
+            "category": "cause_or_motivation",
+            "features": {
+                "role": "source",
+                "intent": "supportive",
+                "agency": "indirect"
+            },
+            "synonyms": [
+                "responsible for",
+                "backing",
+                "driving",
+                "supporting"
+            ],
+            "common_contexts": [
+                "explaining reasons",
+                "crediting actions",
+                "analyzing motives",
+                "organizational support"
+            ]
+        },
+        {
+            "type": "abstract_state",
+            "category": "time_relation",
+            "features": {
+                "status": "late",
+                "progress": "lagging",
+                "comparison": "slower"
+            },
+            "synonyms": [
+                "late",
+                "delayed",
+                "overdue",
+                "running behind"
+            ],
+            "common_contexts": [
+                "schedules",
+                "deadlines",
+                "project updates",
+                "time management"
+            ]
+        },
+        {
+            "type": "abstract_concept",
+            "category": "visibility",
+            "features": {
+                "state": "concealed",
+                "access": "limited",
+                "awareness": "low"
+            },
+            "synonyms": [
+                "concealed by",
+                "obscured by",
+                "covered by"
+            ],
+            "common_contexts": [
+                "visual descriptions",
+                "obstructions",
+                "camouflage",
+                "privacy"
+            ]
+        },
+        {
+            "type": "abstract_role",
+            "category": "social_or_functional_position",
+            "features": {
+                "position": "secondary",
+                "visibility": "low",
+                "function": "support"
+            },
+            "synonyms": [
+                "in the background",
+                "supporting",
+                "underpinning"
+            ],
+            "common_contexts": [
+                "teamwork",
+                "production roles",
+                "organizational structure",
+                "creative work"
+            ]
+        },
+        {
+            "type": "idiom",
+            "category": "figurative_causation",
+            "features": {
+                "meaning": "cause",
+                "tone": "neutral",
+                "usage": "figurative"
+            },
+            "synonyms": [
+                "the reason for",
+                "the cause of"
+            ],
+            "common_contexts": [
+                "explaining outcomes",
+                "analyzing events",
+                "discussing influences"
+            ]
+        }
+    ],
+    "below": [
+        {
+            "type": "spatial_relation",
+            "category": "location",
+            "features": {
+                "orientation": "lower",
+                "relation": "vertical",
+                "reference": "fixed_point"
+            },
+            "synonyms": [
+                "under",
+                "beneath",
+                "underneath",
+                "lower than"
+            ],
+            "common_contexts": [
+                "maps",
+                "diagrams",
+                "object placement",
+                "navigation",
+                "instructions"
+            ]
+        },
+        {
+            "type": "abstract_relation",
+            "category": "hierarchy",
+            "features": {
+                "status": "lower",
+                "comparison": "inferior",
+                "scale": "graded"
+            },
+            "synonyms": [
+                "lower than",
+                "beneath",
+                "subordinate"
+            ],
+            "common_contexts": [
+                "rankings",
+                "performance metrics",
+                "social hierarchy",
+                "ratings"
+            ]
+        },
+        {
+            "type": "abstract_measurement",
+            "category": "quantitative",
+            "features": {
+                "value": "lower",
+                "scale": "numeric",
+                "comparison": "below threshold"
+            },
+            "synonyms": [
+                "under",
+                "less than",
+                "lower than"
+            ],
+            "common_contexts": [
+                "weather reports",
+                "scientific data",
+                "engineering thresholds",
+                "health metrics"
+            ]
+        },
+        {
+            "type": "abstract_expression",
+            "category": "metaphor",
+            "features": {
+                "tone": "negative",
+                "quality": "inferior",
+                "judgment": "critical"
+            },
+            "synonyms": [
+                "beneath",
+                "unworthy of",
+                "not up to"
+            ],
+            "common_contexts": [
+                "criticism",
+                "moral judgment",
+                "ethical discussions",
+                "evaluations"
+            ]
+        },
+        {
+            "type": "organizational_reference",
+            "category": "text_structure",
+            "features": {
+                "placement": "later",
+                "direction": "downward",
+                "navigation": "internal"
+            },
+            "synonyms": [
+                "further down",
+                "later in text",
+                "following"
+            ],
+            "common_contexts": [
+                "instructions",
+                "manuals",
+                "academic writing",
+                "web pages"
+            ]
+        },
+        {
+            "type": "expression",
+            "category": "idiom",
+            "features": {
+                "tone": "informal",
+                "meaning": "depressed",
+                "usage": "emotional"
+            },
+            "synonyms": [
+                "down",
+                "blue",
+                "low"
+            ],
+            "common_contexts": [
+                "casual conversation",
+                "emotional states",
+                "informal writing"
+            ]
+        }
+    ],
+    "beneath": [
+        {
+            "type": "spatial_relation",
+            "category": "location",
+            "features": {
+                "orientation": "lower",
+                "relation": "under",
+                "visibility": "often_hidden"
+            },
+            "synonyms": [
+                "under",
+                "below",
+                "underneath",
+                "lower_than",
+                "down_from"
+            ],
+            "common_contexts": [
+                "objects stacked",
+                "geography",
+                "construction",
+                "body position",
+                "natural environments"
+            ]
+        },
+        {
+            "type": "abstract_relation",
+            "category": "social_hierarchy",
+            "features": {
+                "value": "inferior",
+                "tone": "judgmental",
+                "context": "status"
+            },
+            "synonyms": [
+                "unworthy_of",
+                "beneath_one's_level",
+                "below_status"
+            ],
+            "common_contexts": [
+                "social class",
+                "professional hierarchy",
+                "personal pride",
+                "ethical standards"
+            ]
+        },
+        {
+            "type": "abstract_state",
+            "category": "emotion",
+            "features": {
+                "depth": "hidden",
+                "tone": "subtle",
+                "layering": "underlying"
+            },
+            "synonyms": [
+                "underneath",
+                "behind",
+                "below_the_surface"
+            ],
+            "common_contexts": [
+                "psychology",
+                "interpersonal conflict",
+                "introspection",
+                "literary description"
+            ]
+        },
+        {
+            "type": "idiom",
+            "category": "figurative_language",
+            "features": {
+                "meaning": "hidden_issue",
+                "tone": "suggestive",
+                "usage": "informal"
+            },
+            "synonyms": [
+                "under_the_surface",
+                "behind_the_scenes"
+            ],
+            "common_contexts": [
+                "conversation",
+                "storytelling",
+                "analysis",
+                "journalism"
+            ]
+        }
+    ],
+    "beside": [
+        {
+            "type": "spatial_relation",
+            "category": "location",
+            "features": {
+                "position": "next_to",
+                "orientation": "side_by_side",
+                "relation": "close_distance"
+            },
+            "synonyms": [
+                "next to",
+                "by",
+                "near",
+                "alongside",
+                "adjacent to"
+            ],
+            "common_contexts": [
+                "describing object placement",
+                "navigational instructions",
+                "room layouts",
+                "maps",
+                "physical arrangements"
+            ]
+        },
+        {
+            "type": "abstract_relation",
+            "category": "contrast",
+            "features": {
+                "function": "contrast",
+                "usage": "exception",
+                "tone": "evaluative"
+            },
+            "synonyms": [
+                "apart from",
+                "except for",
+                "other than"
+            ],
+            "common_contexts": [
+                "evaluating qualities",
+                "making distinctions",
+                "expressing exceptions"
+            ]
+        },
+        {
+            "type": "abstract_state",
+            "category": "emotion",
+            "features": {
+                "intensity": "strong",
+                "state": "overwhelmed",
+                "tone": "figurative"
+            },
+            "synonyms": [
+                "overwhelmed",
+                "distraught",
+                "unsettled"
+            ],
+            "common_contexts": [
+                "emotional reactions",
+                "stressful situations",
+                "figurative expressions"
+            ]
+        },
+        {
+            "type": "idiom",
+            "category": "emotion_expression",
+            "features": {
+                "meaning": "loss_of_composure",
+                "tone": "figurative",
+                "usage": "informal"
+            },
+            "synonyms": [
+                "agitated",
+                "upset",
+                "beside oneself with emotion"
+            ],
+            "common_contexts": [
+                "strong emotional responses",
+                "shock",
+                "anger",
+                "grief"
+            ]
+        }
+    ],
+    "between": [
+        {
+            "type": "relation",
+            "category": "location",
+            "features": {
+                "position": "middle",
+                "reference": "two points",
+                "orientation": "relative"
+            },
+            "synonyms": [
+                "amid",
+                "among",
+                "in the middle of",
+                "betwixt"
+            ],
+            "common_contexts": [
+                "objects in space",
+                "geography",
+                "navigation",
+                "physical placement"
+            ]
+        },
+        {
+            "type": "relation",
+            "category": "time",
+            "features": {
+                "range": "start-end",
+                "sequence": "interval",
+                "duration": "bounded"
+            },
+            "synonyms": [
+                "during",
+                "in the period of",
+                "from...to"
+            ],
+            "common_contexts": [
+                "schedules",
+                "timelines",
+                "events",
+                "deadlines"
+            ]
+        },
+        {
+            "type": "relation",
+            "category": "comparison",
+            "features": {
+                "contrast": "two items",
+                "evaluation": "relative",
+                "choice": "options"
+            },
+            "synonyms": [
+                "compared with",
+                "relative to",
+                "versus"
+            ],
+            "common_contexts": [
+                "decision-making",
+                "ranking",
+                "evaluations",
+                "preferences"
+            ]
+        },
+        {
+            "type": "relation",
+            "category": "conceptual",
+            "features": {
+                "connection": "two ideas",
+                "link": "conceptual",
+                "boundary": "non-physical"
+            },
+            "synonyms": [
+                "linking",
+                "connecting",
+                "bridging"
+            ],
+            "common_contexts": [
+                "logic",
+                "metaphors",
+                "philosophy",
+                "abstract reasoning"
+            ]
+        },
+        {
+            "type": "relation",
+            "category": "interpersonal",
+            "features": {
+                "interaction": "two parties",
+                "dynamic": "mutual",
+                "context": "social"
+            },
+            "synonyms": [
+                "among",
+                "involving",
+                "shared by"
+            ],
+            "common_contexts": [
+                "agreements",
+                "conflicts",
+                "communication",
+                "group dynamics"
+            ]
+        },
+        {
+            "type": "expression",
+            "category": "idiom",
+            "features": {
+                "meaning": "metaphorical",
+                "tone": "informal",
+                "usage": "contextual"
+            },
+            "synonyms": [
+                "caught in the middle",
+                "torn between"
+            ],
+            "common_contexts": [
+                "dilemmas",
+                "emotional conflict",
+                "storytelling",
+                "casual speech"
+            ]
+        }
+    ],
+    "beyond": [
+        {
+            "type": "spatial_relation",
+            "category": "location",
+            "features": {
+                "direction": "further",
+                "position": "outside",
+                "distance": "past"
+            },
+            "synonyms": [
+                "past",
+                "over",
+                "farther than",
+                "outside"
+            ],
+            "common_contexts": [
+                "navigation",
+                "geography",
+                "travel",
+                "mapping",
+                "directions"
+            ]
+        },
+        {
+            "type": "abstract_scale",
+            "category": "degree",
+            "features": {
+                "intensity": "exceeding",
+                "limit": "surpassing",
+                "range": "greater"
+            },
+            "synonyms": [
+                "exceeding",
+                "surpassing",
+                "more than",
+                "above"
+            ],
+            "common_contexts": [
+                "measurements",
+                "abilities",
+                "performance",
+                "limits",
+                "evaluations"
+            ]
+        },
+        {
+            "type": "abstract_state",
+            "category": "capability",
+            "features": {
+                "feasibility": "unachievable",
+                "difficulty": "extreme",
+                "limit": "beyond reach"
+            },
+            "synonyms": [
+                "unattainable",
+                "impossible",
+                "inconceivable",
+                "unreachable"
+            ],
+            "common_contexts": [
+                "problem-solving",
+                "expectations",
+                "emotional states",
+                "limitations"
+            ]
+        },
+        {
+            "type": "time_relation",
+            "category": "chronology",
+            "features": {
+                "sequence": "after",
+                "duration": "later",
+                "progression": "future"
+            },
+            "synonyms": [
+                "after",
+                "later than",
+                "past",
+                "ahead of"
+            ],
+            "common_contexts": [
+                "planning",
+                "history",
+                "future events",
+                "timelines"
+            ]
+        },
+        {
+            "type": "figurative_expression",
+            "category": "metaphor",
+            "features": {
+                "meaning": "transcending",
+                "scope": "expanded",
+                "depth": "profound"
+            },
+            "synonyms": [
+                "transcending",
+                "outside of",
+                "above",
+                "surpassing"
+            ],
+            "common_contexts": [
+                "philosophy",
+                "emotion",
+                "creativity",
+                "spirituality"
+            ]
+        },
+        {
+            "type": "idiom",
+            "category": "expression",
+            "features": {
+                "tone": "emphatic",
+                "usage": "informal",
+                "meaning": "extreme"
+            },
+            "synonyms": [
+                "way too",
+                "far too",
+                "out of bounds"
+            ],
+            "common_contexts": [
+                "slang",
+                "casual speech",
+                "exaggeration",
+                "humor"
+            ]
+        }
+    ],
+    "but": [
+        {
+            "function": "contrast",
+            "usage": "connecting clauses"
+        }
+    ],
+    "by": [
+        {
+            "type": "relation",
+            "category": "location",
+            "features": {
+                "meaning": "near",
+                "relation": "adjacent",
+                "orientation": "side-position"
+            },
+            "synonyms": [
+                "beside",
+                "near",
+                "next to",
+                "close to"
+            ],
+            "common_contexts": [
+                "describing placement",
+                "navigational directions",
+                "object proximity",
+                "scene descriptions"
+            ]
+        },
+        {
+            "type": "abstract",
+            "category": "grammar-role",
+            "features": {
+                "function": "agent",
+                "voice": "passive",
+                "relation": "doer"
+            },
+            "synonyms": [
+                "through",
+                "via",
+                "from"
+            ],
+            "common_contexts": [
+                "passive sentences",
+                "formal writing",
+                "reports",
+                "instructions"
+            ]
+        },
+        {
+            "type": "abstract",
+            "category": "process",
+            "features": {
+                "meaning": "method",
+                "relation": "instrumental",
+                "usage": "how"
+            },
+            "synonyms": [
+                "via",
+                "through",
+                "using",
+                "with"
+            ],
+            "common_contexts": [
+                "transportation",
+                "communication",
+                "problem-solving",
+                "procedures"
+            ]
+        },
+        {
+            "type": "abstract",
+            "category": "temporal",
+            "features": {
+                "meaning": "deadline",
+                "relation": "before",
+                "usage": "time-limit"
+            },
+            "synonyms": [
+                "before",
+                "not later than",
+                "prior to"
+            ],
+            "common_contexts": [
+                "deadlines",
+                "schedules",
+                "appointments",
+                "planning"
+            ]
+        },
+        {
+            "type": "abstract",
+            "category": "comparison",
+            "features": {
+                "meaning": "ratio",
+                "relation": "per-unit",
+                "usage": "quantitative"
+            },
+            "synonyms": [
+                "per",
+                "for each"
+            ],
+            "common_contexts": [
+                "statistics",
+                "pricing",
+                "scientific data",
+                "sports metrics"
+            ]
+        },
+        {
+            "type": "abstract",
+            "category": "attribution",
+            "features": {
+                "meaning": "creator",
+                "relation": "ownership",
+                "usage": "credit"
+            },
+            "synonyms": [
+                "from",
+                "written by",
+                "created by"
+            ],
+            "common_contexts": [
+                "books",
+                "artworks",
+                "music",
+                "research papers"
+            ]
+        },
+        {
+            "type": "action",
+            "category": "motion",
+            "features": {
+                "meaning": "past",
+                "relation": "movement",
+                "usage": "direction"
+            },
+            "synonyms": [
+                "past",
+                "along",
+                "near"
+            ],
+            "common_contexts": [
+                "walking directions",
+                "vehicle movement",
+                "narration",
+                "sports commentary"
+            ]
+        },
+        {
+            "type": "abstract",
+            "category": "evaluation",
+            "features": {
+                "meaning": "according to",
+                "relation": "criteria",
+                "usage": "judgment"
+            },
+            "synonyms": [
+                "according to",
+                "in line with",
+                "per"
+            ],
+            "common_contexts": [
+                "rules",
+                "guidelines",
+                "evaluations",
+                "assessments"
+            ]
+        },
+        {
+            "type": "abstract",
+            "category": "idiom",
+            "features": {
+                "meaning": "varies",
+                "relation": "figurative",
+                "usage": "contextual"
+            },
+            "synonyms": [
+                "depends",
+                "varies"
+            ],
+            "common_contexts": [
+                "phrases like 'by and large'",
+                "expressions like 'by the way'",
+                "casual speech",
+                "storytelling"
+            ]
+        }
+    ],
+    "concerning": [
+        {
+            "type": "abstract",
+            "category": "preposition",
+            "features": {
+                "function": "about",
+                "relation": "topic",
+                "usage": "formal"
+            },
+            "synonyms": [
+                "about",
+                "regarding",
+                "pertaining to",
+                "with respect to",
+                "in reference to"
+            ],
+            "common_contexts": [
+                "formal writing",
+                "legal documents",
+                "academic texts",
+                "professional communication",
+                "reports"
+            ]
+        },
+        {
+            "type": "abstract",
+            "category": "emotion",
+            "features": {
+                "tone": "negative",
+                "intensity": "mild",
+                "usage": "descriptive"
+            },
+            "synonyms": [
+                "worrying",
+                "alarming",
+                "disturbing",
+                "troubling",
+                "unsettling"
+            ],
+            "common_contexts": [
+                "news reports",
+                "health updates",
+                "safety issues",
+                "risk assessments",
+                "public statements"
+            ]
+        },
+        {
+            "type": "abstract",
+            "category": "idiomatic nuance",
+            "features": {
+                "tone": "formal",
+                "relation": "topic",
+                "usage": "bureaucratic"
+            },
+            "synonyms": [
+                "in regard to",
+                "as to",
+                "touching on",
+                "in connection with"
+            ],
+            "common_contexts": [
+                "government communication",
+                "policy documents",
+                "corporate memos",
+                "official notices",
+                "administrative writing"
+            ]
+        }
+    ],
+    "despite": [
+        {
+            "type": "abstract",
+            "category": "preposition",
+            "features": {
+                "function": "contrast",
+                "relation": "concession",
+                "usage": "non-conditional"
+            },
+            "synonyms": [
+                "in spite of",
+                "notwithstanding",
+                "regardless of"
+            ],
+            "common_contexts": [
+                "formal writing",
+                "academic text",
+                "contrasting ideas",
+                "unexpected outcomes"
+            ]
+        },
+        {
+            "type": "abstract",
+            "category": "attitude",
+            "features": {
+                "tone": "defiant",
+                "emotion": "determined",
+                "usage": "emphasis"
+            },
+            "synonyms": [
+                "even with",
+                "against",
+                "regardless"
+            ],
+            "common_contexts": [
+                "expressing persistence",
+                "describing obstacles",
+                "motivational tone"
+            ]
+        },
+        {
+            "type": "abstract",
+            "category": "emotion",
+            "features": {
+                "meaning": "contempt",
+                "tone": "hostile",
+                "usage": "obsolete"
+            },
+            "synonyms": [
+                "scorn",
+                "disdain",
+                "malice"
+            ],
+            "common_contexts": [
+                "historical texts",
+                "archaic literature"
+            ]
+        },
+        {
+            "type": "abstract",
+            "category": "idiom_component",
+            "features": {
+                "role": "contrast_marker",
+                "tone": "emphatic",
+                "usage": "fixed_phrase"
+            },
+            "synonyms": [
+                "even though",
+                "although"
+            ],
+            "common_contexts": [
+                "storytelling",
+                "narration",
+                "expressing irony"
+            ]
+        }
+    ],
+    "down": [
+        {
+            "spatial": "below",
+            "temporal": "later",
+            "abstract": "decrease"
+        }
+    ],
+    "during": [
+        {
+            "type": "abstract",
+            "category": "temporal_relation",
+            "features": {
+                "function": "time-span",
+                "relation": "within",
+                "usage": "preposition"
+            },
+            "synonyms": [
+                "throughout",
+                "in",
+                "over",
+                "amid",
+                "while"
+            ],
+            "common_contexts": [
+                "events",
+                "activities",
+                "seasons",
+                "processes",
+                "timeframes"
+            ]
+        },
+        {
+            "type": "abstract",
+            "category": "event_boundary",
+            "features": {
+                "focus": "ongoing-event",
+                "scope": "internal",
+                "relation": "time-anchor"
+            },
+            "synonyms": [
+                "in the course of",
+                "as",
+                "throughout",
+                "amidst"
+            ],
+            "common_contexts": [
+                "meetings",
+                "performances",
+                "conversations",
+                "work shifts",
+                "ceremonies"
+            ]
+        },
+        {
+            "type": "abstract",
+            "category": "condition_or_state",
+            "features": {
+                "meaning": "within-state",
+                "tone": "figurative",
+                "usage": "descriptive"
+            },
+            "synonyms": [
+                "amid",
+                "in the midst of",
+                "through"
+            ],
+            "common_contexts": [
+                "crises",
+                "emotions",
+                "transitions",
+                "conflict",
+                "uncertainty"
+            ]
+        },
+        {
+            "type": "abstract",
+            "category": "storytelling",
+            "features": {
+                "role": "scene-timing",
+                "function": "sequence",
+                "usage": "plot-marker"
+            },
+            "synonyms": [
+                "as",
+                "while",
+                "in the middle of"
+            ],
+            "common_contexts": [
+                "novels",
+                "scripts",
+                "historical accounts",
+                "reports",
+                "journals"
+            ]
+        },
+        {
+            "type": "abstract",
+            "category": "academic_or_legal",
+            "features": {
+                "tone": "formal",
+                "usage": "precise-timing",
+                "context": "documentation"
+            },
+            "synonyms": [
+                "in the period of",
+                "throughout",
+                "over"
+            ],
+            "common_contexts": [
+                "contracts",
+                "research papers",
+                "official reports",
+                "policies",
+                "legal statements"
+            ]
+        }
+    ],
+    "except": [
+        {
+            "type": "abstract",
+            "category": "grammar",
+            "features": {
+                "function": "exclusion",
+                "relation": "contrast",
+                "scope": "limiting"
+            },
+            "synonyms": [
+                "excluding",
+                "apart from",
+                "but",
+                "save",
+                "other than"
+            ],
+            "common_contexts": [
+                "rules",
+                "lists",
+                "general statements",
+                "qualifications",
+                "exceptions"
+            ]
+        },
+        {
+            "type": "abstract",
+            "category": "grammar",
+            "features": {
+                "function": "contrast",
+                "logic": "conditional",
+                "tone": "restrictive"
+            },
+            "synonyms": [
+                "but",
+                "only that",
+                "except that",
+                "however",
+                "unless"
+            ],
+            "common_contexts": [
+                "explanations",
+                "clarifications",
+                "contradictions",
+                "qualifying statements",
+                "restrictions"
+            ]
+        },
+        {
+            "type": "abstract",
+            "category": "idiom",
+            "features": {
+                "function": "qualification",
+                "tone": "softening",
+                "scope": "minor exception"
+            },
+            "synonyms": [
+                "aside from",
+                "with the exception of",
+                "other than",
+                "barring",
+                "excepting"
+            ],
+            "common_contexts": [
+                "evaluations",
+                "complaints",
+                "praise with caveats",
+                "reviews",
+                "comparisons"
+            ]
+        },
+        {
+            "type": "abstract",
+            "category": "legal_language",
+            "features": {
+                "function": "restriction",
+                "precision": "high",
+                "tone": "formal"
+            },
+            "synonyms": [
+                "excluding",
+                "save",
+                "excepting",
+                "other than",
+                "not including"
+            ],
+            "common_contexts": [
+                "contracts",
+                "policies",
+                "terms and conditions",
+                "legal definitions",
+                "regulations"
+            ]
+        },
+        {
+            "type": "abstract",
+            "category": "colloquial_usage",
+            "features": {
+                "function": "conditional",
+                "tone": "casual",
+                "meaning": "unless"
+            },
+            "synonyms": [
+                "unless",
+                "but if not",
+                "except if",
+                "otherwise",
+                "save if"
+            ],
+            "common_contexts": [
+                "casual speech",
+                "warnings",
+                "instructions",
+                "everyday conversation",
+                "conditional statements"
+            ]
+        }
+    ],
+    "for": [
+        {
+            "indicating_purpose": "intention",
+            "beneficiary": "recipient",
+            "duration": "time",
+            "exchange": "trade",
+            "support": "in_favor"
+        }
+    ],
+    "from": [
+        {
+            "type": "relation",
+            "category": "spatial_source",
+            "features": {
+                "direction": "outward",
+                "movement": "starting_point",
+                "location": "origin_place"
+            },
+            "synonyms": [
+                "out of",
+                "away from",
+                "starting at"
+            ],
+            "common_contexts": [
+                "travel",
+                "shipping",
+                "geography",
+                "navigation",
+                "movement"
+            ]
+        },
+        {
+            "type": "relation",
+            "category": "time_reference",
+            "features": {
+                "start": "beginning",
+                "sequence": "initial_point"
+            },
+            "synonyms": [
+                "since",
+                "starting",
+                "beginning at"
+            ],
+            "common_contexts": [
+                "schedules",
+                "timelines",
+                "history",
+                "duration",
+                "events"
+            ]
+        },
+        {
+            "type": "relation",
+            "category": "cause_source",
+            "features": {
+                "reason": "cause",
+                "trigger": "source_event"
+            },
+            "synonyms": [
+                "because of",
+                "due to",
+                "resulting from"
+            ],
+            "common_contexts": [
+                "explanations",
+                "analysis",
+                "science",
+                "logic",
+                "problem-solving"
+            ]
+        },
+        {
+            "type": "relation",
+            "category": "composition_source",
+            "features": {
+                "material": "base_substance",
+                "creation": "source_material"
+            },
+            "synonyms": [
+                "made out of",
+                "derived from",
+                "composed of"
+            ],
+            "common_contexts": [
+                "manufacturing",
+                "cooking",
+                "crafting",
+                "biology",
+                "chemistry"
+            ]
+        },
+        {
+            "type": "relation",
+            "category": "informational_source",
+            "features": {
+                "origin": "provider",
+                "reference": "citation"
+            },
+            "synonyms": [
+                "according to",
+                "as stated by",
+                "based on"
+            ],
+            "common_contexts": [
+                "research",
+                "news",
+                "reports",
+                "quotations",
+                "documentation"
+            ]
+        },
+        {
+            "type": "relation",
+            "category": "division",
+            "features": {
+                "removal": "detachment",
+                "difference": "contrast"
+            },
+            "synonyms": [
+                "apart from",
+                "except for",
+                "excluding"
+            ],
+            "common_contexts": [
+                "comparisons",
+                "boundaries",
+                "rules",
+                "exceptions",
+                "sorting"
+            ]
+        },
+        {
+            "type": "relation",
+            "category": "identity_source",
+            "features": {
+                "association": "group_origin",
+                "role": "affiliation"
+            },
+            "synonyms": [
+                "of",
+                "belonging to",
+                "coming out of"
+            ],
+            "common_contexts": [
+                "organizations",
+                "teams",
+                "backgrounds",
+                "heritage",
+                "membership"
+            ]
+        },
+        {
+            "type": "abstract",
+            "category": "figurative_expression",
+            "features": {
+                "meaning": "nonliteral",
+                "usage": "contextual"
+            },
+            "synonyms": [
+                "out of",
+                "stemming from",
+                "born of"
+            ],
+            "common_contexts": [
+                "idioms",
+                "metaphors",
+                "creative writing",
+                "speech",
+                "rhetoric"
+            ]
+        }
+    ],
+    "in": [
+        {
+            "spatial": "inside",
+            "temporal": "during",
+            "abstract": "within"
+        }
+    ],
+    "inside": [
+        {
+            "type": "spatial relation",
+            "category": "preposition",
+            "features": {
+                "relation": "interior",
+                "position": "enclosed",
+                "orientation": "within bounds"
+            },
+            "synonyms": [
+                "within",
+                "in",
+                "inside of",
+                "within the confines of"
+            ],
+            "common_contexts": [
+                "rooms",
+                "containers",
+                "vehicles",
+                "buildings",
+                "boxes"
+            ]
+        },
+        {
+            "type": "abstract concept",
+            "category": "emotion/psychology",
+            "features": {
+                "focus": "internal",
+                "nature": "subjective",
+                "tone": "introspective"
+            },
+            "synonyms": [
+                "internally",
+                "emotionally",
+                "inwardly"
+            ],
+            "common_contexts": [
+                "feelings",
+                "thoughts",
+                "self-reflection",
+                "motivation",
+                "identity"
+            ]
+        },
+        {
+            "type": "abstract relation",
+            "category": "group inclusion",
+            "features": {
+                "relation": "belonging",
+                "scope": "collective",
+                "status": "included"
+            },
+            "synonyms": [
+                "part of",
+                "within",
+                "among"
+            ],
+            "common_contexts": [
+                "teams",
+                "organizations",
+                "clubs",
+                "committees",
+                "communities"
+            ]
+        },
+        {
+            "type": "temporal relation",
+            "category": "time reference",
+            "features": {
+                "position": "during",
+                "scope": "interval",
+                "relation": "within timeframe"
+            },
+            "synonyms": [
+                "during",
+                "in the course of",
+                "within"
+            ],
+            "common_contexts": [
+                "events",
+                "seasons",
+                "eras",
+                "work shifts",
+                "projects"
+            ]
+        },
+        {
+            "type": "slang/idiom",
+            "category": "informal expression",
+            "features": {
+                "tone": "casual",
+                "usage": "figurative",
+                "context": "social"
+            },
+            "synonyms": [
+                "in the know",
+                "on the inside",
+                "privy"
+            ],
+            "common_contexts": [
+                "insider knowledge",
+                "exclusive groups",
+                "secrets",
+                "privileged access",
+                "social circles"
+            ]
+        }
+    ],
+    "into": [
+        {
+            "indicates_movement": "toward_inside",
+            "spatial_relation": "entry"
+        }
+    ],
+    "like": [
+        {
+            "function": "comparative",
+            "usage": "informal",
+            "relation": "similarity"
+        }
+    ],
+    "near": [
+        {
+            "type": "relation",
+            "category": "location",
+            "features": {
+                "distance": "close",
+                "orientation": "relative",
+                "precision": "approximate"
+            },
+            "synonyms": [
+                "close to",
+                "by",
+                "next to",
+                "adjacent to",
+                "beside"
+            ],
+            "common_contexts": [
+                "maps",
+                "directions",
+                "physical objects",
+                "navigation",
+                "geography"
+            ]
+        },
+        {
+            "type": "relation",
+            "category": "time",
+            "features": {
+                "timing": "soon",
+                "sequence": "approaching",
+                "certainty": "approximate"
+            },
+            "synonyms": [
+                "soon",
+                "approaching",
+                "close to",
+                "almost",
+                "on the verge of"
+            ],
+            "common_contexts": [
+                "deadlines",
+                "events",
+                "schedules",
+                "milestones",
+                "planning"
+            ]
+        },
+        {
+            "type": "relation",
+            "category": "comparison",
+            "features": {
+                "similarity": "high",
+                "difference": "small",
+                "approximation": "loose"
+            },
+            "synonyms": [
+                "almost",
+                "roughly",
+                "approximately",
+                "close to",
+                "bordering on"
+            ],
+            "common_contexts": [
+                "measurements",
+                "statistics",
+                "qualities",
+                "evaluations",
+                "estimates"
+            ]
+        },
+        {
+            "type": "abstract",
+            "category": "relationship",
+            "features": {
+                "connection": "strong",
+                "familiarity": "high",
+                "intimacy": "variable"
+            },
+            "synonyms": [
+                "close with",
+                "connected to",
+                "tight with",
+                "bonded to"
+            ],
+            "common_contexts": [
+                "friendships",
+                "family ties",
+                "team dynamics",
+                "support networks",
+                "social groups"
+            ]
+        },
+        {
+            "type": "abstract",
+            "category": "metaphor",
+            "features": {
+                "meaning": "approaching",
+                "tone": "nonliteral",
+                "usage": "contextual"
+            },
+            "synonyms": [
+                "on the edge of",
+                "verging on",
+                "bordering on",
+                "almost"
+            ],
+            "common_contexts": [
+                "idioms",
+                "emotional states",
+                "risk descriptions",
+                "creative writing",
+                "rhetoric"
+            ]
+        }
+    ],
+    "of": [
+        {
+            "type": "abstract",
+            "category": "possession/association",
+            "features": {
+                "function": "links nouns",
+                "relation": "belongs_to",
+                "usage": "very_common"
+            },
+            "synonyms": [
+                "belonging to",
+                "pertaining to",
+                "associated with"
+            ],
+            "common_contexts": [
+                "ownership",
+                "descriptions",
+                "attributes",
+                "parts of a whole"
+            ]
+        },
+        {
+            "type": "abstract",
+            "category": "quantity/portion",
+            "features": {
+                "function": "indicates_part",
+                "relation": "subset",
+                "usage": "measurement"
+            },
+            "synonyms": [
+                "from among",
+                "out of",
+                "among"
+            ],
+            "common_contexts": [
+                "fractions",
+                "groups",
+                "measurements",
+                "statistics"
+            ]
+        },
+        {
+            "type": "abstract",
+            "category": "composition/material",
+            "features": {
+                "function": "indicates_material",
+                "relation": "made_from",
+                "usage": "descriptive"
+            },
+            "synonyms": [
+                "made from",
+                "composed of",
+                "constructed from"
+            ],
+            "common_contexts": [
+                "manufacturing",
+                "crafting",
+                "ingredients",
+                "materials"
+            ]
+        },
+        {
+            "type": "abstract",
+            "category": "origin/source",
+            "features": {
+                "function": "indicates_origin",
+                "relation": "comes_from",
+                "usage": "source_reference"
+            },
+            "synonyms": [
+                "from",
+                "out of",
+                "derived from"
+            ],
+            "common_contexts": [
+                "geographic origin",
+                "authorship",
+                "extraction",
+                "sourcing"
+            ]
+        },
+        {
+            "type": "abstract",
+            "category": "causation",
+            "features": {
+                "function": "indicates_cause",
+                "relation": "due_to",
+                "usage": "explanatory"
+            },
+            "synonyms": [
+                "because of",
+                "due to",
+                "resulting from"
+            ],
+            "common_contexts": [
+                "explanations",
+                "reasons",
+                "effects",
+                "consequences"
+            ]
+        },
+        {
+            "type": "abstract",
+            "category": "measurement/value",
+            "features": {
+                "function": "quantifies",
+                "relation": "unit_relation",
+                "usage": "numeric"
+            },
+            "synonyms": [
+                "per",
+                "in terms of"
+            ],
+            "common_contexts": [
+                "speed",
+                "weight",
+                "volume",
+                "statistics"
+            ]
+        },
+        {
+            "type": "abstract",
+            "category": "description/identity",
+            "features": {
+                "function": "defines",
+                "relation": "equivalence",
+                "usage": "clarification"
+            },
+            "synonyms": [
+                "being",
+                "as",
+                "in the role of"
+            ],
+            "common_contexts": [
+                "titles",
+                "roles",
+                "descriptions",
+                "identifiers"
+            ]
+        },
+        {
+            "type": "abstract",
+            "category": "idiom/emphasis",
+            "features": {
+                "function": "adds_emphasis",
+                "relation": "intensifies",
+                "usage": "informal"
+            },
+            "synonyms": [
+                "very",
+                "extremely"
+            ],
+            "common_contexts": [
+                "slang",
+                "colloquial speech",
+                "exaggeration"
+            ]
+        },
+        {
+            "type": "abstract",
+            "category": "passive_agent",
+            "features": {
+                "function": "indicates_agent",
+                "relation": "performed_by",
+                "usage": "passive_voice"
+            },
+            "synonyms": [
+                "by",
+                "through"
+            ],
+            "common_contexts": [
+                "passive constructions",
+                "formal writing"
+            ]
+        }
+    ],
+    "off": [
+        {
+            "type": "action",
+            "category": "movement",
+            "features": {
+                "direction": "away",
+                "contact": "removed",
+                "state": "detached"
+            },
+            "synonyms": [
+                "away",
+                "apart",
+                "clear",
+                "removed"
+            ],
+            "common_contexts": [
+                "taking something off",
+                "moving away",
+                "falling off",
+                "lifting off",
+                "pulling off"
+            ]
+        },
+        {
+            "type": "action",
+            "category": "control",
+            "features": {
+                "state": "inactive",
+                "energy": "stopped",
+                "function": "halted"
+            },
+            "synonyms": [
+                "shut",
+                "disable",
+                "kill",
+                "stop"
+            ],
+            "common_contexts": [
+                "turning off devices",
+                "switching off lights",
+                "powering down",
+                "stopping machinery"
+            ]
+        },
+        {
+            "type": "action",
+            "category": "separation",
+            "features": {
+                "link": "broken",
+                "status": "unlinked",
+                "connection": "ended"
+            },
+            "synonyms": [
+                "disconnect",
+                "detach",
+                "unplug",
+                "sever"
+            ],
+            "common_contexts": [
+                "logging off",
+                "signing off",
+                "disconnecting cables",
+                "ending sessions"
+            ]
+        },
+        {
+            "type": "abstract",
+            "category": "spatial_relation",
+            "features": {
+                "position": "not_on",
+                "location": "separate",
+                "alignment": "shifted"
+            },
+            "synonyms": [
+                "away from",
+                "beyond",
+                "outside",
+                "apart"
+            ],
+            "common_contexts": [
+                "off the coast",
+                "off the road",
+                "off to the side",
+                "off track"
+            ]
+        },
+        {
+            "type": "abstract",
+            "category": "evaluation",
+            "features": {
+                "accuracy": "incorrect",
+                "alignment": "misaligned",
+                "precision": "off-target"
+            },
+            "synonyms": [
+                "wrong",
+                "incorrect",
+                "misaligned",
+                "off-base"
+            ],
+            "common_contexts": [
+                "measurements off",
+                "timing off",
+                "calculations off",
+                "predictions off"
+            ]
+        },
+        {
+            "type": "abstract",
+            "category": "commerce",
+            "features": {
+                "value": "reduced",
+                "amount": "subtracted",
+                "price": "lowered"
+            },
+            "synonyms": [
+                "discount",
+                "less",
+                "reduced",
+                "minus"
+            ],
+            "common_contexts": [
+                "percent off",
+                "money off",
+                "sales",
+                "promotions"
+            ]
+        },
+        {
+            "type": "action",
+            "category": "movement",
+            "features": {
+                "motion": "begin",
+                "direction": "away",
+                "transition": "initiated"
+            },
+            "synonyms": [
+                "depart",
+                "leave",
+                "set out",
+                "go"
+            ],
+            "common_contexts": [
+                "taking off",
+                "heading off",
+                "driving off",
+                "setting off"
+            ]
+        },
+        {
+            "type": "action",
+            "category": "administrative",
+            "features": {
+                "status": "voided",
+                "presence": "removed",
+                "availability": "withdrawn"
+            },
+            "synonyms": [
+                "cancel",
+                "remove",
+                "strike",
+                "drop"
+            ],
+            "common_contexts": [
+                "day off",
+                "time off",
+                "taking someone off a list",
+                "calling off events"
+            ]
+        },
+        {
+            "type": "abstract",
+            "category": "emotion",
+            "features": {
+                "tone": "negative",
+                "state": "irritated",
+                "behavior": "odd"
+            },
+            "synonyms": [
+                "off-put",
+                "off-key",
+                "off-kilter",
+                "offbeat"
+            ],
+            "common_contexts": [
+                "someone seems off",
+                "off vibes",
+                "acting off",
+                "feeling off"
+            ]
+        },
+        {
+            "type": "action",
+            "category": "achievement",
+            "features": {
+                "completion": "achieved",
+                "effort": "executed",
+                "result": "successful"
+            },
+            "synonyms": [
+                "pull off",
+                "carry off",
+                "manage",
+                "achieve"
+            ],
+            "common_contexts": [
+                "pulling off a trick",
+                "carrying off a plan",
+                "pulling off a win"
+            ]
+        }
+    ],
+    "on": [
+        {
+            "type": "spatial_relation",
+            "category": "location",
+            "features": {
+                "relation": "touching",
+                "position": "supported",
+                "orientation": "surface-based"
+            },
+            "synonyms": [
+                "upon",
+                "onto",
+                "over",
+                "atop"
+            ],
+            "common_contexts": [
+                "objects resting",
+                "items placed",
+                "people sitting",
+                "devices positioned",
+                "furniture surfaces"
+            ]
+        },
+        {
+            "type": "spatial_relation",
+            "category": "attachment",
+            "features": {
+                "relation": "connected",
+                "position": "fixed",
+                "orientation": "joined"
+            },
+            "synonyms": [
+                "attached",
+                "connected",
+                "fastened"
+            ],
+            "common_contexts": [
+                "buttons on shirts",
+                "stickers on walls",
+                "labels on products"
+            ]
+        },
+        {
+            "type": "abstract",
+            "category": "status",
+            "features": {
+                "mode": "active",
+                "condition": "enabled",
+                "state": "operational"
+            },
+            "synonyms": [
+                "active",
+                "running",
+                "enabled"
+            ],
+            "common_contexts": [
+                "devices powered",
+                "systems functioning",
+                "lights activated"
+            ]
+        },
+        {
+            "type": "abstract",
+            "category": "time",
+            "features": {
+                "relation": "scheduled",
+                "position": "specific_time"
+            },
+            "synonyms": [
+                "during",
+                "at",
+                "in"
+            ],
+            "common_contexts": [
+                "events scheduled",
+                "holidays occurring",
+                "meetings planned"
+            ]
+        },
+        {
+            "type": "abstract",
+            "category": "subject_matter",
+            "features": {
+                "relation": "about",
+                "focus": "topic"
+            },
+            "synonyms": [
+                "about",
+                "regarding",
+                "concerning"
+            ],
+            "common_contexts": [
+                "books on topics",
+                "lectures on subjects",
+                "articles on issues"
+            ]
+        },
+        {
+            "type": "abstract",
+            "category": "reliance",
+            "features": {
+                "relation": "dependent",
+                "support": "based_on"
+            },
+            "synonyms": [
+                "based on",
+                "relying on",
+                "depending on"
+            ],
+            "common_contexts": [
+                "arguments based on data",
+                "decisions relying on evidence"
+            ]
+        },
+        {
+            "type": "action",
+            "category": "process",
+            "features": {
+                "state": "ongoing",
+                "progress": "continuing"
+            },
+            "synonyms": [
+                "working on",
+                "focused on",
+                "engaged in"
+            ],
+            "common_contexts": [
+                "projects underway",
+                "tasks in progress",
+                "activities ongoing"
+            ]
+        },
+        {
+            "type": "slang",
+            "category": "readiness",
+            "features": {
+                "state": "prepared",
+                "energy": "active"
+            },
+            "synonyms": [
+                "ready",
+                "set",
+                "activated"
+            ],
+            "common_contexts": [
+                "sports hype",
+                "gaming readiness",
+                "motivational speech"
+            ]
+        },
+        {
+            "type": "idiom",
+            "category": "stress",
+            "features": {
+                "state": "pressured",
+                "intensity": "high"
+            },
+            "synonyms": [
+                "stressed",
+                "burdened",
+                "pressured"
+            ],
+            "common_contexts": [
+                "workload stress",
+                "deadlines",
+                "responsibility overload"
+            ]
+        },
+        {
+            "type": "idiom",
+            "category": "success",
+            "features": {
+                "state": "performing_well",
+                "quality": "excellent"
+            },
+            "synonyms": [
+                "performing",
+                "excelling",
+                "thriving"
+            ],
+            "common_contexts": [
+                "sports performance",
+                "academic success",
+                "work achievements"
+            ]
+        }
+    ],
+    "onto": [
+        {
+            "type": "spatial relation",
+            "category": "movement",
+            "features": {
+                "direction": "upward",
+                "contact": "surface",
+                "motion": "transfer"
+            },
+            "synonyms": [
+                "upon",
+                "over",
+                "to",
+                "up onto",
+                "onto the top of"
+            ],
+            "common_contexts": [
+                "climbing",
+                "placing objects",
+                "jumping",
+                "loading items",
+                "moving to a surface"
+            ]
+        },
+        {
+            "type": "abstract relation",
+            "category": "state change",
+            "features": {
+                "shift": "new state",
+                "progression": "forward",
+                "transition": "active"
+            },
+            "synonyms": [
+                "into",
+                "toward",
+                "entering",
+                "moving into",
+                "shifting to"
+            ],
+            "common_contexts": [
+                "changing topics",
+                "entering phases",
+                "progressing tasks",
+                "switching modes",
+                "adopting ideas"
+            ]
+        },
+        {
+            "type": "abstract relation",
+            "category": "obligation",
+            "features": {
+                "assignment": "task",
+                "burden": "responsibility",
+                "control": "given"
+            },
+            "synonyms": [
+                "assigned to",
+                "given to",
+                "up to",
+                "responsible for",
+                "tasked to"
+            ],
+            "common_contexts": [
+                "delegating tasks",
+                "assigning duties",
+                "shifting responsibility",
+                "workload distribution",
+                "decision-making"
+            ]
+        },
+        {
+            "type": "idiomatic",
+            "category": "perception",
+            "features": {
+                "realization": "sudden",
+                "intuition": "alert",
+                "recognition": "implicit"
+            },
+            "synonyms": [
+                "aware of",
+                "onto the fact",
+                "suspicious of",
+                "catching on",
+                "not fooled by"
+            ],
+            "common_contexts": [
+                "detecting deception",
+                "realizing motives",
+                "understanding patterns",
+                "intuition moments",
+                "figuring someone out"
+            ]
+        },
+        {
+            "type": "idiomatic",
+            "category": "action pursuit",
+            "features": {
+                "tracking": "active",
+                "focus": "targeted",
+                "effort": "persistent"
+            },
+            "synonyms": [
+                "tracking",
+                "following",
+                "pursuing",
+                "after",
+                "on the trail of"
+            ],
+            "common_contexts": [
+                "investigations",
+                "search efforts",
+                "detective work",
+                "goal pursuit",
+                "chasing leads"
+            ]
+        }
+    ],
+    "out": [
+        {
+            "type": "location",
+            "category": "spatial-position",
+            "features": {
+                "direction": "external",
+                "movement": "away",
+                "boundary": "outside"
+            },
+            "synonyms": [
+                "outside",
+                "beyond",
+                "away",
+                "external"
+            ],
+            "common_contexts": [
+                "leaving a room",
+                "moving outdoors",
+                "exiting a vehicle",
+                "stepping outside",
+                "crossing boundaries"
+            ]
+        },
+        {
+            "type": "state",
+            "category": "availability",
+            "features": {
+                "status": "not-present",
+                "condition": "missing",
+                "lack": "unavailable"
+            },
+            "synonyms": [
+                "absent",
+                "gone",
+                "missing",
+                "unavailable"
+            ],
+            "common_contexts": [
+                "item out of stock",
+                "person out for the day",
+                "resource unavailable",
+                "service downtime"
+            ]
+        },
+        {
+            "type": "state",
+            "category": "functionality",
+            "features": {
+                "status": "off",
+                "energy": "inactive",
+                "operation": "stopped"
+            },
+            "synonyms": [
+                "off",
+                "extinguished",
+                "inactive",
+                "dead"
+            ],
+            "common_contexts": [
+                "lights out",
+                "fire out",
+                "machine off",
+                "battery dead"
+            ]
+        },
+        {
+            "type": "state",
+            "category": "quantity",
+            "features": {
+                "amount": "none",
+                "limit": "reached",
+                "resource": "depleted"
+            },
+            "synonyms": [
+                "finished",
+                "spent",
+                "depleted",
+                "exhausted"
+            ],
+            "common_contexts": [
+                "running out of time",
+                "food out",
+                "fuel depleted",
+                "supplies gone"
+            ]
+        },
+        {
+            "type": "action",
+            "category": "communication",
+            "features": {
+                "exposure": "revealed",
+                "status": "public",
+                "intent": "disclose"
+            },
+            "synonyms": [
+                "revealed",
+                "disclosed",
+                "exposed",
+                "announced"
+            ],
+            "common_contexts": [
+                "coming out",
+                "information leak",
+                "public statements",
+                "identity disclosure"
+            ]
+        },
+        {
+            "type": "action",
+            "category": "exclusion",
+            "features": {
+                "status": "removed",
+                "effect": "eliminated",
+                "direction": "outward"
+            },
+            "synonyms": [
+                "removed",
+                "eliminated",
+                "expelled",
+                "ousted"
+            ],
+            "common_contexts": [
+                "sports elimination",
+                "being voted out",
+                "removing items",
+                "filtering out"
+            ]
+        },
+        {
+            "type": "state",
+            "category": "cultural-trend",
+            "features": {
+                "status": "unfashionable",
+                "time": "past",
+                "relevance": "low"
+            },
+            "synonyms": [
+                "unfashionable",
+                "dated",
+                "old",
+                "past-trend"
+            ],
+            "common_contexts": [
+                "clothing trends",
+                "design styles",
+                "slang usage",
+                "cultural shifts"
+            ]
+        },
+        {
+            "type": "abstract",
+            "category": "slang",
+            "features": {
+                "quality": "excellent",
+                "impact": "impressive",
+                "tone": "positive"
+            },
+            "synonyms": [
+                "amazing",
+                "excellent",
+                "killer",
+                "fire"
+            ],
+            "common_contexts": [
+                "sports performance",
+                "music performance",
+                "creative work",
+                "social praise"
+            ]
+        },
+        {
+            "type": "location",
+            "category": "sports-rule",
+            "features": {
+                "status": "outside-boundary",
+                "play": "invalid",
+                "movement": "out-of-play"
+            },
+            "synonyms": [
+                "out-of-bounds",
+                "invalid",
+                "off-court",
+                "foul"
+            ],
+            "common_contexts": [
+                "tennis scoring",
+                "baseball outs",
+                "soccer boundaries",
+                "basketball sidelines"
+            ]
+        },
+        {
+            "type": "abstract",
+            "category": "logic",
+            "features": {
+                "membership": "excluded",
+                "relation": "not-in",
+                "scope": "outside-set"
+            },
+            "synonyms": [
+                "excluded",
+                "not-in",
+                "outside",
+                "beyond"
+            ],
+            "common_contexts": [
+                "set theory",
+                "categorization",
+                "data filtering",
+                "logical grouping"
+            ]
+        }
+    ],
+    "outside": [
+        {
+            "type": "location",
+            "category": "spatial",
+            "features": {
+                "position": "external",
+                "relation": "to enclosed space"
+            },
+            "synonyms": [
+                "exterior",
+                "outdoors",
+                "outer side"
+            ],
+            "common_contexts": [
+                "standing outside a building",
+                "sitting outside a cafe",
+                "playing outside in the yard"
+            ]
+        },
+        {
+            "type": "abstract",
+            "category": "concept",
+            "features": {
+                "scope": "beyond limits",
+                "relation": "to boundaries"
+            },
+            "synonyms": [
+                "beyond",
+                "external to",
+                "not within"
+            ],
+            "common_contexts": [
+                "outside the scope of the project",
+                "outside one's expertise",
+                "thinking outside the box"
+            ]
+        },
+        {
+            "type": "action",
+            "category": "movement",
+            "features": {
+                "direction": "outward",
+                "transition": "from inside to outside"
+            },
+            "synonyms": [
+                "out",
+                "exiting",
+                "leaving"
+            ],
+            "common_contexts": [
+                "going outside for a walk",
+                "stepping outside the room",
+                "moving outside the building"
+            ]
+        }
+    ],
+    "over": [
+        {
+            "spatial": "above, across",
+            "temporal": "after, beyond",
+            "completion": "finished, done"
+        }
+    ],
+    "past": [
+        {
+            "indicates": "beyond, after, or later than"
+        }
+    ],
+    "regarding": [
+        {
+            "purpose": "concerning",
+            "direction": "about"
+        }
+    ],
+    "since": [
+        {
+            "type": "abstract",
+            "category": "time_relation",
+            "features": {
+                "function": "marks_start_point",
+                "relation": "time_link",
+                "usage": "duration_reference"
+            },
+            "synonyms": [
+                "from",
+                "after",
+                "starting"
+            ],
+            "common_contexts": [
+                "timelines",
+                "history",
+                "personal milestones",
+                "work tasks",
+                "event descriptions"
+            ]
+        },
+        {
+            "type": "abstract",
+            "category": "cause_effect",
+            "features": {
+                "function": "gives_reason",
+                "relation": "logical_link",
+                "usage": "explanation"
+            },
+            "synonyms": [
+                "because",
+                "as",
+                "given_that"
+            ],
+            "common_contexts": [
+                "arguments",
+                "explanations",
+                "instructions",
+                "formal writing",
+                "everyday speech"
+            ]
+        },
+        {
+            "type": "abstract",
+            "category": "time_sequence",
+            "features": {
+                "function": "marks_time_relation",
+                "relation": "sequence",
+                "usage": "event_order"
+            },
+            "synonyms": [
+                "after",
+                "ever_since",
+                "from_the_time"
+            ],
+            "common_contexts": [
+                "storytelling",
+                "reports",
+                "personal narratives",
+                "historical accounts",
+                "progress updates"
+            ]
+        },
+        {
+            "type": "abstract",
+            "category": "idiom",
+            "features": {
+                "function": "emphasis",
+                "relation": "informal_usage",
+                "usage": "intensifier"
+            },
+            "synonyms": [
+                "since_when",
+                "ever_since"
+            ],
+            "common_contexts": [
+                "surprise",
+                "disbelief",
+                "casual conversation",
+                "rhetorical questions",
+                "informal speech"
+            ]
+        }
+    ],
+    "through": [
+        {
+            "direction": "entry/exit",
+            "motion": "continuous",
+            "time": "duration"
+        }
+    ],
+    "throughout": [
+        {
+            "type": "abstract",
+            "category": "location-range",
+            "features": {
+                "distribution": "wide",
+                "coverage": "complete",
+                "scope": "continuous"
+            },
+            "synonyms": [
+                "across",
+                "all over",
+                "everywhere in",
+                "through"
+            ],
+            "common_contexts": [
+                "geographical areas",
+                "rooms or buildings",
+                "natural environments",
+                "maps",
+                "travel descriptions"
+            ]
+        },
+        {
+            "type": "abstract",
+            "category": "time-range",
+            "features": {
+                "duration": "entire period",
+                "continuity": "ongoing",
+                "span": "full timeline"
+            },
+            "synonyms": [
+                "during",
+                "over",
+                "for the whole of",
+                "all through"
+            ],
+            "common_contexts": [
+                "events",
+                "seasons",
+                "historical periods",
+                "projects",
+                "work shifts"
+            ]
+        },
+        {
+            "type": "abstract",
+            "category": "frequency-pattern",
+            "features": {
+                "occurrence": "recurring",
+                "pattern": "consistent",
+                "spread": "broad"
+            },
+            "synonyms": [
+                "consistently",
+                "regularly",
+                "widely",
+                "pervasively"
+            ],
+            "common_contexts": [
+                "behaviors",
+                "symptoms",
+                "signals",
+                "themes",
+                "patterns in data"
+            ]
+        },
+        {
+            "type": "abstract",
+            "category": "metaphorical-extent",
+            "features": {
+                "tone": "pervasive",
+                "impact": "broad",
+                "reach": "symbolic"
+            },
+            "synonyms": [
+                "pervading",
+                "permeating",
+                "saturating",
+                "imbuing"
+            ],
+            "common_contexts": [
+                "emotions",
+                "cultural influence",
+                "narrative themes",
+                "organizational culture",
+                "artistic style"
+            ]
+        }
+    ],
+    "to": [
+        {
+            "indicates_movement": "toward",
+            "temporal_reference": "until",
+            "purpose_or_result": "for"
+        }
+    ],
+    "toward": [
+        {
+            "type": "relation",
+            "category": "spatial_orientation",
+            "features": {
+                "movement": "approaching",
+                "orientation": "forward",
+                "reference": "external_point"
+            },
+            "synonyms": [
+                "to",
+                "in the direction of",
+                "towards",
+                "at",
+                "facing"
+            ],
+            "common_contexts": [
+                "navigation",
+                "walking",
+                "driving",
+                "pointing",
+                "mapping"
+            ]
+        },
+        {
+            "type": "abstract",
+            "category": "emotional_relation",
+            "features": {
+                "tone": "affective",
+                "focus": "person_or_group",
+                "quality": "positive_or_negative"
+            },
+            "synonyms": [
+                "regarding",
+                "concerning",
+                "about",
+                "with respect to",
+                "in relation to"
+            ],
+            "common_contexts": [
+                "interpersonal feelings",
+                "opinions",
+                "conflict",
+                "empathy",
+                "criticism"
+            ]
+        },
+        {
+            "type": "abstract",
+            "category": "intent_or_objective",
+            "features": {
+                "direction": "goal-oriented",
+                "time": "future",
+                "focus": "outcome"
+            },
+            "synonyms": [
+                "for",
+                "aiming at",
+                "in pursuit of",
+                "with the goal of",
+                "towards"
+            ],
+            "common_contexts": [
+                "planning",
+                "projects",
+                "self-improvement",
+                "policy goals",
+                "training"
+            ]
+        },
+        {
+            "type": "abstract",
+            "category": "behavioral_tendency",
+            "features": {
+                "pattern": "leaning",
+                "nature": "habitual",
+                "focus": "behavior"
+            },
+            "synonyms": [
+                "leaning toward",
+                "inclined to",
+                "tending to",
+                "predisposed to",
+                "likely to"
+            ],
+            "common_contexts": [
+                "decision-making",
+                "preferences",
+                "predictions",
+                "analysis",
+                "behavioral patterns"
+            ]
+        },
+        {
+            "type": "abstract",
+            "category": "distribution",
+            "features": {
+                "direction": "assigned",
+                "relation": "beneficiary",
+                "purpose": "support"
+            },
+            "synonyms": [
+                "for",
+                "allocated to",
+                "designated for",
+                "meant for",
+                "intended for"
+            ],
+            "common_contexts": [
+                "funding",
+                "donations",
+                "resource allocation",
+                "budgeting",
+                "charity"
+            ]
+        }
+    ],
+    "under": [
+        {
+            "type": "spatial relation",
+            "category": "position",
+            "features": {
+                "orientation": "below",
+                "relation": "vertical",
+                "proximity": "close"
+            },
+            "synonyms": [
+                "beneath",
+                "below",
+                "underneath",
+                "down from",
+                "lower than"
+            ],
+            "common_contexts": [
+                "objects placed below others",
+                "animals hiding",
+                "furniture positioning",
+                "construction layouts",
+                "navigation directions"
+            ]
+        },
+        {
+            "type": "abstract",
+            "category": "status",
+            "features": {
+                "quality": "affected",
+                "scope": "limited",
+                "dependency": "external"
+            },
+            "synonyms": [
+                "subject to",
+                "controlled by",
+                "governed by",
+                "bound by",
+                "influenced by"
+            ],
+            "common_contexts": [
+                "under pressure",
+                "under control",
+                "under review",
+                "under investigation",
+                "under obligation"
+            ]
+        },
+        {
+            "type": "abstract",
+            "category": "comparison",
+            "features": {
+                "value": "less than",
+                "range": "below limit",
+                "quantity": "reduced"
+            },
+            "synonyms": [
+                "less than",
+                "below",
+                "underneath",
+                "sub",
+                "lower than"
+            ],
+            "common_contexts": [
+                "under 10 minutes",
+                "under budget",
+                "under age",
+                "under quota",
+                "under capacity"
+            ]
+        },
+        {
+            "type": "abstract",
+            "category": "governance",
+            "features": {
+                "relation": "jurisdiction",
+                "scope": "regulated",
+                "authority": "external"
+            },
+            "synonyms": [
+                "according to",
+                "as per",
+                "in accordance with",
+                "subject to",
+                "by rule of"
+            ],
+            "common_contexts": [
+                "under the law",
+                "under contract",
+                "under regulation",
+                "under authority",
+                "under mandate"
+            ]
+        },
+        {
+            "type": "abstract",
+            "category": "development",
+            "features": {
+                "state": "ongoing",
+                "visibility": "in progress",
+                "completion": "pending"
+            },
+            "synonyms": [
+                "in progress",
+                "being done",
+                "in development",
+                "ongoing",
+                "in process"
+            ],
+            "common_contexts": [
+                "under construction",
+                "under repair",
+                "under development",
+                "under revision",
+                "under testing"
+            ]
+        },
+        {
+            "type": "figurative",
+            "category": "expression",
+            "features": {
+                "meaning": "nonliteral",
+                "tone": "varied",
+                "usage": "contextual"
+            },
+            "synonyms": [
+                "overwhelmed",
+                "deceived",
+                "influenced",
+                "hidden",
+                "secretly"
+            ],
+            "common_contexts": [
+                "under the weather",
+                "under someone's spell",
+                "under wraps",
+                "under the radar",
+                "under fire"
+            ]
+        },
+        {
+            "type": "slang",
+            "category": "informal speech",
+            "features": {
+                "tone": "casual",
+                "usage": "contextual",
+                "meaning": "varied"
+            },
+            "synonyms": [
+                "secretly",
+                "covertly",
+                "low-key",
+                "quietly",
+                "privately"
+            ],
+            "common_contexts": [
+                "under the table deals",
+                "under the influence",
+                "under the hood (tech slang)",
+                "under the bus (blame)",
+                "underpaid"
+            ]
+        }
+    ],
+    "underneath": [
+        {
+            "type": "spatial relation",
+            "category": "preposition",
+            "features": {
+                "orientation": "lower position",
+                "relation": "covered",
+                "visibility": "partially hidden"
+            },
+            "synonyms": [
+                "beneath",
+                "below",
+                "under",
+                "underfoot"
+            ],
+            "common_contexts": [
+                "objects stacked",
+                "items on surfaces",
+                "hidden spaces",
+                "construction",
+                "navigation"
+            ]
+        },
+        {
+            "type": "spatial relation",
+            "category": "structural support",
+            "features": {
+                "function": "foundation",
+                "position": "bottom layer",
+                "role": "supporting"
+            },
+            "synonyms": [
+                "under",
+                "at the base of",
+                "beneath"
+            ],
+            "common_contexts": [
+                "furniture legs",
+                "building foundations",
+                "platforms",
+                "mechanical parts",
+                "layers"
+            ]
+        },
+        {
+            "type": "abstract",
+            "category": "metaphor",
+            "features": {
+                "meaning": "concealed",
+                "tone": "implied",
+                "depth": "nonliteral"
+            },
+            "synonyms": [
+                "behind",
+                "beneath the surface",
+                "underlying"
+            ],
+            "common_contexts": [
+                "emotions",
+                "motives",
+                "themes",
+                "subtext",
+                "psychology"
+            ]
+        },
+        {
+            "type": "expression",
+            "category": "idiom",
+            "features": {
+                "usage": "figurative",
+                "tone": "informal",
+                "meaning": "secretly"
+            },
+            "synonyms": [
+                "covertly",
+                "quietly",
+                "in secret"
+            ],
+            "common_contexts": [
+                "plans",
+                "relationships",
+                "politics",
+                "strategy",
+                "negotiations"
+            ]
+        },
+        {
+            "type": "colloquial",
+            "category": "informal speech",
+            "features": {
+                "tone": "casual",
+                "meaning": "in a lower or inferior position",
+                "context": "social"
+            },
+            "synonyms": [
+                "below",
+                "less than",
+                "under"
+            ],
+            "common_contexts": [
+                "status",
+                "ranking",
+                "social comparison",
+                "competitions"
+            ]
+        }
+    ],
+    "until": [
+        {
+            "type": "abstract",
+            "category": "time-bound relation",
+            "features": {
+                "function": "marks endpoint",
+                "relation": "time limit",
+                "usage": "preposition/conjunction"
+            },
+            "synonyms": [
+                "up to",
+                "till",
+                "before",
+                "prior to"
+            ],
+            "common_contexts": [
+                "deadlines",
+                "schedules",
+                "waiting periods",
+                "duration statements"
+            ]
+        },
+        {
+            "type": "abstract",
+            "category": "condition-bound relation",
+            "features": {
+                "function": "marks condition",
+                "relation": "threshold",
+                "usage": "conjunction"
+            },
+            "synonyms": [
+                "unless and until",
+                "till",
+                "up to the point that"
+            ],
+            "common_contexts": [
+                "rules",
+                "instructions",
+                "warnings",
+                "conditional statements"
+            ]
+        },
+        {
+            "type": "abstract",
+            "category": "intensifier",
+            "features": {
+                "function": "emphasizes degree",
+                "relation": "extent",
+                "usage": "idiomatic"
+            },
+            "synonyms": [
+                "to the point of",
+                "so much that"
+            ],
+            "common_contexts": [
+                "emotional statements",
+                "hyperbole",
+                "expressive speech"
+            ]
+        },
+        {
+            "type": "abstract",
+            "category": "idiom",
+            "features": {
+                "function": "figurative use",
+                "relation": "extent metaphor",
+                "usage": "colloquial"
+            },
+            "synonyms": [
+                "till kingdom come",
+                "till further notice"
+            ],
+            "common_contexts": [
+                "informal speech",
+                "storytelling",
+                "exaggeration"
+            ]
+        }
+    ],
+    "up": [
+        {
+            "type": "spatial",
+            "category": "orientation",
+            "features": {
+                "movement": "toward-top",
+                "axis": "vertical",
+                "relation": "higher-position"
+            },
+            "synonyms": [
+                "above",
+                "over",
+                "upward",
+                "aloft",
+                "skyward"
+            ],
+            "common_contexts": [
+                "navigation",
+                "climbing",
+                "pointing",
+                "mapping",
+                "motion"
+            ]
+        },
+        {
+            "type": "abstract",
+            "category": "change-degree",
+            "features": {
+                "trend": "rising",
+                "scale": "greater",
+                "effect": "amplified"
+            },
+            "synonyms": [
+                "increase",
+                "boost",
+                "raise",
+                "heighten",
+                "intensify"
+            ],
+            "common_contexts": [
+                "prices",
+                "volume",
+                "energy",
+                "emotion",
+                "performance"
+            ]
+        },
+        {
+            "type": "abstract",
+            "category": "state",
+            "features": {
+                "status": "finished",
+                "condition": "prepared",
+                "phase": "ready"
+            },
+            "synonyms": [
+                "ready",
+                "finished",
+                "done",
+                "set",
+                "prepared"
+            ],
+            "common_contexts": [
+                "tasks",
+                "events",
+                "equipment",
+                "cooking",
+                "setup"
+            ]
+        },
+        {
+            "type": "abstract",
+            "category": "quality-shift",
+            "features": {
+                "direction": "better",
+                "change": "positive",
+                "state": "improving"
+            },
+            "synonyms": [
+                "recover",
+                "improve",
+                "revive",
+                "bounce-back",
+                "strengthen"
+            ],
+            "common_contexts": [
+                "health",
+                "mood",
+                "economy",
+                "performance",
+                "conditions"
+            ]
+        },
+        {
+            "type": "abstract",
+            "category": "emergence",
+            "features": {
+                "state": "visible",
+                "timing": "new",
+                "change": "revealed"
+            },
+            "synonyms": [
+                "appear",
+                "emerge",
+                "surface",
+                "show",
+                "manifest"
+            ],
+            "common_contexts": [
+                "weather",
+                "problems",
+                "opportunities",
+                "symptoms",
+                "signals"
+            ]
+        },
+        {
+            "type": "action",
+            "category": "initiation",
+            "features": {
+                "state": "on",
+                "trigger": "begin",
+                "effect": "activated"
+            },
+            "synonyms": [
+                "start",
+                "activate",
+                "turn-on",
+                "initiate",
+                "launch"
+            ],
+            "common_contexts": [
+                "devices",
+                "systems",
+                "engines",
+                "software",
+                "processes"
+            ]
+        },
+        {
+            "type": "action",
+            "category": "building",
+            "features": {
+                "direction": "vertical",
+                "process": "assembling",
+                "result": "erected"
+            },
+            "synonyms": [
+                "build",
+                "assemble",
+                "erect",
+                "construct",
+                "set-up"
+            ],
+            "common_contexts": [
+                "furniture",
+                "structures",
+                "tents",
+                "stages",
+                "equipment"
+            ]
+        },
+        {
+            "type": "slang",
+            "category": "emotion-state",
+            "features": {
+                "mood": "energized",
+                "intensity": "high",
+                "tone": "informal"
+            },
+            "synonyms": [
+                "hyped",
+                "alert",
+                "energized",
+                "amped",
+                "ready"
+            ],
+            "common_contexts": [
+                "sports",
+                "parties",
+                "gaming",
+                "motivation",
+                "team-events"
+            ]
+        },
+        {
+            "type": "slang",
+            "category": "conflict",
+            "features": {
+                "tone": "aggressive",
+                "intent": "challenge",
+                "register": "informal"
+            },
+            "synonyms": [
+                "challenge",
+                "confront",
+                "square-up",
+                "face-off",
+                "step-to"
+            ],
+            "common_contexts": [
+                "arguments",
+                "street-slang",
+                "sports",
+                "competition",
+                "tension"
+            ]
+        },
+        {
+            "type": "idiom",
+            "category": "emotional-level",
+            "features": {
+                "state": "positive",
+                "tone": "encouraging",
+                "focus": "morale"
+            },
+            "synonyms": [
+                "cheerful",
+                "optimistic",
+                "hopeful",
+                "uplifted",
+                "spirited"
+            ],
+            "common_contexts": [
+                "support",
+                "motivation",
+                "recovery",
+                "teamwork",
+                "well-being"
+            ]
+        }
+    ],
+    "upon": [
+        {
+            "indicates_position": "above",
+            "indicates_time": "immediately_after",
+            "indicates_condition": "based_on"
+        }
+    ],
+    "with": [
+        {
+            "indicates_presence": "yes",
+            "temporal_relation": "simultaneity",
+            "instrumentality": "yes"
+        }
+    ],
+    "within": [
+        {
+            "indicates_containment": "inside",
+            "indicates_timeframe": "before_deadline",
+            "indicates_scope": "limits"
+        }
+    ],
+    "without": [
+        {
+            "indicates_lack": "true",
+            "relational": "true"
+        }
+    ],
+    "according to": [
+        {
+            "indicates_source": "authority, origin, basis",
+            "relational": "connects statements",
+            "formal": "used in citations"
+        }
+    ],
+    "ahead of": [
+        {
+            "type": "spatial_relation",
+            "category": "location",
+            "features": {
+                "orientation": "forward",
+                "relation": "in_front",
+                "distance": "relative"
+            },
+            "synonyms": [
+                "in front of",
+                "before",
+                "prior to",
+                "preceding"
+            ],
+            "common_contexts": [
+                "traffic",
+                "walking paths",
+                "queues",
+                "navigation",
+                "sports positioning"
+            ]
+        },
+        {
+            "type": "abstract",
+            "category": "time_sequence",
+            "features": {
+                "order": "earlier",
+                "sequence": "prior",
+                "timing": "pre-event"
+            },
+            "synonyms": [
+                "before",
+                "prior to",
+                "earlier than"
+            ],
+            "common_contexts": [
+                "scheduling",
+                "deadlines",
+                "planning",
+                "events",
+                "warnings"
+            ]
+        },
+        {
+            "type": "abstract",
+            "category": "comparison",
+            "features": {
+                "status": "superior",
+                "progress": "advanced",
+                "ranking": "higher"
+            },
+            "synonyms": [
+                "superior to",
+                "ahead",
+                "outpacing",
+                "leading"
+            ],
+            "common_contexts": [
+                "competition",
+                "business performance",
+                "technology",
+                "sports standings",
+                "personal progress"
+            ]
+        },
+        {
+            "type": "action",
+            "category": "planning",
+            "features": {
+                "focus": "future",
+                "intent": "prepare",
+                "timing": "early"
+            },
+            "synonyms": [
+                "in preparation for",
+                "in advance of",
+                "beforehand"
+            ],
+            "common_contexts": [
+                "event planning",
+                "travel prep",
+                "study prep",
+                "project setup",
+                "logistics"
+            ]
+        },
+        {
+            "type": "abstract",
+            "category": "status",
+            "features": {
+                "ranking": "higher",
+                "priority": "elevated",
+                "order": "first"
+            },
+            "synonyms": [
+                "before",
+                "prioritized over",
+                "preferred to"
+            ],
+            "common_contexts": [
+                "protocol",
+                "formal events",
+                "organizational hierarchy",
+                "guest lists",
+                "decision-making"
+            ]
+        },
+        {
+            "type": "metaphorical",
+            "category": "development",
+            "features": {
+                "movement": "forward",
+                "growth": "advanced",
+                "change": "progressive"
+            },
+            "synonyms": [
+                "ahead",
+                "progressing beyond",
+                "moving past"
+            ],
+            "common_contexts": [
+                "personal growth",
+                "career development",
+                "innovation",
+                "trend analysis",
+                "self-improvement"
+            ]
+        }
+    ],
+    "because of": [
+        {
+            "type": "abstract",
+            "category": "cause-and-effect",
+            "features": {
+                "function": "indicates cause",
+                "relation": "links reason",
+                "usage": "prepositional"
+            },
+            "synonyms": [
+                "due to",
+                "owing to",
+                "on account of",
+                "as a result of",
+                "thanks to"
+            ],
+            "common_contexts": [
+                "explanations",
+                "reasoning",
+                "formal writing",
+                "everyday speech",
+                "reports"
+            ]
+        },
+        {
+            "type": "abstract",
+            "category": "attribution",
+            "features": {
+                "function": "assigns cause",
+                "tone": "neutral",
+                "scope": "broad"
+            },
+            "synonyms": [
+                "caused by",
+                "resulting from",
+                "stemming from"
+            ],
+            "common_contexts": [
+                "blame assignment",
+                "credit assignment",
+                "analysis",
+                "evaluations"
+            ]
+        },
+        {
+            "type": "abstract",
+            "category": "intensifier",
+            "features": {
+                "function": "strong emphasis",
+                "tone": "emphatic",
+                "usage": "informal"
+            },
+            "synonyms": [
+                "all because of",
+                "entirely due to"
+            ],
+            "common_contexts": [
+                "storytelling",
+                "complaints",
+                "praise",
+                "emotional statements"
+            ]
+        },
+        {
+            "type": "abstract",
+            "category": "figurative_reasoning",
+            "features": {
+                "function": "symbolic cause",
+                "tone": "figurative",
+                "usage": "creative"
+            },
+            "synonyms": [
+                "thanks to",
+                "on account of"
+            ],
+            "common_contexts": [
+                "poetry",
+                "creative writing",
+                "metaphors"
+            ]
+        }
+    ],
+    "by means of": [
+        {
+            "type": "abstract",
+            "category": "method/instrument",
+            "features": {
+                "function": "enables action",
+                "relation": "cause-effect",
+                "usage": "formal"
+            },
+            "synonyms": [
+                "using",
+                "through",
+                "via",
+                "with",
+                "by way of"
+            ],
+            "common_contexts": [
+                "instructions",
+                "technical writing",
+                "formal speech",
+                "procedures",
+                "explanations"
+            ]
+        },
+        {
+            "type": "action",
+            "category": "instrumental action",
+            "features": {
+                "focus": "physical tool",
+                "mode": "hands-on",
+                "effect": "direct"
+            },
+            "synonyms": [
+                "using a tool",
+                "with the help of",
+                "through use of"
+            ],
+            "common_contexts": [
+                "construction",
+                "crafting",
+                "repair work",
+                "manual labor",
+                "experiments"
+            ]
+        },
+        {
+            "type": "abstract",
+            "category": "procedure/approach",
+            "features": {
+                "focus": "method",
+                "scope": "systematic",
+                "tone": "formal"
+            },
+            "synonyms": [
+                "through the method of",
+                "by way of",
+                "via process",
+                "using the approach"
+            ],
+            "common_contexts": [
+                "research",
+                "analysis",
+                "problem-solving",
+                "education",
+                "scientific writing"
+            ]
+        },
+        {
+            "type": "abstract",
+            "category": "intermediary/agent",
+            "features": {
+                "role": "mediator",
+                "action": "facilitates",
+                "context": "indirect"
+            },
+            "synonyms": [
+                "through the agency of",
+                "via",
+                "through",
+                "with assistance from"
+            ],
+            "common_contexts": [
+                "legal documents",
+                "business transactions",
+                "diplomacy",
+                "formal communication",
+                "negotiations"
+            ]
+        },
+        {
+            "type": "abstract",
+            "category": "figurative expression",
+            "features": {
+                "tone": "formal",
+                "usage": "non-literal",
+                "effect": "emphasis"
+            },
+            "synonyms": [
+                "through the power of",
+                "thanks to",
+                "by virtue of"
+            ],
+            "common_contexts": [
+                "rhetoric",
+                "motivational speech",
+                "literary writing",
+                "philosophical discussion",
+                "abstract explanation"
+            ]
+        }
+    ],
+    "in front of": [
+        {
+            "type": "spatial relation",
+            "category": "location",
+            "features": {
+                "orientation": "forward-facing",
+                "position": "proximal",
+                "relation": "external"
+            },
+            "synonyms": [
+                "before",
+                "ahead of",
+                "facing",
+                "opposite"
+            ],
+            "common_contexts": [
+                "object placement",
+                "navigation",
+                "describing scenes",
+                "instructions",
+                "mapping"
+            ]
+        },
+        {
+            "type": "abstract relation",
+            "category": "social positioning",
+            "features": {
+                "visibility": "public",
+                "exposure": "open",
+                "interaction": "direct"
+            },
+            "synonyms": [
+                "before",
+                "in the presence of",
+                "in view of"
+            ],
+            "common_contexts": [
+                "speaking publicly",
+                "performing",
+                "being observed",
+                "social interactions"
+            ]
+        },
+        {
+            "type": "abstract concept",
+            "category": "priority/order",
+            "features": {
+                "sequence": "preceding",
+                "ranking": "higher",
+                "emphasis": "primary"
+            },
+            "synonyms": [
+                "before",
+                "prior to",
+                "ahead of"
+            ],
+            "common_contexts": [
+                "task ordering",
+                "decision-making",
+                "instructions",
+                "planning"
+            ]
+        },
+        {
+            "type": "figurative expression",
+            "category": "idiom",
+            "features": {
+                "meaning": "obvious",
+                "clarity": "direct",
+                "simplicity": "plain"
+            },
+            "synonyms": [
+                "plainly",
+                "clearly",
+                "obviously"
+            ],
+            "common_contexts": [
+                "explanations",
+                "arguments",
+                "emphasis",
+                "teaching"
+            ]
+        }
+    ],
+    "in spite of": [
+        {
+            "type": "abstract",
+            "category": "concession",
+            "features": {
+                "relation": "contrast",
+                "function": "preposition",
+                "tone": "formal"
+            },
+            "synonyms": [
+                "despite",
+                "regardless of",
+                "notwithstanding"
+            ],
+            "common_contexts": [
+                "academic writing",
+                "formal speech",
+                "legal documents",
+                "literary texts"
+            ]
+        },
+        {
+            "type": "abstract",
+            "category": "idiom",
+            "features": {
+                "meaning": "opposition",
+                "tone": "neutral",
+                "usage": "figurative"
+            },
+            "synonyms": [
+                "against all odds",
+                "even though",
+                "though"
+            ],
+            "common_contexts": [
+                "storytelling",
+                "motivational speech",
+                "casual conversation",
+                "journalism"
+            ]
+        },
+        {
+            "type": "abstract",
+            "category": "resilience",
+            "features": {
+                "connotation": "strength",
+                "focus": "determination",
+                "tone": "positive"
+            },
+            "synonyms": [
+                "persevering despite",
+                "overcoming",
+                "withstanding"
+            ],
+            "common_contexts": [
+                "self-help writing",
+                "motivational quotes",
+                "sports commentary",
+                "personal reflection"
+            ]
+        },
+        {
+            "type": "abstract",
+            "category": "colloquial",
+            "features": {
+                "tone": "casual",
+                "usage": "spoken",
+                "function": "emphasis"
+            },
+            "synonyms": [
+                "still",
+                "anyway",
+                "regardless"
+            ],
+            "common_contexts": [
+                "casual chat",
+                "social media",
+                "informal writing"
+            ]
+        }
+    ],
+    "instead of": [
+        {
+            "function": "replacement",
+            "relationship": "alternative"
+        }
+    ],
+    "on behalf of": [
+        {
+            "type": "abstract",
+            "category": "advocacy",
+            "features": {
+                "role": "speaking",
+                "authority": "delegated",
+                "purpose": "representation"
+            },
+            "synonyms": [
+                "for",
+                "as a representative of",
+                "in place of",
+                "as proxy for",
+                "in the name of"
+            ],
+            "common_contexts": [
+                "legal representation",
+                "public statements",
+                "official communication",
+                "organizational roles",
+                "formal requests"
+            ]
+        },
+        {
+            "type": "abstract",
+            "category": "permission",
+            "features": {
+                "basis": "granted",
+                "scope": "limited",
+                "relation": "authorized"
+            },
+            "synonyms": [
+                "with permission of",
+                "authorized by",
+                "sanctioned by"
+            ],
+            "common_contexts": [
+                "signing documents",
+                "making decisions",
+                "business transactions",
+                "administrative tasks"
+            ]
+        },
+        {
+            "type": "action",
+            "category": "replacement",
+            "features": {
+                "action": "acting",
+                "status": "substitute",
+                "intent": "assist"
+            },
+            "synonyms": [
+                "instead of",
+                "in place of",
+                "covering for"
+            ],
+            "common_contexts": [
+                "work duties",
+                "speaking engagements",
+                "performing tasks",
+                "temporary roles"
+            ]
+        },
+        {
+            "type": "abstract",
+            "category": "support",
+            "features": {
+                "stance": "supportive",
+                "goal": "benefit",
+                "relation": "aligned"
+            },
+            "synonyms": [
+                "in support of",
+                "championing",
+                "promoting"
+            ],
+            "common_contexts": [
+                "charity work",
+                "political advocacy",
+                "public campaigns",
+                "community representation"
+            ]
+        },
+        {
+            "type": "abstract",
+            "category": "social_expression",
+            "features": {
+                "tone": "polite",
+                "function": "courtesy",
+                "context": "social"
+            },
+            "synonyms": [
+                "for the sake of",
+                "as a courtesy to"
+            ],
+            "common_contexts": [
+                "apologies",
+                "formal greetings",
+                "ceremonial speech"
+            ]
+        }
+    ],
+    "out of": [
+        {
+            "indicates_exit": "leaving",
+            "indicates_source": "origin",
+            "indicates_depletion": "exhaustion"
+        }
+    ],
+    "owing to": [
+        {
+            "indicates_cause": "yes",
+            "formal_tone": "yes"
+        }
+    ],
+    "prior to": [
+        {
+            "type": "abstract",
+            "category": "time-ordering",
+            "features": {
+                "function": "before-event",
+                "relation": "sequence",
+                "usage": "formal"
+            },
+            "synonyms": [
+                "before",
+                "ahead of",
+                "preceding",
+                "in advance of"
+            ],
+            "common_contexts": [
+                "scheduling",
+                "instructions",
+                "legal writing",
+                "academic writing",
+                "procedural steps"
+            ]
+        },
+        {
+            "type": "abstract",
+            "category": "requirement",
+            "features": {
+                "function": "precondition",
+                "relation": "dependency",
+                "tone": "formal"
+            },
+            "synonyms": [
+                "as a prerequisite to",
+                "as a condition for",
+                "in preparation for"
+            ],
+            "common_contexts": [
+                "rules",
+                "protocols",
+                "safety procedures",
+                "training requirements"
+            ]
+        },
+        {
+            "type": "abstract",
+            "category": "story-ordering",
+            "features": {
+                "function": "plot-order",
+                "relation": "chronology",
+                "tone": "neutral"
+            },
+            "synonyms": [
+                "earlier than",
+                "previous to"
+            ],
+            "common_contexts": [
+                "storytelling",
+                "historical accounts",
+                "biographies"
+            ]
+        }
+    ],
+    "thanks to": [
+        {
+            "type": "abstract",
+            "category": "gratitude",
+            "features": {
+                "expression": "appreciation",
+                "cause": "acknowledgment"
+            },
+            "synonyms": [
+                "owing to",
+                "because of",
+                "due to",
+                "courtesy of",
+                "by virtue of"
+            ],
+            "common_contexts": [
+                "achievement acknowledgment",
+                "success attribution",
+                "help recognition",
+                "support appreciation",
+                "favor acknowledgment"
+            ]
+        },
+        {
+            "type": "idiom",
+            "category": "colloquial",
+            "features": {
+                "usage": "informal",
+                "meaning": "because of"
+            },
+            "synonyms": [
+                "on account of",
+                "as a result of",
+                "through",
+                "by means of",
+                "via"
+            ],
+            "common_contexts": [
+                "casual conversation",
+                "informal writing",
+                "friendly acknowledgment",
+                "everyday gratitude",
+                "colloquial expression"
+            ]
+        }
+    ],
+    "up to": [
+        {
+            "type": "abstract",
+            "category": "measurement",
+            "features": {
+                "meaning": "maximum amount",
+                "direction": "upper bound",
+                "flexibility": "approximate"
+            },
+            "synonyms": [
+                "as much as",
+                "no more than",
+                "maximum of",
+                "up until",
+                "to the limit of"
+            ],
+            "common_contexts": [
+                "capacity limits",
+                "pricing",
+                "time spans",
+                "quantities",
+                "rules"
+            ]
+        },
+        {
+            "type": "abstract",
+            "category": "authority",
+            "features": {
+                "meaning": "decision power",
+                "scope": "personal choice",
+                "tone": "neutral"
+            },
+            "synonyms": [
+                "decided by",
+                "dependent on",
+                "left to",
+                "determined by"
+            ],
+            "common_contexts": [
+                "instructions",
+                "permissions",
+                "delegation",
+                "choices"
+            ]
+        },
+        {
+            "type": "action",
+            "category": "behavior",
+            "features": {
+                "meaning": "doing something",
+                "tone": "informal",
+                "ambiguity": "unspecified"
+            },
+            "synonyms": [
+                "doing",
+                "occupied with",
+                "involved in",
+                "busy with"
+            ],
+            "common_contexts": [
+                "casual conversation",
+                "checking on someone",
+                "daily activities"
+            ]
+        },
+        {
+            "type": "abstract",
+            "category": "progression",
+            "features": {
+                "meaning": "moving toward",
+                "direction": "upward",
+                "degree": "increasing"
+            },
+            "synonyms": [
+                "toward",
+                "nearing",
+                "approaching",
+                "close to"
+            ],
+            "common_contexts": [
+                "growth metrics",
+                "performance levels",
+                "progress updates"
+            ]
+        },
+        {
+            "type": "abstract",
+            "category": "idiom",
+            "features": {
+                "meaning": "suspicious behavior",
+                "tone": "playful",
+                "ambiguity": "implied mischief"
+            },
+            "synonyms": [
+                "scheming",
+                "plotting",
+                "up to something",
+                "being sneaky"
+            ],
+            "common_contexts": [
+                "jokes",
+                "light suspicion",
+                "children\u2019s behavior",
+                "playful banter"
+            ]
+        }
+    ],
+    "with respect to": [
+        {
+            "comparative": "",
+            "referential": "",
+            "contextual": ""
+        }
+    ],
+    "about": [
+        {
+            "indicates_proximity": true,
+            "temporal_or_spatial": true,
+            "topic_or_subject": true
+        }
+    ],
+    "per": [
+        {
+            "indicates_rate": true,
+            "divides_quantity": true,
+            "temporal_or_spatial": true
+        }
+    ],
+    "including": [],
+    "via": [
+        {
+            "indicates_means": true,
+            "indicates_path": true,
+            "formal_usage": true
+        }
+    ],
+    "di": [
+        {
+            "indicates_direction": true,
+            "expresses_location": true,
+            "used_in_time_expressions": true
+        }
+    ],
+    "vs": [
+        {
+            "purpose": "indicates opposition or contrast",
+            "origin": "short for 'versus'",
+            "usage": "commonly used in titles, labels, and informal writing"
+        }
+    ],
+    "towards": [
+        {
+            "indicates_movement": true,
+            "spatial_orientation": true,
+            "temporal_progression": true
+        }
+    ],
+    "zum": [],
+    "von": []
+}

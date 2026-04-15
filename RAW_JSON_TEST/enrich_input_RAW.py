@@ -87,4 +87,5 @@ def enrich_text(user_input: str) -> str:
             enriched_parts.append(f"{word}:")
 
     output = f"{user_input}\n\nBreakdown of context:\n" + "\n".join(enriched_parts)
+    
     return re.sub(r'[^a-z0-9\s\n:]', '', output.lower())

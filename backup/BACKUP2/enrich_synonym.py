@@ -1,0 +1,128 @@
+import json
+import os
+
+
+USE_TYPE = False
+USE_CATEGORY = True
+USE_SYNONYMS = True
+USE_FEATURES = False
+USE_CONTEXT = False
+
+
+def load_expansions():
+    base = os.path.dirname(__file__)
+    json_dir = os.path.join(base, "..", "JSON")
+
+    files = {
+        "phrases": "phrases_cleaned.json",
+        "adjectives": "adjectives_cleaned.json",
+        "connectives": "connectives_cleaned.json",
+        "interjections": "interjections_cleaned.json",
+        "modals_aux": "modals_aux_cleaned.json",
+        "nouns": "nouns_cleaned.json",
+        "prepositions": "prepositions_cleaned.json",
+        "pronouns": "pronouns_cleaned.json",
+        "quantifier": "quantifier_cleaned.json",
+        "multiple": "multiple_cleaned.json",
+        "all": "all_cleaned.json",
+        "all2": "all2_cleaned.json"
+}
+
+    expansions = {}
+
+    for category, filename in files.items():
+        path = os.path.join(json_dir, filename)
+
+        if os.path.exists(path):
+            with open(path, "r", encoding="utf-8") as f:
+                expansions[category] = json.load(f)
+        else:
+            expansions[category] = {}
+
+    return expansions
+
+
+EXPANSIONS = load_expansions()
+
+
+
+
+
+def format_entry(entry):
+    if not isinstance(entry, dict):
+        return ""
+
+    parts = []
+
+    if USE_TYPE and entry.get("type"):
+        parts.append(entry["type"])
+
+    if USE_CATEGORY and entry.get("category"):
+        parts.append(entry["category"])
+
+    if USE_SYNONYMS and entry.get("synonyms"):
+        parts.append(", ".join(entry["synonyms"]))
+
+    if USE_FEATURES and entry.get("features"):
+        features = entry["features"]
+        if isinstance(features, dict):
+            parts.append(", ".join(str(v) for v in features.values() if v))
+
+    if USE_CONTEXT and entry.get("common_contexts"):
+        parts.append(", ".join(entry["common_contexts"]))
+
+    return "; ".join(parts)
+
+
+
+
+def enrich_text(text):
+    text_1 = text.lower()
+    words = text_1.split()
+
+    output = []
+    used = set()
+
+    phrase_dict = EXPANSIONS.get("phrases", {})
+
+    # phrases
+    for phrase, entries in phrase_dict.items():
+        if phrase in text_1:
+            phrase_words = phrase.split()
+
+            for i in range(len(words) - len(phrase_words) + 1):
+                if words[i:i+len(phrase_words)] == phrase_words:
+                    used.update(range(i, i + len(phrase_words)))
+
+            # FORMAT A: list of dicts
+            formatted = "; ".join(
+                format_entry(e) for e in entries if isinstance(e, dict)
+            )
+
+            output.append(f"{phrase}: {formatted}" if formatted else f"{phrase}:")
+
+
+    # words
+    for i, word in enumerate(words):
+        if i in used:
+            continue
+
+        found_parts = []
+
+        for category, data in EXPANSIONS.items():
+            if category == "phrases":
+                continue
+
+            entries = data.get(word)
+
+            if isinstance(entries, list):
+                for entry in entries:
+                    formatted = format_entry(entry)
+                    if formatted:
+                        found_parts.append(formatted)
+
+        found = "; ".join(found_parts)
+
+        output.append(f"{word}: {found}" if found else f"{word}:")
+
+    return text + "\n\nBreakdown of context:\n" + "\n".join(output)
