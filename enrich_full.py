@@ -1,14 +1,14 @@
 import json
 import os
 
-
+# Configuration flags to control which attributes to include in the output
 USE_TYPE = True
 USE_CATEGORY = True
 USE_SYNONYMS = True
 USE_FEATURES = True
 USE_CONTEXT = True
 
-
+# Load expansions from JSON files
 def load_expansions():
     base = os.path.dirname(__file__)
     json_dir = os.path.join(base, "..", "JSON")
@@ -27,10 +27,10 @@ def load_expansions():
         "all": "all_cleaned.json",
         "all2": "all2_cleaned.json"
 }
-
+    # nest to hold all expansions 
     expansions = {}
     
-
+    # load each word and add to the expansions dict
     for category, filename in files.items():
         path = os.path.join(json_dir, filename)
 
@@ -42,13 +42,13 @@ def load_expansions():
 
     return expansions
 
-
+# Load expansions once at the start
 EXPANSIONS = load_expansions()
 
 
 
 
-
+# 
 def format_entry(entry):
     if not isinstance(entry, dict):
         return ""
@@ -95,7 +95,7 @@ def enrich_text(text):
                 if words[i:i+len(phrase_words)] == phrase_words:
                     used.update(range(i, i + len(phrase_words)))
 
-            # FORMAT A: list of dicts
+            # FORMAT BY SELECTED ATTRIBUTES
             formatted = "; ".join(
                 format_entry(e) for e in entries if isinstance(e, dict)
             )
